@@ -27,7 +27,7 @@ If someone commits to this variation of the appeal to nature fallacy, it's uncle
 
 The argument is valid, and P2 is true, so the false conclusion means P1 is false.
 
-Aging itself is a normal process that evolution favors even though it harms us late in life → Antagonistic pleiotropy.
+Aging itself is a normal process that evolution favors even though it harms us late in life → [Antagonistic pleiotropy](/articles/antagonistic-pleiotropy).
 
 ## Natural diets and supplements
 

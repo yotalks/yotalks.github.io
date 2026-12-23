@@ -77,4 +77,4 @@ If one was vegan for utilitarian or threshold deontic views, it's very easy to m
 ## Related notes
 - [Animal Rights](/articles/animal-rights)
 - [Vaccine safety](/articles/vaccine-safety)
-- COVID-19 vaccine trials
+- [COVID-19 vaccine trials](/articles/covid-19-vaccine-trials)
