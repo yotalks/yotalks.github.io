@@ -48,8 +48,3 @@ relatedArticles:
   - "swelling-in-hypertrophy-studies"
   - "training-volume"
 ---
-
-## What would falsify or refine this
-
-- Multi-month trials comparing volume tiers with post-testing delayed **7–10+ days** after the final training session (or after a standardized low-volume deload equalized between groups).
-- Direct measurement of myofibrillar protein accretion or longitudinal matching of **strength gains** alongside size gains after fatigue dissipates.
