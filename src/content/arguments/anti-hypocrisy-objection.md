@@ -1,37 +1,30 @@
 ---
 title: "Anti Hypocrisy Objection"
 area: "Ethics & Society"
-summary: "Hypocrisy arguments claim vegans violate their own values by buying crops, electronics, or products with trace ingredients. Even if true, an advocate's hypocrisy never invalidates their ethical argument—and these objections fail on their own terms unless challengers prove a comparable net-harm differential."
-confidence: 9
+summary: "Hypocrisy arguments claim vegans violate their own values by buying crops, electronics, or products with trace ingredients. Aside from usually failing on their own empirical terms, an advocate's personal hypocrisy never alters whether an ethical argument is sound or justifies harming animals."
+confidence: 10
 definitions:
-  - symbol: "J"
-    meaning: "hypocrisy objections against vegans justify purchasing animal products"
-  - symbol: "T"
-    meaning: "an advocate's personal hypocrisy invalidates the truth or moral force of their argument"
-  - symbol: "H"
-    meaning: "everyday vegan purchases (crops, electronics, or trace ingredients) violate vegans' actual values with a proven net-harm differential comparable to animal agriculture"
+  - symbol: "P"
+    meaning: "a vegan's personal hypocrisy can invalidate an ethical argument against animal agriculture"
+  - symbol: "Q"
+    meaning: "the validity or soundness of an ethical argument depends on the personal consistency of the person making it"
 premises:
   - label: "P1"
-    text: "Hypocrisy objections against vegans undermine veganism or justify purchasing animal products only if personal hypocrisy invalidates an ethical argument or those everyday purchases violate vegans' actual values with a proven net-harm differential comparable to animal agriculture."
-    formal: "J → (T ∨ H)"
+    text: "If a vegan's personal hypocrisy can invalidate an ethical argument against animal agriculture, then the validity or soundness of an ethical argument depends on the personal consistency of the person making it."
+    formal: "P → Q"
     links:
       - title: "Hypocrisy Arguments Against Veganism — The Structure"
         href: "/articles/hypocrisy-arguments-against-veganism#the-structure"
   - label: "P2"
-    text: "An advocate's personal hypocrisy does not alter whether an ethical argument is sound."
-    formal: "¬T"
-  - label: "P3"
-    text: "Common hypocrisy charges against crops, electronics, and trace ingredients misstate what vegans value, confuse 'something better exists' with 'this causes net harm,' and fail to prove a comparable net-harm or rights-violation differential."
-    formal: "¬H"
+    text: "The validity or soundness of an ethical argument does not depend on the personal consistency of the person making it."
+    formal: "¬Q"
     links:
       - title: "Four Common Errors"
         href: "/articles/hypocrisy-arguments-against-veganism#four-common-errors"
-      - title: "Common Arguments"
-        href: "/articles/hypocrisy-arguments-against-veganism#common-arguments"
 conclusion:
   label: "C"
-  text: "Therefore, hypocrisy objections fail to defeat veganism or justify purchasing animal products."
-  formal: "∴ ¬J"
+  text: "Therefore, a vegan's personal hypocrisy cannot invalidate an ethical argument against animal agriculture."
+  formal: "∴ ¬P"
 relatedArticles:
   - "hypocrisy-arguments-against-veganism"
   - "crop-deaths"

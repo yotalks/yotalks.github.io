@@ -1,40 +1,35 @@
 ---
 title: "Pro Fish"
 area: "Nutrition & Health"
-summary: "Modern cohorts from the 2000s onward consistently link fish intake to lower all-cause and colorectal cancer mortality—matching falling mercury and dioxin contamination over the same period—meaning low-contaminant fish is health-promoting (even though its edge over vegan diets isn't explained by B12, vitamin D, or standard omega-3 supplements)."
+summary: "Modern cohorts consistently link fish intake to lower all-cause and colorectal cancer mortality—aligning with substantial declines in mercury and dioxin contamination since older 1990s cohorts—making low-contaminant fish health-promoting in human dietary patterns (separate from animal-ethics considerations)."
 confidence: 8
 definitions:
   - symbol: "B(x)"
-    meaning: "modern prospective cohorts (after declining contaminant levels) consistently associate x with lower mortality and colorectal cancer risk"
-  - symbol: "T(x)"
-    meaning: "historical mixed/null cohort results for x are coherently explained by higher past mercury and dioxin contamination"
+    meaning: "modern prospective cohorts consistently associate x with lower all-cause and colorectal cancer mortality"
   - symbol: "H(x)"
-    meaning: "low-contaminant x is health-promoting in human dietary patterns"
+    meaning: "x is health-promoting in human dietary patterns"
   - symbol: "x"
     meaning: "a whole food group"
   - symbol: "f"
     meaning: "low-contaminant fish"
 premises:
   - label: "P1"
-    text: "For any whole food group x, if modern cohorts after declining contamination consistently associate x with lower mortality and cancer risk and earlier mixed findings align with higher contaminant burdens, then low-contaminant x is health-promoting."
-    formal: "∀x((B(x) ∧ T(x)) → H(x))"
+    text: "For any whole food group x, if modern prospective cohorts consistently associate x with lower all-cause and colorectal cancer mortality, then x is health-promoting in human dietary patterns."
+    formal: "∀x(B(x) → H(x))"
+    links:
+      - title: "Contaminants and Changing Results"
+        href: "/articles/fish-and-health#contaminants-and-changing-results"
   - label: "P2"
-    text: "Modern prospective cohorts consistently associate fish consumption with lower all-cause and colorectal cancer mortality."
+    text: "Modern prospective cohorts consistently associate low-contaminant fish with lower all-cause and colorectal cancer mortality."
     formal: "B(f)"
     links:
       - title: "Fish and Health"
         href: "/articles/fish-and-health"
       - title: "Vegetarian Diets and Mortality"
         href: "/articles/vegetarian-diets-and-mortality"
-  - label: "P3"
-    text: "Earlier mixed or null findings for fish align with historically higher mercury, dioxin, and PCB contamination levels that have since declined substantially."
-    formal: "T(f)"
-    links:
-      - title: "Contaminants and Changing Results"
-        href: "/articles/fish-and-health#contaminants-and-changing-results"
 conclusion:
   label: "C"
-  text: "Therefore, low-contaminant fish is health-promoting (though heavily contaminated fish can offset those benefits, and animal-ethics considerations remain separate)."
+  text: "Therefore, low-contaminant fish is health-promoting in human dietary patterns."
   formal: "∴ H(f)"
 relatedArticles:
   - "fish-and-health"

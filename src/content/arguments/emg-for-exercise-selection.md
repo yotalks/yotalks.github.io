@@ -14,7 +14,7 @@ definitions:
     meaning: "an exercise or muscle region compared within the same muscle under unfatigued isometric or heavy contractions"
 premises:
   - label: "P1"
-    text: "Within the same muscle during unfatigued isometric or heavy contractions, higher EMG amplitude tracks higher force output, larger motor unit action potentials, and greater motor unit recruitment—meaning more activated muscle fibers."
+    text: "For any exercise or muscle region x compared within the same muscle during unfatigued isometric or heavy contractions, if x produces higher EMG amplitude, then x recruits more motor units and activates more muscle fibers."
     formal: "∀x(A(x) → R(x))"
     links:
       - title: "EMG for Exercise Selection — The Case for Using EMG"

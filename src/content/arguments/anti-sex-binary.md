@@ -16,7 +16,7 @@ premises:
       - title: "Biological Sex — What Binary Means"
         href: "/articles/biological-sex#what-binary-means-p1"
   - label: "P2"
-    text: "There can be organisms who are both male and female (simultaneous and sequential hermaphrodites across nature, as well as rare documented human cases of ovotesticular development producing both gametes)."
+    text: "There can be organisms who are both male and female."
     formal: "Q"
     links:
       - title: "Biological Sex — Organisms That Are Both"
@@ -25,7 +25,7 @@ premises:
         href: "/articles/biological-sex#humans"
 conclusion:
   label: "C"
-  text: "Therefore, male/female biological sex with respect to organisms is not binary (even though there are only two gamete-defined sexes and the distribution is bimodal)."
+  text: "Therefore, male/female biological sex with respect to organisms is not binary."
   formal: "∴ ¬P"
 relatedArticles:
   - "biological-sex"

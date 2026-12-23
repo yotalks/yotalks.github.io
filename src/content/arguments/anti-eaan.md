@@ -18,7 +18,7 @@ premises:
       - title: "Naturalism — Evolutionary Argument Against Naturalism"
         href: "/articles/naturalism#the-evolutionary-argument-against-naturalism"
   - label: "P2"
-    text: "Because the vast majority of humans throughout history have believed in the supernatural, if evolved cognitive faculties do not reliably track truth, supernatural belief is at least as suspect as naturalism."
+    text: "If unguided evolution makes human cognitive faculties unreliable, then supernatural belief is at least as undercut as belief in naturalism."
     formal: "R → S"
     links:
       - title: "Naturalism"

@@ -18,21 +18,21 @@ definitions:
     meaning: "a post-sentient fetus resulting from a consensual, non-life-threatening pregnancy"
 premises:
   - label: "P1"
-    text: "Under the same sentience-based consistency framework that grounds Animal Rights—and rejects psychological-continuity 'personhood' views because they permit killing infants and severely disabled humans—every sentient organism holds a basic moral right against being killed."
+    text: "Every sentient organism holds a basic moral right against being killed."
     formal: "∀x(S(x) → M(x))"
     links:
-      - title: "Pro Animal Rights (Name the Trait)"
+      - title: "Pro Animal Rights"
         href: "/arguments/name-the-trait"
       - title: "Personhood and Abortion"
         href: "/articles/personhood-and-abortion"
   - label: "P2"
-    text: "For any organism x holding a basic moral right against being killed, if the pregnant person consented to pregnancy (or implicitly accepted the risk via consensual sex) and waited until x became sentient without a serious maternal health risk, aborting x is morally unjustified."
+    text: "For any organism x holding a basic moral right against being killed, if the pregnant person voluntarily accepted the risk of pregnancy and waited until x became sentient without a serious maternal health risk, then aborting x is morally unjustified."
     formal: "∀x((M(x) ∧ V(x)) → I(x))"
     links:
       - title: "Abortion Ethics"
         href: "/articles/abortion-ethics"
   - label: "P3"
-    text: "A post-sentient fetus in a consensual, non-life-threatening pregnancy is both sentient and the result of voluntarily assumed pregnancy risk."
+    text: "A post-sentient fetus in a consensual, non-life-threatening pregnancy is sentient and the result of voluntarily accepted pregnancy risk."
     formal: "S(f) ∧ V(f)"
     links:
       - title: "Fetal Sentience"

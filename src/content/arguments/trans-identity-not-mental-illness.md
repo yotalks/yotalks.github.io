@@ -18,7 +18,7 @@ premises:
       - title: "Cambridge Dictionary: transgenderism"
         href: "https://dictionary.cambridge.org/us/dictionary/english/transgenderism"
   - label: "P2"
-    text: "Nothing in the definition of being transgender requires clinically significant distress or impairment (which is what defines clinical gender dysphoria in the DSM-5), so it is logically possible for a transgender person to not have a mental illness."
+    text: "It is logically possible for a transgender person to not have a mental illness."
     formal: "Q"
     links:
       - title: "Gender dysphoria in the DSM-5"

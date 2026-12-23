@@ -14,14 +14,14 @@ definitions:
     meaning: "voluntary mating between two non-human animals both in intentional states to breed, neither capable of informed consent"
 premises:
   - label: "P1"
-    text: "On a coherent theory of consent, a sexual encounter constitutes rape only if it is involuntary/coerced or at least one participant is capable of informed consent (just as voluntary sex between two severely cognitively disabled humans both intending to engage need not be rape)."
+    text: "For any sexual encounter x, x constitutes rape only if at least one participant in x is capable of informed consent or the act is coerced."
     formal: "∀x(R(x) → C(x))"
   - label: "P2"
-    text: "Some non-human animals engage in voluntary mating where both individuals are in intentional states to breed and neither is capable of informed consent."
+    text: "In voluntary mating between two non-human animals both intending to breed, neither participant is capable of informed consent and the act is not coerced."
     formal: "¬C(m)"
 conclusion:
   label: "C"
-  text: "Therefore, not all forms of non-human animal procreation constitute rape—even though forced mating in nature clearly does."
+  text: "Therefore, voluntary mating between two non-human animals does not constitute rape."
   formal: "∴ ¬R(m)"
 relatedArticles:
   - "animal-rights"

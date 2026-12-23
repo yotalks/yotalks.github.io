@@ -1,40 +1,32 @@
 ---
 title: "Anti Omega-6:3 Ratio"
 area: "Nutrition & Health"
-summary: "No optimal omega-6 to omega-3 ratio has been established in humans: even in populations with high baseline omega-6:3 ratios, shifting the ratio with omega-3 supplementation shows no reliable primary cardiovascular benefit—and higher linoleic acid itself is neutral to protective."
+summary: "No optimal omega-6 to omega-3 ratio has been established in humans: lowering the ratio with omega-3 supplementation shows no reliable primary cardiovascular benefit even in high-ratio populations, and dietary linoleic acid itself is neutral to protective."
 confidence: 7
 definitions:
-  - symbol: "E"
+  - symbol: "P"
     meaning: "lowering the dietary omega-6:3 ratio is an established driver of primary cardiovascular disease prevention"
-  - symbol: "O"
-    meaning: "lowering the ratio via omega-3 supplementation reduces primary CVD events in high-ratio populations"
-  - symbol: "L"
-    meaning: "higher dietary omega-6 (linoleic acid) intake itself increases human inflammation or cardiovascular events"
+  - symbol: "Q"
+    meaning: "lowering the omega-6:3 ratio via omega-3 supplementation reliably reduces primary cardiovascular events in high-ratio populations"
 premises:
   - label: "P1"
-    text: "Lowering the dietary omega-6:3 ratio is an established primary CVD prevention strategy only if raising omega-3s reduces primary CVD events in high-ratio populations or higher omega-6 intake itself drives inflammation or CVD."
-    formal: "E → (O ∨ L)"
+    text: "If lowering the dietary omega-6:3 ratio is an established driver of primary cardiovascular disease prevention, then lowering the omega-6:3 ratio via omega-3 supplementation reliably reduces primary cardiovascular events in high-ratio populations."
+    formal: "P → Q"
     links:
       - title: "Omega 6 3 Ratio"
         href: "/articles/omega-6-3-ratio"
   - label: "P2"
-    text: "Lowering the omega-6:3 ratio through omega-3 supplementation does not reliably reduce primary cardiovascular events, even in populations with high baseline omega-6:3 ratios."
-    formal: "¬O"
+    text: "Lowering the omega-6:3 ratio via omega-3 supplementation does not reliably reduce primary cardiovascular events in high-ratio populations."
+    formal: "¬Q"
     links:
-      - title: "Omega 6 3 Ratio"
-        href: "/articles/omega-6-3-ratio"
       - title: "Omega-3 Supplementation"
         href: "/articles/omega-3-supplementation"
-  - label: "P3"
-    text: "Higher dietary omega-6 (linoleic acid) intake does not raise systemic inflammation and lowers LDL and cardiovascular events when replacing saturated fat."
-    formal: "¬L"
-    links:
       - title: "Pro Seed Oils"
         href: "/arguments/seed-oils-dont-cause-chronic-disease"
 conclusion:
   label: "C"
-  text: "Therefore, targeting a specific omega-6:3 ratio is not an established primary cardiovascular prevention strategy."
-  formal: "∴ ¬E"
+  text: "Therefore, lowering the dietary omega-6:3 ratio is not an established driver of primary cardiovascular disease prevention."
+  formal: "∴ ¬P"
 relatedArticles:
   - "omega-6-3-ratio"
   - "omega-3-supplementation"

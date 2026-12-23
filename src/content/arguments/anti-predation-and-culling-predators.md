@@ -16,15 +16,15 @@ definitions:
     meaning: "a wild prey animal"
 premises:
   - label: "P1"
-    text: "Under trait-adjusted human rights (Pro Animal Rights), because humans have a right not to be hunted and eaten alive—justifying lethal force to save hunted humans (e.g., against a serial killer or a hypothetical predator hunting humans)—any sentient non-human animal covered by those rights holds that right too."
+    text: "For any sentient being x covered by trait-adjusted human rights, x has a right not to be hunted and eaten alive, justifying lethal defensive force to protect x all else equal."
     formal: "∀x(E(x) → H(x))"
     links:
-      - title: "Pro Animal Rights (Name the Trait)"
+      - title: "Pro Animal Rights"
         href: "/arguments/name-the-trait"
       - title: "Culling Predators"
         href: "/articles/culling-predators"
   - label: "P2"
-    text: "For any sentient being x with a right not to be hunted and eaten alive justifying lethal defensive force all else equal, culling predators (up to any threshold that prevents catastrophic ecological collapse) is justified in principle to protect x."
+    text: "For any sentient being x with a right not to be hunted and eaten alive justifying lethal defensive force all else equal, culling predators within ecological stability thresholds is justified in principle to protect x."
     formal: "∀x(H(x) → C(x))"
     links:
       - title: "Ecological Objections"

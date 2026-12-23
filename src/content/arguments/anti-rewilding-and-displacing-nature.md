@@ -16,10 +16,10 @@ definitions:
     meaning: "a wild sentient animal"
 premises:
   - label: "P1"
-    text: "Under trait-adjusted human rights (Pro Animal Rights), because humans have a right not to be bred or placed into wild circumstances where sentient beings are routinely eaten alive, starved, and torn apart, every sentient being covered by those rights holds that right too."
+    text: "For any sentient being x covered by trait-adjusted human rights, x has a right not to be bred or placed into wild conditions of routine predation, starvation, and disease."
     formal: "∀x(S(x) → R(x))"
     links:
-      - title: "Pro Animal Rights (Name the Trait)"
+      - title: "Pro Animal Rights"
         href: "/arguments/name-the-trait"
   - label: "P2"
     text: "For any sentient being x with a right not to be bred into wild conditions of routine predation, starvation, and disease, intentionally rewilding x into nature is morally unjustified and non-violently displacing nature is preferable to expanding wild suffering."

@@ -14,17 +14,17 @@ definitions:
     meaning: "a farmed sessile bivalve (e.g., oyster or mussel lacking a brain and centralized nervous system)"
 premises:
   - label: "P1"
-    text: "Under sentience-grounded animal rights (Pro Animal Rights), moral rights against being farmed or killed depend on sentience—not mere membership in biological kingdom Animalia (just as brainless human bodies lack experiential rights)."
+    text: "For any biological organism x, if x holds experiential moral rights against being farmed and harvested, then x possesses sentience."
     formal: "∀x(M(x) → S(x))"
     links:
-      - title: "Pro Animal Rights (Name the Trait)"
+      - title: "Pro Animal Rights"
         href: "/arguments/name-the-trait"
   - label: "P2"
-    text: "Farmed sessile bivalves such as oysters and mussels lack brains and centralized nervous systems, showing no plausible capacity for conscious experience or suffering."
+    text: "A farmed sessile bivalve does not possess sentience."
     formal: "¬S(b)"
 conclusion:
   label: "C"
-  text: "Therefore, harvesting farmed sessile bivalves (distinct from destructive bottom-trawled fisheries) does not violate sentient animal rights and is consistent with the moral core of veganism."
+  text: "Therefore, a farmed sessile bivalve does not hold experiential moral rights against being farmed and harvested."
   formal: "∴ ¬M(b)"
 buildsOn:
   - "name-the-trait"

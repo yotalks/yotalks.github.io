@@ -29,7 +29,7 @@ premises:
     text: "If a food x had fixed context-independent healthiness, then whether x is healthier than another food y would never flip between two contexts c and d."
     formal: "∀x(I(x) → ∀y∀c∀d(H(x,y,c) ↔ H(x,y,d)))"
   - label: "P3"
-    text: "For any food x, whether substituting x for another food y delays illness depends on baseline energy and nutrient needs (e.g., calorie-dense soda delays starvation longer than leafy greens on a desert island, while the reverse holds in an energy-surplus Western diet), so there exist contexts c and d where the substitution effect flips sign."
+    text: "For any food x, there exist a comparison food y and dietary contexts c and d where substituting x for y increases expected time before illness or disease in context c and does not in context d."
     formal: "∀x∃y∃c∃d(T(x,y,c) ∧ ¬T(x,y,d))"
     links:
       - title: "Healthier Foods — Definition"

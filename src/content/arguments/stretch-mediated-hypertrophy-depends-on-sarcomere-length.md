@@ -14,7 +14,7 @@ definitions:
     meaning: "a skeletal muscle"
 premises:
   - label: "P1"
-    text: "For any skeletal muscle x, genuine stretch-mediated hypertrophy relies on x's sarcomeres reaching the descending limb of the length–tension curve where passive mechanical tension (primarily via titin) adds on top of active cross-bridge tension."
+    text: "For any skeletal muscle x, if long-length training produces genuine stretch-mediated hypertrophy beyond active cross-bridge tension in x, then x's sarcomeres reach the descending limb of the length-tension curve where passive titin tension contributes meaningfully."
     formal: "∀x(G(x) → D(x))"
     links:
       - title: "Stretch-Mediated Hypertrophy"
@@ -22,10 +22,10 @@ premises:
       - title: "Sarcomerogenesis"
         href: "/articles/sarcomerogenesis"
   - label: "P2"
-    text: "Long-length training universally yields superior hypertrophy across all skeletal muscles only if every skeletal muscle achieves genuine stretch-mediated hypertrophy."
+    text: "If long-length training universally yields superior hypertrophy across all skeletal muscles, then every skeletal muscle achieves genuine stretch-mediated hypertrophy."
     formal: "U → ∀xG(x)"
   - label: "P3"
-    text: "Because skeletal muscles differ substantially in their operating sarcomere length ranges across joint angles, there exist muscles whose sarcomeres do not reach the descending limb where passive tension drives additional growth (and short-term gaps can also be partially inflated by eccentric swelling)."
+    text: "There exist skeletal muscles whose sarcomeres do not reach the descending limb of the length-tension curve where passive titin tension contributes meaningfully."
     formal: "∃x¬D(x)"
     links:
       - title: "Partial vs Full Range of Motion"

@@ -20,7 +20,7 @@ premises:
       - title: "Animal Rights & Trait Rebuttals"
         href: "/articles/animal-rights"
   - label: "P2"
-    text: "For any proposed trait (or conjunction of traits) absent in a sentient non-human animal, a human lacking that trait would still not be permissible to farm and kill for food—so no such trait differentiates sentient non-human animals from humans."
+    text: "No morally relevant trait or conjunction of traits has been established whose absence in a human would make farming and killing that human permissible."
     formal: "¬T(a)"
     links:
       - title: "Common Trait Rebuttals"

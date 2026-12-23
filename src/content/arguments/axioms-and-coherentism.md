@@ -16,7 +16,7 @@ premises:
       - title: "Axioms and Justification — Axioms and Bootstrapping"
         href: "/articles/axioms-and-justification#axioms-and-bootstrapping"
   - label: "P2"
-    text: "Every chain of justification—even probabilistic confidence about one's own confidence—either circles back, regresses without end, or terminates in an assumed axiom."
+    text: "Every chain of justification loops in a circle, regresses infinitely, or terminates in an assumed axiom."
     formal: "T"
 conclusion:
   label: "C"

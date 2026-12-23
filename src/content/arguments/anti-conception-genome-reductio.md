@@ -28,7 +28,7 @@ premises:
       - title: "Pro-Life — Hydatidiform Moles"
         href: "/articles/pro-life#hydatidiform-moles"
   - label: "P3"
-    text: "A hydatidiform mole is a non-sentient placental growth with no embryo and does not possess full moral value (and excluding it requires adding extra criteria or ad hoc patches that abandon the original principle)."
+    text: "A hydatidiform mole does not possess full moral value."
     formal: "¬V(m)"
     links:
       - title: "Pro-Life — Moles as a Reductio"

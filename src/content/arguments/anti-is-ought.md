@@ -18,7 +18,7 @@ premises:
       - title: "Metaethics — Is and Ought"
         href: "/articles/metaethics#is-and-ought"
   - label: "P2"
-    text: "Purely descriptive facts—such as pain evolving, human nature having statistical tendencies, or an act being unnecessary—state only what is the case and require an evaluative axiom to yield an 'ought.'"
+    text: "Deriving any normative conclusion from purely descriptive premises requires introducing an evaluative axiom."
     formal: "A"
     links:
       - title: "Natural Law"

@@ -24,7 +24,7 @@ premises:
       - title: "Mendelian Randomization"
         href: "/articles/mendelian-randomization"
   - label: "P2"
-    text: "Whenever an isolated in-vitro, rodent, or biomarker mechanism predicts an outcome in nutrition or exercise science, intact human physiology introduces feedback loops and thresholds that routinely cause such mechanistic extrapolations to fail when tested in humans (e.g., linoleic acid oxidation or collagen amino-acid theories)."
+    text: "For any empirical claim x where an isolated biological mechanism predicts the opposite of x, intact human physiology contains compensatory feedback loops and thresholds that routinely falsify opposing mechanistic extrapolations against x."
     formal: "∀x(M(x) → R(x))"
     links:
       - title: "Seed Oils"

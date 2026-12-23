@@ -5,24 +5,22 @@ summary: "Claims that polyunsaturated seed oils drive heart disease, inflammatio
 confidence: 9
 definitions:
   - symbol: "H(x)"
-    meaning: "concordant human RCTs, cohorts, and Mendelian randomization show x is neutral to protective across cardiometabolic and inflammatory endpoints"
-  - symbol: "M(x)"
-    meaning: "mechanistic speculation (in-vitro oxidation or rodent assays) overrides concordant human outcome evidence for x"
+    meaning: "human outcome evidence shows x is neutral to protective across cardiometabolic, inflammatory, and chronic-disease endpoints"
   - symbol: "U(x)"
     meaning: "x is a unique driver of chronic disease in humans"
   - symbol: "x"
-    meaning: "a dietary nutrient or food component"
+    meaning: "a dietary fat"
   - symbol: "s"
-    meaning: "polyunsaturated seed oils (linoleic acid)"
+    meaning: "polyunsaturated seed oils"
 premises:
   - label: "P1"
-    text: "For any dietary component x, if concordant human randomized trials, prospective cohorts, and genetic studies show x is neutral to protective across chronic-disease endpoints and mechanistic speculation does not override that human evidence, then x is not a unique driver of chronic disease."
-    formal: "∀x((H(x) ∧ ¬M(x)) → ¬U(x))"
+    text: "For any dietary fat x, if human outcome evidence shows x is neutral to protective across cardiometabolic, inflammatory, and chronic-disease endpoints, then x is not a unique driver of chronic disease in humans."
+    formal: "∀x(H(x) → ¬U(x))"
     links:
       - title: "Human Outcomes Beat Mechanisms"
         href: "/arguments/mechanisms-cant-override-human-outcomes"
   - label: "P2"
-    text: "Replacing saturated fat with polyunsaturated seed oils lowers LDL/ApoB and cardiovascular events, and higher linoleic acid intake is consistently neutral to protective across inflammation, type 2 diabetes, fatty liver, cancer, and cognitive decline."
+    text: "Human outcome evidence shows polyunsaturated seed oils are neutral to protective across cardiometabolic, inflammatory, and chronic-disease endpoints."
     formal: "H(s)"
     links:
       - title: "Seed Oils Across Outcomes"
@@ -31,15 +29,9 @@ premises:
         href: "/articles/saturated-fat"
       - title: "LDL and Heart Disease"
         href: "/articles/ldl-and-heart-disease"
-  - label: "P3"
-    text: "In-vitro lipid oxidation assays, rodent studies, and ecological trends do not override concordant human outcome trials and Mendelian randomization for seed oils."
-    formal: "¬M(s)"
-    links:
-      - title: "Seed Oils: Mechanisms vs. Outcomes"
-        href: "/articles/seed-oils"
 conclusion:
   label: "C"
-  text: "Polyunsaturated seed oils are not a unique driver of chronic disease; replacing saturated fats with seed oils improves cardiometabolic risk when overall calorie balance is controlled."
+  text: "Therefore, polyunsaturated seed oils are not a unique driver of chronic disease in humans."
   formal: "∴ ¬U(s)"
 buildsOn:
   - "mechanisms-cant-override-human-outcomes"

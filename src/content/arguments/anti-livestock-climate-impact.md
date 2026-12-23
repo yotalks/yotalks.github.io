@@ -19,7 +19,7 @@ premises:
     text: "For any food production sector x, if x drives a major share of agricultural warming and ecological damage and reducing x consistently yields the largest dietary cuts in emissions and land use, then shifting diets away from x meaningfully reduces climate and environmental impact."
     formal: "∀x((M(x) ∧ C(x)) → S(x))"
   - label: "P2"
-    text: "Livestock production accounts for a substantial share of anthropogenic warming and the majority of agricultural land use, terrestrial biodiversity loss, acidification, and nutrient water pollution (with grass-fed beef carrying an even larger carbon and land footprint than conventional beef)."
+    text: "Animal agriculture drives a major share of anthropogenic warming and agricultural land, water, and biodiversity damage."
     formal: "M(l)"
     links:
       - title: "Livestock and Climate Change — Livestock's Share"
@@ -27,7 +27,7 @@ premises:
       - title: "Grass-Fed Beef"
         href: "/articles/grass-fed-beef"
   - label: "P3"
-    text: "Across dietary-shift modeling, diets that cut animal foods—especially plant-based and vegan diets—consistently achieve the largest reductions in greenhouse gas emissions and land use."
+    text: "Reducing consumption of animal products consistently produces the largest dietary cuts in greenhouse gas emissions and land use."
     formal: "C(l)"
     links:
       - title: "Livestock and Climate Change — Diet"

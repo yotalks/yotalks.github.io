@@ -5,27 +5,25 @@ summary: "The fine-tuning argument infers a perfect God because life-permitting 
 confidence: 10
 definitions:
   - symbol: "G"
-    meaning: "cosmic fine-tuning uniquely favors a perfect divine creator (God) over an imperfect designer or specific naturalism"
+    meaning: "cosmic fine-tuning uniquely favors a perfect divine creator over an imperfect designer"
   - symbol: "O"
-    meaning: "the universe is well-optimized for life across space and cosmic time rather than barely life-permitting for a tiny stellar sliver"
-  - symbol: "P"
-    meaning: "specific classical theism has an established prior-probability advantage over comparably specific naturalism"
+    meaning: "our universe is well-optimized for life rather than barely life-permitting for a tiny fraction of cosmic history"
 premises:
   - label: "P1"
-    text: "Cosmic fine-tuning uniquely favors a perfect divine creator over an imperfect designer or specific naturalism only if the universe is well-optimized for life and classical theism enjoys a clear prior advantage over comparably specific naturalism."
-    formal: "G → (O ∧ P)"
+    text: "If cosmic fine-tuning uniquely favors a perfect divine creator over an imperfect designer, then our universe is well-optimized for life rather than barely life-permitting for a tiny fraction of cosmic history."
+    formal: "G → O"
     links:
       - title: "Fine Tuning"
         href: "/articles/fine-tuning"
   - label: "P2"
-    text: "Our universe sits close to the edge of the life-permitting range and supports stars for only a tiny fraction of cosmic history—an 'undertuned' universe predicted at least as well by an imperfect, non-divine designer."
+    text: "Our universe is not well-optimized for life; it sits close to the edge of the life-permitting range and supports stars for only a tiny fraction of cosmic history."
     formal: "¬O"
     links:
       - title: "The Undertuning Objection"
         href: "/articles/fine-tuning#the-undertuning-objection"
 conclusion:
   label: "C"
-  text: "Therefore, cosmic fine-tuning does not uniquely establish a perfect divine creator."
+  text: "Therefore, cosmic fine-tuning does not uniquely favor a perfect divine creator over an imperfect designer."
   formal: "∴ ¬G"
 relatedArticles:
   - "fine-tuning"

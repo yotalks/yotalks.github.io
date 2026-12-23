@@ -12,10 +12,10 @@ definitions:
     meaning: "the B-theory of time holds (all moments of spacetime tenselessly coexist)"
 premises:
   - label: "P1"
-    text: "The Kalam cosmological argument establishes that the universe requires a cause only if the universe literally came into being out of non-existence—not merely that it has a first temporal coordinate."
+    text: "If the Kalam cosmological argument establishes that the universe requires an external cause, then the universe literally came into being out of non-existence."
     formal: "K → A"
   - label: "P2"
-    text: "If the B-theory of time holds, spacetime exists tenselessly across all moments like a yardstick with a first inch, so the universe does not 'come into being' in the dynamic A-theory sense."
+    text: "If the B-theory of time holds, then the universe did not literally come into being out of non-existence."
     formal: "B → ¬A"
 conclusion:
   label: "C"

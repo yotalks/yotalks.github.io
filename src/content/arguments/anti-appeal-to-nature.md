@@ -26,10 +26,10 @@ premises:
       - title: "Appeal to Nature"
         href: "/articles/appeal-to-nature"
   - label: "P2"
-    text: "Humans normally undergo biological senescence (aging)."
+    text: "Humans normally undergo biological senescence."
     formal: "P(s)"
   - label: "P3"
-    text: "Biological senescence results in death—a negative health outcome (humans are not immortal)."
+    text: "Biological senescence results in death, which is a negative health outcome."
     formal: "Q(s,d)"
     links:
       - title: "The Reductio"

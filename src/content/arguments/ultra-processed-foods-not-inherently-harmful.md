@@ -25,7 +25,7 @@ premises:
     text: "If every ultra-processed food worsened health independent of context, then no ultra-processed food could improve health or functional outcomes in human studies."
     formal: "P → ¬B"
   - label: "P3"
-    text: "Specific ultra-processed foods—such as whey protein isolate, yeast extracts, and certain processed fruit and vegetable juices—improve health or functional outcomes in human studies, while harms on ultra-processed diets reflect excess calorie intake, lower thermic effect, and nutrient displacement rather than intrinsic toxicity of processing."
+    text: "Some ultra-processed foods demonstrably improve health or functional outcomes in controlled human studies."
     formal: "B"
     links:
       - title: "Ultra-processed food and additives — Feeding trials"

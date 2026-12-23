@@ -16,7 +16,7 @@ premises:
       - title: "Metaethics — Is God-Based Morality Objective?"
         href: "/articles/metaethics#is-god-based-morality-objective"
   - label: "P2"
-    text: "Defining goodness as what God desires makes morality dependent on a mind (inviting arbitrariness unless morality exists external to God's mind), and claiming infallible certainty about God's word is itself a fallible human reading."
+    text: "Grounding morality in God's desires makes morality mind-dependent while leaving human readings of divine revelation fallible."
     formal: "M"
 conclusion:
   label: "C"
