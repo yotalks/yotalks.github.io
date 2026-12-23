@@ -1,6 +1,7 @@
 ---
 title: "Propofol"
-area: "Animal Ethics"
+area: "Ethics & Society"
+subtopic: "Animal Ethics"
 bottomLine: "Propofol contains egg lecithin, but a typical procedure uses less than one egg's worth and sends very little money to animal agriculture. When no suitable alternative is available, the benefit of a medically necessary procedure very likely outweighs that cost."
 tags:
   - "animals"

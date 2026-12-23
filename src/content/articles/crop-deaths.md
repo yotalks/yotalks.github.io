@@ -1,6 +1,7 @@
 ---
 title: "Crop Deaths"
-area: "Animal Ethics"
+area: "Ethics & Society"
+subtopic: "Animal Ethics"
 bottomLine: "There is no evidence that plant agriculture kills more animals than animal agriculture or wildland. Claims favoring pasture-raised beef misread source mortality rates, ignore pasture land requirements, and overstate Australian mouse plagues by a factor of ~43. Per million calories, beef costs ~29 animal lives and chicken ~251, versus under 3 for grains, fruits, or vegetables."
 tags:
   - animal-ethics

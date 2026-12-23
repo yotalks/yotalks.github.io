@@ -1,6 +1,7 @@
 ---
 title: "Hypocrisy arguments against veganism"
-area: "Animal Ethics"
+area: "Ethics & Society"
+subtopic: "Animal Ethics"
 bottomLine: "Hypocrisy arguments claim vegans violate their own values by buying crops, phones or clothes. Even if that were true, it wouldn't make eating animals okay. These arguments also usually fail on their own terms: they misstate what vegans value, assume an empirical claim nobody has shown, or confuse \"something better exists\" with \"this makes things worse.\" Vegans shouldn't answer with intention or necessity, because those replies fail too."
 tags:
   - "animals"

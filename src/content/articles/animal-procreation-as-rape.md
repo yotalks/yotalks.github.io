@@ -1,6 +1,7 @@
 ---
 title: "Animal Procreation as Rape"
-area: "Animal Ethics"
+area: "Ethics & Society"
+subtopic: "Animal Ethics"
 bottomLine: "Whether animal sex is rape depends on a theory of rape. If informed consent is only required when at least one party is capable of it, sex between beings who can't consent but intend to breed needn't be rape. Some animals have sex voluntarily, so not all animal sex is rape, though there's no strict criterion for telling which is."
 tags:
   - "animals"

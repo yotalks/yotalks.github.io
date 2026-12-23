@@ -1,6 +1,7 @@
 ---
 title: "Animal agriculture subsidies"
-area: "Animal Ethics"
+area: "Ethics & Society"
+subtopic: "Animal Ethics"
 bottomLine: "Not buying animal products doesn't just lead the government to buy them instead. US livestock subsidies are mostly disaster and emergency payments, like insurance against droughts and catastrophes. Dairy is the main exception, but its price-support payments only covered part of a price drop, on a capped amount of milk, so falling demand still cuts farmers' revenue. The current dairy program works more like insurance that farmers pay into."
 tags:
   - "animals"

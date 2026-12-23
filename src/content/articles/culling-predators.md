@@ -1,6 +1,7 @@
 ---
 title: "Culling Predators"
-area: "Animal Ethics"
+area: "Ethics & Society"
+subtopic: "Animal Ethics"
 bottomLine: "If animals have a right not to be hunted, killing predators to protect prey can be justified, and claims that removing predators would collapse ecosystems (like the Yellowstone wolves story) are overstated. And vegans who defend predation face a problem: by a standard definition of predation, animal agriculture counts too."
 tags:
   - "animals"

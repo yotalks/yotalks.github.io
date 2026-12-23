@@ -1,6 +1,7 @@
 ---
 title: "Animal Rights"
-area: "Animal Ethics"
+area: "Ethics & Society"
+subtopic: "Animal Ethics"
 bottomLine: "Animal rights follow as the logical extension of trait-adjusted human rights. Unless someone can name a morally relevant trait that justifies denying basic protection to non-human animals without licensing equivalent harm against humans who lack that trait, farming and killing sentient animals for food is inconsistent."
 tags:
   - animal-ethics

@@ -1,6 +1,7 @@
 ---
 title: "Vandalizing zoos"
-area: "Animal Ethics"
+area: "Ethics & Society"
+subtopic: "Animal Ethics"
 bottomLine: "Vandalizing zoos diverts their funds toward cleanup and repairs instead of animal care, increasing the risk of harm to the captive animals."
 tags:
   - "animals"

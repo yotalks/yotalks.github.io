@@ -1,6 +1,7 @@
 ---
 title: "Foie gras production"
-area: "Animal Ethics"
+area: "Ethics & Society"
+subtopic: "Animal Ethics"
 bottomLine: "Foie gras relies on tube force-feeding of ducks and geese; EU welfare assessments found birds show clear avoidance behavior before and after force-feeding."
 tags:
   - "animals"

@@ -1,6 +1,7 @@
 ---
 title: "Rewilding"
-area: "Animal Ethics"
+area: "Ethics & Society"
+subtopic: "Animal Ethics"
 bottomLine: "Extending trait-adjusted human rights to animals implies animals have a right not to be bred into wild conditions full of predation and suffering."
 tags:
   - "animals"

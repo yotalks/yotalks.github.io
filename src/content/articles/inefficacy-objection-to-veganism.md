@@ -1,6 +1,7 @@
 ---
 title: "Inefficacy objection to veganism"
-area: "Animal Ethics"
+area: "Ethics & Society"
+subtopic: "Animal Ethics"
 bottomLine: "The inefficacy objection says one person's purchases are too small to change how many animals are raised. But if a purchase has a 1/n chance of triggering a production change of n animals, its expected impact is about one animal, and over a lifetime even low consumers are likely to trigger a threshold."
 tags:
   - "animals"

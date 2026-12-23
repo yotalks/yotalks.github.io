@@ -4,7 +4,6 @@ import { glob } from 'astro/loaders';
 export const AREAS = [
   'Exercise Science',
   'Nutrition & Health',
-  'Animal Ethics',
   'Ethics & Society',
   'Philosophy & Science',
   'Research Methods',

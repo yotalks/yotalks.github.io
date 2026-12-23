@@ -1,6 +1,7 @@
 ---
 title: "Vegan Bivalves"
-area: "Animal Ethics"
+area: "Ethics & Society"
+subtopic: "Animal Ethics"
 bottomLine: "If animal rights are grounded in sentience as the extension of trait-adjusted human rights, non-sentient bivalves (such as farmed oysters and mussels, which lack brains and centralized nervous systems) fall outside the scope of sentient moral patients."
 tags:
   - animal-ethics

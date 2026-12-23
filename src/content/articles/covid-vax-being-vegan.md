@@ -1,6 +1,7 @@
 ---
 title: "COVID vax being vegan"
-area: "Animal Ethics"
+area: "Ethics & Society"
+subtopic: "Animal Ethics"
 bottomLine: "COVID vaccination can be compatible with veganism: manufacturing ingredients and animal testing are separate issues. Under the assumptions used here, the estimated human benefit greatly exceeds the animal-testing cost, including with sentience weighting. On utilitarian or threshold-deontological views, necessary animal testing can therefore be justified."
 tags:
   - "animals"

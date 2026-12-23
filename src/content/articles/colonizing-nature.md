@@ -1,6 +1,7 @@
 ---
 title: "Colonizing nature"
-area: "Animal Ethics"
+area: "Ethics & Society"
+subtopic: "Animal Ethics"
 bottomLine: "Because wild sentient life involves widespread predation and starvation, non-violently displacing nature is preferable to preserving it."
 tags:
   - "animals"
