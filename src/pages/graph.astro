@@ -1,0 +1,56 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import ConnectionGraph from '../components/ConnectionGraph.astro';
+import { buildKnowledgeGraph } from '../lib/graph';
+
+const graph = await buildKnowledgeGraph();
+const args = graph.nodes.filter((n) => n.type === 'argument');
+const articles = graph.nodes.filter((n) => n.type === 'article');
+---
+
+<BaseLayout title="Graph — YO Teaches" description="Interactive map of interconnected arguments and evidence articles.">
+  <header class="graph-page-head">
+    <div class="eyebrow">
+      {args.length} arguments · {articles.length} articles · {graph.edges.length} links
+    </div>
+    <h1>Knowledge Graph</h1>
+    <p>
+      Hover over any node to highlight its direct connections. Click any diamond (argument) or
+      circle (article) to jump straight into it.
+    </p>
+  </header>
+
+  <ConnectionGraph
+    nodes={graph.nodes}
+    edges={graph.edges}
+    height={560}
+    title="All arguments & articles"
+  />
+</BaseLayout>
+
+<style>
+  .graph-page-head {
+    max-width: 640px;
+    margin-bottom: 1.5rem;
+  }
+
+  .eyebrow {
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+    color: var(--accent);
+    margin-bottom: 0.45rem;
+  }
+
+  .graph-page-head h1 {
+    margin: 0 0 0.5rem;
+    font-size: 2rem;
+    font-weight: 600;
+    letter-spacing: -0.03em;
+  }
+
+  .graph-page-head p {
+    margin: 0;
+    color: var(--text-muted);
+    font-size: 0.95rem;
+  }
+</style>

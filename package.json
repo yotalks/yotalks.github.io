@@ -1,0 +1,16 @@
+{
+  "name": "yo-site",
+  "type": "module",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "deploy": "node scripts/deploy-pages.mjs",
+    "studio": "node studio/server.mjs"
+  },
+  "dependencies": {
+    "astro": "^5.7.0"
+  }
+}

@@ -1,0 +1,409 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import ConnectionGraph from '../../components/ConnectionGraph.astro';
+import { getCollection, render } from 'astro:content';
+import { buildKnowledgeGraph, getLocalSubgraph } from '../../lib/graph';
+
+export async function getStaticPaths() {
+  const args = await getCollection('arguments');
+  return args.map((entry) => ({
+    params: { slug: entry.id },
+    props: { entry },
+  }));
+}
+
+const { entry } = Astro.props;
+const { Content } = await render(entry);
+const hasBody = (entry.body ?? '').trim().length > 0;
+
+const graph = await buildKnowledgeGraph();
+const focusId = `argument:${entry.id}`;
+const outgoing = graph.outgoing.get(focusId) ?? [];
+const incoming = graph.incoming.get(focusId) ?? [];
+const subgraph = getLocalSubgraph(graph, focusId);
+---
+
+<BaseLayout title={`${entry.data.title} — YO Teaches`} description={entry.data.summary}>
+  <article class="reading-shell">
+    <div class="arg-nav">
+      <a href="/arguments" class="back-link">← Arguments</a>
+      <a href={`/arguments?area=${encodeURIComponent(entry.data.area)}`} class="pill">
+        {entry.data.area}
+      </a>
+    </div>
+
+    <header class="arg-header">
+      <h1>{entry.data.title}</h1>
+
+      <div class="arg-meta-row">
+        <span>{entry.data.premises.length} premises</span>
+        {entry.data.definitions.length > 0 && (
+          <>
+            <span>·</span>
+            <span>{entry.data.definitions.length} definitions</span>
+          </>
+        )}
+        {entry.data.proofUrl && (
+          <>
+            <span>·</span>
+            <a href={entry.data.proofUrl} target="_blank" rel="noopener noreferrer" class="proof-link">
+              proof tree ↗
+            </a>
+          </>
+        )}
+      </div>
+
+      <div class="confidence-row">
+        <span class="confidence-label">confidence</span>
+        <span class="confidence-dots" aria-label={`${entry.data.confidence} out of 10`}>
+          {Array.from({ length: 10 }).map((_, i) => (
+            <span class={`confidence-dot ${i < entry.data.confidence ? 'filled' : ''}`} />
+          ))}
+        </span>
+        <span class="confidence-val">{entry.data.confidence}/10</span>
+      </div>
+    </header>
+
+    <div class="bottom-line">
+      <div class="bottom-line-label">Summary</div>
+      <p>{entry.data.summary}</p>
+    </div>
+
+    {entry.data.definitions.length > 0 && (
+      <section class="defs-section" aria-label="Definitions">
+        <h2 class="section-kicker">Definitions</h2>
+        <div class="defs-table-wrap">
+          <table class="defs-table">
+            <thead>
+              <tr>
+                <th>Symbol</th>
+                <th>Definition</th>
+              </tr>
+            </thead>
+            <tbody>
+              {entry.data.definitions.map((def) => (
+                <tr>
+                  <td class="def-symbol">{def.symbol}</td>
+                  <td>{def.meaning}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </section>
+    )}
+
+    <section class="premises-section" aria-label="Argument structure">
+      <h2 class="section-kicker">Structure</h2>
+      <div class="premises-stack">
+        {entry.data.premises.map((p) => (
+          <div class="premise-card">
+            <div class="premise-badge">{p.label}</div>
+            <div class="premise-body">
+              <p class="premise-text">{p.text}</p>
+              {p.formal && <div class="premise-formal">{p.formal}</div>}
+              {p.links.length > 0 && (
+                <div class="premise-links">
+                  {p.links.map((l) => (
+                    <a href={l.href} class="evidence-chip">
+                      <span>↗</span>
+                      <span>{l.title}</span>
+                    </a>
+                  ))}
+                </div>
+              )}
+            </div>
+          </div>
+        ))}
+
+        <div class="premise-card conclusion-card">
+          <div class="premise-badge conclusion-badge">{entry.data.conclusion.label}</div>
+          <div class="premise-body">
+            <p class="premise-text">{entry.data.conclusion.text}</p>
+            {entry.data.conclusion.formal && (
+              <div class="premise-formal">{entry.data.conclusion.formal}</div>
+            )}
+          </div>
+        </div>
+      </div>
+    </section>
+
+    {hasBody && (
+      <section class="notes-section">
+        <div class="prose">
+          <Content />
+        </div>
+      </section>
+    )}
+
+    {subgraph.nodes.length > 1 && (
+      <ConnectionGraph
+        nodes={subgraph.nodes}
+        edges={subgraph.edges}
+        focusId={focusId}
+        height={260}
+        title="Local connections"
+      />
+    )}
+
+    {(outgoing.length > 0 || incoming.length > 0) && (
+      <section class="connections-grid" aria-label="Related notes and backlinks">
+        <div class="conn-panel">
+          <h3 class="conn-title">Linked evidence &amp; arguments ({outgoing.length})</h3>
+          {outgoing.length > 0 ? (
+            <ul class="conn-list">
+              {outgoing.map((n) => (
+                <li class="conn-item">
+                  <a href={n.href}>
+                    <span class="conn-item-title">{n.title}</span>
+                    <span class={`conn-item-type ${n.type === 'argument' ? 'arg' : ''}`}>
+                      {n.type === 'argument' ? 'ARG' : 'ARTICLE'}
+                    </span>
+                  </a>
+                </li>
+              ))}
+            </ul>
+          ) : (
+            <p class="conn-empty">No outgoing links yet.</p>
+          )}
+        </div>
+
+        <div class="conn-panel">
+          <h3 class="conn-title">Referenced by ({incoming.length})</h3>
+          {incoming.length > 0 ? (
+            <ul class="conn-list">
+              {incoming.map((n) => (
+                <li class="conn-item">
+                  <a href={n.href}>
+                    <span class="conn-item-title">{n.title}</span>
+                    <span class={`conn-item-type ${n.type === 'argument' ? 'arg' : ''}`}>
+                      {n.type === 'argument' ? 'ARG' : 'ARTICLE'}
+                    </span>
+                  </a>
+                </li>
+              ))}
+            </ul>
+          ) : (
+            <p class="conn-empty">No incoming backlinks yet.</p>
+          )}
+        </div>
+      </section>
+    )}
+  </article>
+</BaseLayout>
+
+<style>
+  .arg-nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 2rem;
+  }
+
+  .back-link {
+    font-family: var(--font-mono);
+    font-size: 0.8rem;
+    color: var(--text-muted);
+    transition: color 140ms ease;
+  }
+
+  .back-link:hover {
+    color: var(--accent);
+  }
+
+  .arg-header {
+    text-align: center;
+    margin-bottom: 2rem;
+  }
+
+  .arg-header h1 {
+    margin: 0 0 0.8rem;
+    font-size: clamp(1.75rem, 3.8vw, 2.35rem);
+    font-weight: 600;
+    line-height: 1.18;
+    letter-spacing: -0.03em;
+  }
+
+  .arg-meta-row {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    font-family: var(--font-mono);
+    font-size: 0.78rem;
+    color: var(--text-dim);
+    margin-bottom: 0.85rem;
+  }
+
+  .proof-link {
+    color: var(--accent);
+    text-decoration: underline;
+    text-decoration-color: var(--accent-border);
+    text-underline-offset: 3px;
+  }
+
+  .confidence-row {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.55rem;
+    font-family: var(--font-mono);
+    font-size: 0.76rem;
+    color: var(--text-muted);
+  }
+
+  .confidence-label {
+    color: var(--text-dim);
+  }
+
+  .confidence-val {
+    color: var(--accent);
+  }
+
+  .section-kicker {
+    font-family: var(--font-mono);
+    font-size: 0.74rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--text-dim);
+    font-weight: 500;
+    margin: 2.25rem 0 0.85rem;
+  }
+
+  .defs-table-wrap {
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    overflow: hidden;
+    background: var(--bg-elevated);
+  }
+
+  .defs-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.92rem;
+  }
+
+  .defs-table th,
+  .defs-table td {
+    padding: 0.75rem 1rem;
+    text-align: left;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .defs-table th {
+    font-family: var(--font-mono);
+    font-size: 0.72rem;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--text-dim);
+    background: var(--bg-subtle);
+  }
+
+  .defs-table tr:last-child td {
+    border-bottom: none;
+  }
+
+  .def-symbol {
+    font-family: var(--font-mono);
+    font-weight: 600;
+    color: var(--accent);
+    white-space: nowrap;
+    width: 120px;
+  }
+
+  .premises-stack {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+  }
+
+  .premise-card {
+    display: grid;
+    grid-template-columns: 44px 1fr;
+    gap: 0.9rem;
+    padding: 1.1rem 1.2rem;
+    border-radius: var(--radius);
+    border: 1px solid var(--border);
+    background: var(--bg-elevated);
+  }
+
+  .conclusion-card {
+    border-color: var(--accent-border);
+    background: var(--accent-soft);
+  }
+
+  .premise-badge {
+    width: 36px;
+    height: 30px;
+    border-radius: var(--radius-sm);
+    border: 1px solid var(--border-strong);
+    background: var(--bg-subtle);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: var(--font-mono);
+    font-size: 0.76rem;
+    font-weight: 600;
+    color: var(--text-muted);
+    margin-top: 2px;
+  }
+
+  .conclusion-badge {
+    border-color: var(--accent-border);
+    background: var(--accent);
+    color: #052e16;
+  }
+
+  .premise-text {
+    margin: 0;
+    font-size: 0.97rem;
+    line-height: 1.62;
+    color: var(--text);
+  }
+
+  .premise-formal {
+    margin-top: 0.5rem;
+    font-family: var(--font-mono);
+    font-size: 0.82rem;
+    color: var(--accent);
+    opacity: 0.9;
+  }
+
+  .premise-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.45rem;
+    margin-top: 0.75rem;
+  }
+
+  .evidence-chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.3rem;
+    font-family: var(--font-mono);
+    font-size: 0.72rem;
+    padding: 0.24rem 0.6rem;
+    border-radius: var(--radius-sm);
+    border: 1px solid var(--border-strong);
+    background: var(--bg-subtle);
+    color: var(--text-secondary);
+    transition: border-color 140ms ease, color 140ms ease;
+  }
+
+  .evidence-chip:hover {
+    border-color: var(--accent-border);
+    color: var(--accent);
+  }
+
+  .notes-section {
+    margin-top: 2.5rem;
+    padding-top: 0.5rem;
+  }
+
+  .conn-empty {
+    margin: 0;
+    font-size: 0.84rem;
+    color: var(--text-dim);
+  }
+</style>

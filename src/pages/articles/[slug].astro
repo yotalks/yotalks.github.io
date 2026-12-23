@@ -1,0 +1,148 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import ConnectionGraph from '../../components/ConnectionGraph.astro';
+import { getCollection, render } from 'astro:content';
+import { buildKnowledgeGraph, getLocalSubgraph } from '../../lib/graph';
+
+export async function getStaticPaths() {
+  const articles = await getCollection('articles');
+  return articles.map((entry) => ({
+    params: { slug: entry.id },
+    props: { entry },
+  }));
+}
+
+const { entry } = Astro.props;
+const { Content } = await render(entry);
+
+const graph = await buildKnowledgeGraph();
+const focusId = `article:${entry.id}`;
+const outgoing = graph.outgoing.get(focusId) ?? [];
+const incoming = graph.incoming.get(focusId) ?? [];
+const subgraph = getLocalSubgraph(graph, focusId);
+---
+
+<BaseLayout title={`${entry.data.title} — YO Teaches`} description={entry.data.bottomLine}>
+  <article class="reading-shell">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="/articles">Articles</a>
+      <span>/</span>
+      <a href={`/articles?area=${encodeURIComponent(entry.data.area)}`}>{entry.data.area}</a>
+    </nav>
+
+    <header class="article-header">
+      <h1>{entry.data.title}</h1>
+      {entry.data.tags.length > 0 && (
+        <div class="article-tags">
+          {entry.data.tags.map((tag) => (
+            <span class="pill">#{tag}</span>
+          ))}
+        </div>
+      )}
+    </header>
+
+    <div class="bottom-line">
+      <div class="bottom-line-label">Bottom line</div>
+      <p>{entry.data.bottomLine}</p>
+    </div>
+
+    <div class="prose">
+      <Content />
+    </div>
+
+    {subgraph.nodes.length > 1 && (
+      <ConnectionGraph
+        nodes={subgraph.nodes}
+        edges={subgraph.edges}
+        focusId={focusId}
+        height={260}
+        title="Local connections"
+      />
+    )}
+
+    {(outgoing.length > 0 || incoming.length > 0) && (
+      <section class="connections-grid" aria-label="Connections and backlinks">
+        <div class="conn-panel">
+          <h3 class="conn-title">Connections ({outgoing.length})</h3>
+          {outgoing.length > 0 ? (
+            <ul class="conn-list">
+              {outgoing.map((n) => (
+                <li class="conn-item">
+                  <a href={n.href}>
+                    <span class="conn-item-title">{n.title}</span>
+                    <span class={`conn-item-type ${n.type === 'argument' ? 'arg' : ''}`}>
+                      {n.type === 'argument' ? 'ARG' : 'ARTICLE'}
+                    </span>
+                  </a>
+                </li>
+              ))}
+            </ul>
+          ) : (
+            <p class="conn-empty">No outgoing connections yet.</p>
+          )}
+        </div>
+
+        <div class="conn-panel">
+          <h3 class="conn-title">Referenced by ({incoming.length})</h3>
+          {incoming.length > 0 ? (
+            <ul class="conn-list">
+              {incoming.map((n) => (
+                <li class="conn-item">
+                  <a href={n.href}>
+                    <span class="conn-item-title">{n.title}</span>
+                    <span class={`conn-item-type ${n.type === 'argument' ? 'arg' : ''}`}>
+                      {n.type === 'argument' ? 'ARG' : 'ARTICLE'}
+                    </span>
+                  </a>
+                </li>
+              ))}
+            </ul>
+          ) : (
+            <p class="conn-empty">No incoming backlinks yet.</p>
+          )}
+        </div>
+      </section>
+    )}
+  </article>
+</BaseLayout>
+
+<style>
+  .breadcrumb {
+    display: flex;
+    align-items: center;
+    gap: 0.45rem;
+    font-family: var(--font-mono);
+    font-size: 0.78rem;
+    color: var(--text-dim);
+    margin-bottom: 1.5rem;
+  }
+
+  .breadcrumb a {
+    color: var(--text-muted);
+    transition: color 140ms ease;
+  }
+
+  .breadcrumb a:hover {
+    color: var(--accent);
+  }
+
+  .article-header h1 {
+    margin: 0 0 0.85rem;
+    font-size: clamp(1.75rem, 3.8vw, 2.35rem);
+    font-weight: 600;
+    line-height: 1.18;
+    letter-spacing: -0.03em;
+  }
+
+  .article-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+  }
+
+  .conn-empty {
+    margin: 0;
+    font-size: 0.84rem;
+    color: var(--text-dim);
+  }
+</style>

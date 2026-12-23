@@ -1,0 +1,400 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { getCollection } from 'astro:content';
+import { buildKnowledgeGraph } from '../../lib/graph';
+
+const [args, graph] = await Promise.all([
+  getCollection('arguments'),
+  buildKnowledgeGraph(),
+]);
+
+const areas = [...new Set(args.map((a) => a.data.area))].sort();
+const items = args
+  .map((a) => ({
+    id: a.id,
+    title: a.data.title,
+    area: a.data.area,
+    summary: a.data.summary,
+    confidence: a.data.confidence,
+    premiseCount: a.data.premises.length,
+    definitionCount: a.data.definitions.length,
+    linkCount:
+      (graph.outgoing.get(`argument:${a.id}`)?.length ?? 0) +
+      (graph.incoming.get(`argument:${a.id}`)?.length ?? 0),
+    searchBlob: [
+      a.data.title,
+      a.data.area,
+      a.data.summary,
+      ...a.data.premises.map((p) => p.text),
+      a.data.conclusion.text,
+    ]
+      .join(' ')
+      .toLowerCase(),
+  }))
+  .sort((a, b) => b.confidence - a.confidence);
+---
+
+<BaseLayout title="Arguments — YO Teaches" description="Structured arguments with premises, definitions, confidence ratings, and linked evidence.">
+  <div class="args-shell">
+    <header class="page-head">
+      <div class="page-eyebrow">{items.length} structured arguments</div>
+      <h1>Arguments</h1>
+      <p>
+        Premise-by-premise breakdowns across exercise science, nutrition, and ethics—each linked
+        directly to supporting evidence notes.
+      </p>
+    </header>
+
+    <div class="controls-bar">
+      <div class="search-box">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="color: var(--text-dim);">
+          <circle cx="11" cy="11" r="8"></circle>
+          <path d="m21 21-4.3-4.3"></path>
+        </svg>
+        <input
+          type="text"
+          id="arg-search"
+          placeholder="Filter arguments or premises..."
+          autocomplete="off"
+        />
+        <button type="button" id="arg-clear" class="clear-btn" aria-label="Clear filter" hidden>×</button>
+      </div>
+
+      <label class="sort-wrap">
+        <span>Sort</span>
+        <select id="arg-sort">
+          <option value="confidence">Confidence</option>
+          <option value="alpha">Alphabetical</option>
+          <option value="premises">Premises</option>
+          <option value="links">Connections</option>
+        </select>
+      </label>
+    </div>
+
+    <div class="area-pills" role="tablist" aria-label="Filter by topic area">
+      <button type="button" class="filter-pill active" data-area="all">All</button>
+      {
+        areas.map((area) => (
+          <button type="button" class="filter-pill" data-area={area}>
+            {area}
+          </button>
+        ))
+      }
+    </div>
+
+    <div class="args-list" id="args-list">
+      {
+        items.map((item) => (
+          <a
+            href={`/arguments/${item.id}`}
+            class="arg-card"
+            data-area={item.area}
+            data-title={item.title.toLowerCase()}
+            data-confidence={item.confidence}
+            data-premises={item.premiseCount}
+            data-links={item.linkCount}
+            data-search={item.searchBlob}
+          >
+            <div class="arg-card-top">
+              <span class="pill">{item.area}</span>
+              <span class="confidence-meter" title={`Confidence ${item.confidence}/10`}>
+                <span class="confidence-dots">
+                  {Array.from({ length: 10 }).map((_, i) => (
+                    <span class={`confidence-dot ${i < item.confidence ? 'filled' : ''}`} />
+                  ))}
+                </span>
+                <span>{item.confidence}/10</span>
+              </span>
+            </div>
+
+            <h2>{item.title}</h2>
+            <p class="arg-summary">{item.summary}</p>
+
+            <div class="arg-card-meta">
+              <span>{item.premiseCount} premises</span>
+              {item.definitionCount > 0 && (
+                <>
+                  <span>·</span>
+                  <span>{item.definitionCount} definitions</span>
+                </>
+              )}
+              <span>·</span>
+              <span>
+                {item.linkCount} {item.linkCount === 1 ? 'connection' : 'connections'}
+              </span>
+            </div>
+          </a>
+        ))
+      }
+    </div>
+
+    <div id="args-empty" class="empty-state" hidden>
+      No arguments match your filter.
+    </div>
+  </div>
+</BaseLayout>
+
+<script is:inline>
+  (function () {
+    const searchInput = document.getElementById('arg-search');
+    const clearBtn = document.getElementById('arg-clear');
+    const sortSelect = document.getElementById('arg-sort');
+    const list = document.getElementById('args-list');
+    const emptyEl = document.getElementById('args-empty');
+    const pills = Array.from(document.querySelectorAll('.filter-pill'));
+    const cards = Array.from(list.querySelectorAll('.arg-card'));
+
+    let selectedArea = 'all';
+
+    // Support URL ?area=
+    const params = new URLSearchParams(window.location.search);
+    const initialArea = params.get('area');
+    if (initialArea) {
+      const hit = pills.find((p) => p.dataset.area === initialArea);
+      if (hit) {
+        selectedArea = initialArea;
+        pills.forEach((p) => p.classList.toggle('active', p === hit));
+      }
+    }
+
+    function applyFilterAndSort() {
+      const q = searchInput.value.trim().toLowerCase();
+      clearBtn.hidden = !q;
+
+      const mode = sortSelect.value;
+      const sorted = [...cards].sort((a, b) => {
+        if (mode === 'alpha') {
+          return a.dataset.title.localeCompare(b.dataset.title);
+        }
+        if (mode === 'premises') {
+          return Number(b.dataset.premises) - Number(a.dataset.premises);
+        }
+        if (mode === 'links') {
+          return Number(b.dataset.links) - Number(a.dataset.links);
+        }
+        return Number(b.dataset.confidence) - Number(a.dataset.confidence);
+      });
+
+      let visible = 0;
+      for (const card of sorted) {
+        const areaOk = selectedArea === 'all' || card.dataset.area === selectedArea;
+        const queryOk = !q || card.dataset.search.includes(q);
+        const show = areaOk && queryOk;
+        card.hidden = !show;
+        if (show) visible += 1;
+        list.appendChild(card);
+      }
+
+      emptyEl.hidden = visible > 0;
+    }
+
+    searchInput.addEventListener('input', applyFilterAndSort);
+    clearBtn.addEventListener('click', () => {
+      searchInput.value = '';
+      applyFilterAndSort();
+      searchInput.focus();
+    });
+    sortSelect.addEventListener('change', applyFilterAndSort);
+
+    pills.forEach((pill) => {
+      pill.addEventListener('click', () => {
+        selectedArea = pill.dataset.area;
+        pills.forEach((p) => p.classList.toggle('active', p === pill));
+        applyFilterAndSort();
+      });
+    });
+
+    applyFilterAndSort();
+  })();
+</script>
+
+<style>
+  .args-shell {
+    max-width: 760px;
+    margin: 0 auto;
+  }
+
+  .page-head {
+    margin-bottom: 1.75rem;
+  }
+
+  .page-eyebrow {
+    font-family: var(--font-mono);
+    font-size: 0.74rem;
+    color: var(--accent);
+    margin-bottom: 0.5rem;
+  }
+
+  .page-head h1 {
+    margin: 0 0 0.5rem;
+    font-size: 2rem;
+    font-weight: 600;
+    letter-spacing: -0.03em;
+  }
+
+  .page-head p {
+    margin: 0;
+    color: var(--text-muted);
+    font-size: 0.96rem;
+  }
+
+  .controls-bar {
+    display: flex;
+    gap: 0.75rem;
+    flex-wrap: wrap;
+    margin-bottom: 0.9rem;
+  }
+
+  .search-box {
+    flex: 1;
+    min-width: 220px;
+    display: flex;
+    align-items: center;
+    gap: 0.55rem;
+    padding: 0 0.8rem;
+    height: 40px;
+    border-radius: var(--radius-sm);
+    border: 1px solid var(--border);
+    background: var(--bg-elevated);
+    transition: border-color 140ms ease;
+  }
+
+  .search-box:focus-within {
+    border-color: var(--accent-border);
+  }
+
+  .search-box input {
+    flex: 1;
+    background: transparent;
+    border: none;
+    outline: none;
+    font-size: 0.9rem;
+  }
+
+  .clear-btn {
+    border: none;
+    background: transparent;
+    color: var(--text-dim);
+    font-size: 1.15rem;
+    cursor: pointer;
+    line-height: 1;
+    padding: 0 0.2rem;
+  }
+
+  .clear-btn:hover {
+    color: var(--text);
+  }
+
+  .sort-wrap {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    height: 40px;
+    padding: 0 0.75rem;
+    border-radius: var(--radius-sm);
+    border: 1px solid var(--border);
+    background: var(--bg-elevated);
+    font-size: 0.82rem;
+    color: var(--text-dim);
+  }
+
+  .sort-wrap select {
+    background: var(--bg-elevated);
+    border: none;
+    outline: none;
+    font-size: 0.86rem;
+    color: var(--text);
+    cursor: pointer;
+  }
+
+  .area-pills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.45rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .filter-pill {
+    padding: 0.32rem 0.72rem;
+    border-radius: 999px;
+    border: 1px solid var(--border);
+    background: transparent;
+    color: var(--text-muted);
+    font-size: 0.8rem;
+    cursor: pointer;
+    transition: all 140ms ease;
+  }
+
+  .filter-pill:hover {
+    border-color: var(--border-strong);
+    color: var(--text);
+  }
+
+  .filter-pill.active {
+    border-color: var(--accent-border);
+    background: var(--accent-soft);
+    color: var(--accent);
+  }
+
+  .args-list {
+    display: flex;
+    flex-direction: column;
+    gap: 0.9rem;
+  }
+
+  .arg-card {
+    display: block;
+    padding: 1.35rem 1.45rem;
+    border-radius: var(--radius);
+    border: 1px solid var(--border);
+    background: var(--bg-elevated);
+    transition: border-color 150ms ease, background-color 150ms ease, transform 150ms ease;
+  }
+
+  .arg-card:hover {
+    border-color: var(--accent-border);
+    background: var(--bg-subtle);
+    transform: translateY(-1px);
+  }
+
+  .arg-card-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem;
+    margin-bottom: 0.8rem;
+    flex-wrap: wrap;
+  }
+
+  .arg-card h2 {
+    margin: 0 0 0.5rem;
+    font-size: 1.18rem;
+    font-weight: 600;
+    letter-spacing: -0.02em;
+    color: var(--text);
+  }
+
+  .arg-summary {
+    margin: 0 0 1rem;
+    color: var(--text-muted);
+    font-size: 0.93rem;
+    line-height: 1.62;
+  }
+
+  .arg-card-meta {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-family: var(--font-mono);
+    font-size: 0.74rem;
+    color: var(--text-dim);
+  }
+
+  .empty-state {
+    padding: 3rem 1rem;
+    text-align: center;
+    color: var(--text-dim);
+    border: 1px dashed var(--border);
+    border-radius: var(--radius);
+  }
+</style>

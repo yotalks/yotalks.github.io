@@ -1,0 +1,313 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import ConnectionGraph from '../components/ConnectionGraph.astro';
+import { getCollection } from 'astro:content';
+import { buildKnowledgeGraph } from '../lib/graph';
+
+const [args, articles, graph] = await Promise.all([
+  getCollection('arguments'),
+  getCollection('articles'),
+  buildKnowledgeGraph(),
+]);
+
+const sortedArgs = [...args].sort((a, b) => b.data.confidence - a.data.confidence);
+
+// Group counts by area
+const areaCounts = new Map<string, { arguments: number; articles: number }>();
+for (const a of args) {
+  const entry = areaCounts.get(a.data.area) ?? { arguments: 0, articles: 0 };
+  entry.arguments += 1;
+  areaCounts.set(a.data.area, entry);
+}
+for (const t of articles) {
+  const entry = areaCounts.get(t.data.area) ?? { arguments: 0, articles: 0 };
+  entry.articles += 1;
+  areaCounts.set(t.data.area, entry);
+}
+const activeAreas = [...areaCounts.entries()];
+---
+
+<BaseLayout title="YO Teaches — Arguments & Articles">
+  <section class="hero">
+    <div class="hero-eyebrow">
+      <span>{args.length} arguments</span>
+      <span class="sep">·</span>
+      <span>{articles.length} articles</span>
+      <span class="sep">·</span>
+      <span>{graph.edges.length} connections</span>
+    </div>
+    <h1>Arguments &amp; evidence, connected.</h1>
+    <p class="hero-sub">
+      A non-blog reference of structured arguments and evidence-based articles across exercise
+      science, nutrition, and ethics—linked together where premises depend on data.
+    </p>
+    <div class="hero-actions">
+      <a href="/arguments" class="btn-primary">Browse Arguments</a>
+      <a href="/articles" class="btn-secondary">Explore Articles</a>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="section-head">
+      <h2>Areas</h2>
+      <a href="/articles" class="section-link">All articles →</a>
+    </div>
+    <div class="areas-grid">
+      {
+        activeAreas.map(([area, counts]) => (
+          <a href={`/articles?area=${encodeURIComponent(area)}`} class="area-card">
+            <div class="area-name">{area}</div>
+            <div class="area-meta">
+              {counts.arguments} {counts.arguments === 1 ? 'argument' : 'arguments'} ·{' '}
+              {counts.articles} {counts.articles === 1 ? 'article' : 'articles'}
+            </div>
+          </a>
+        ))
+      }
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="section-head">
+      <h2>Core Arguments</h2>
+      <a href="/arguments" class="section-link">All arguments →</a>
+    </div>
+    <div class="arg-grid">
+      {
+        sortedArgs.map((arg) => (
+          <a href={`/arguments/${arg.id}`} class="arg-preview">
+            <div class="arg-preview-top">
+              <span class="pill">{arg.data.area}</span>
+              <span class="confidence-meter" aria-label={`Confidence ${arg.data.confidence} out of 10`}>
+                <span class="confidence-dots">
+                  {Array.from({ length: 10 }).map((_, i) => (
+                    <span class={`confidence-dot ${i < arg.data.confidence ? 'filled' : ''}`} />
+                  ))}
+                </span>
+              </span>
+            </div>
+            <h3>{arg.data.title}</h3>
+            <p>{arg.data.summary}</p>
+            <div class="arg-preview-foot">
+              <span>{arg.data.premises.length} premises</span>
+              {arg.data.definitions.length > 0 && (
+                <>
+                  <span>·</span>
+                  <span>{arg.data.definitions.length} definitions</span>
+                </>
+              )}
+              <span>·</span>
+              <span>{(graph.outgoing.get(`argument:${arg.id}`)?.length ?? 0)} linked</span>
+            </div>
+          </a>
+        ))
+      }
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="section-head">
+      <h2>How Ideas Connect</h2>
+      <a href="/graph" class="section-link">Full graph →</a>
+    </div>
+    <ConnectionGraph
+      nodes={graph.nodes}
+      edges={graph.edges}
+      height={380}
+      title="Knowledge network"
+    />
+  </section>
+</BaseLayout>
+
+<style>
+  .hero {
+    max-width: 680px;
+    padding: 2rem 0 3.25rem;
+  }
+
+  .hero-eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+    color: var(--accent);
+    margin-bottom: 1rem;
+  }
+
+  .sep {
+    color: var(--text-dim);
+  }
+
+  .hero h1 {
+    margin: 0 0 1rem;
+    font-size: clamp(2rem, 4.5vw, 3rem);
+    font-weight: 600;
+    line-height: 1.12;
+    letter-spacing: -0.035em;
+    color: var(--text);
+  }
+
+  .hero-sub {
+    margin: 0 0 1.75rem;
+    font-size: 1.05rem;
+    line-height: 1.65;
+    color: var(--text-muted);
+  }
+
+  .hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+  }
+
+  .btn-primary,
+  .btn-secondary {
+    display: inline-flex;
+    align-items: center;
+    padding: 0.6rem 1.1rem;
+    border-radius: var(--radius-sm);
+    font-size: 0.88rem;
+    font-weight: 500;
+    transition: border-color 140ms ease, background-color 140ms ease, color 140ms ease;
+  }
+
+  .btn-primary {
+    background: var(--accent);
+    color: #052e16;
+    border: 1px solid var(--accent);
+  }
+
+  .btn-primary:hover {
+    background: var(--accent-dim);
+    border-color: var(--accent-dim);
+  }
+
+  .btn-secondary {
+    background: var(--bg-elevated);
+    color: var(--text);
+    border: 1px solid var(--border-strong);
+  }
+
+  .btn-secondary:hover {
+    border-color: var(--accent-border);
+    background: var(--bg-subtle);
+  }
+
+  .section {
+    margin-top: 2.75rem;
+  }
+
+  .section-head {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    margin-bottom: 1rem;
+  }
+
+  .section-head h2 {
+    margin: 0;
+    font-size: 0.92rem;
+    font-family: var(--font-mono);
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--text-muted);
+    font-weight: 500;
+  }
+
+  .section-link {
+    font-size: 0.84rem;
+    color: var(--text-muted);
+    transition: color 140ms ease;
+  }
+
+  .section-link:hover {
+    color: var(--accent);
+  }
+
+  .areas-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 0.85rem;
+  }
+
+  .area-card {
+    padding: 1.1rem 1.2rem;
+    border-radius: var(--radius);
+    border: 1px solid var(--border);
+    background: var(--bg-elevated);
+    transition: border-color 140ms ease, background-color 140ms ease;
+  }
+
+  .area-card:hover {
+    border-color: var(--accent-border);
+    background: var(--bg-subtle);
+  }
+
+  .area-name {
+    font-weight: 600;
+    font-size: 0.96rem;
+    color: var(--text);
+    margin-bottom: 0.3rem;
+  }
+
+  .area-meta {
+    font-family: var(--font-mono);
+    font-size: 0.74rem;
+    color: var(--text-dim);
+  }
+
+  .arg-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 1rem;
+  }
+
+  .arg-preview {
+    display: flex;
+    flex-direction: column;
+    padding: 1.2rem 1.25rem;
+    border-radius: var(--radius);
+    border: 1px solid var(--border);
+    background: var(--bg-elevated);
+    transition: border-color 140ms ease, transform 140ms ease;
+  }
+
+  .arg-preview:hover {
+    border-color: var(--accent-border);
+    transform: translateY(-1px);
+  }
+
+  .arg-preview-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.5rem;
+    margin-bottom: 0.85rem;
+  }
+
+  .arg-preview h3 {
+    margin: 0 0 0.5rem;
+    font-size: 1.05rem;
+    font-weight: 600;
+    letter-spacing: -0.015em;
+    color: var(--text);
+  }
+
+  .arg-preview p {
+    margin: 0 0 1rem;
+    font-size: 0.88rem;
+    color: var(--text-muted);
+    line-height: 1.6;
+    flex: 1;
+  }
+
+  .arg-preview-foot {
+    display: flex;
+    align-items: center;
+    gap: 0.45rem;
+    font-family: var(--font-mono);
+    font-size: 0.72rem;
+    color: var(--text-dim);
+  }
+</style>

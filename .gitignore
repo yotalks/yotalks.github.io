@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.astro/
+.env
+.env.*
+.DS_Store
+Thumbs.db
+
+# Local-only visual editor & launcher (kept local, never published)
+studio/
+Open YO Teaches Studio.bat
