@@ -7,6 +7,25 @@ import { buildKnowledgeGraph } from '../lib/graph';
 const graph = await buildKnowledgeGraph();
 const args = graph.nodes.filter((n) => n.type === 'argument');
 const articles = graph.nodes.filter((n) => n.type === 'article');
+const areas = [...new Set(graph.nodes.map((n) => n.area))].sort();
+
+// Build per-area subgraphs so large knowledge bases stay crisp and scannable
+const areaGraphs = areas.map((area) => {
+  const areaNodes = graph.nodes.filter((n) => n.area === area);
+  const ids = new Set(areaNodes.map((n) => n.id));
+  const areaEdges = graph.edges.filter((e) => ids.has(e.source) && ids.has(e.target));
+  return { area, nodes: areaNodes, edges: areaEdges };
+});
+
+// Core overview: all Arguments + directly linked Articles
+const argIds = new Set(args.map((a) => a.id));
+const linkedIds = new Set<string>(argIds);
+for (const e of graph.edges) {
+  if (argIds.has(e.source)) linkedIds.add(e.target);
+  if (argIds.has(e.target)) linkedIds.add(e.source);
+}
+const coreNodes = graph.nodes.filter((n) => linkedIds.has(n.id));
+const coreEdges = graph.edges.filter((e) => linkedIds.has(e.source) && linkedIds.has(e.target));
 ---
 
 <BaseLayout title={`${site.graphTitle} — ${site.siteName}`} description={site.graphSubtitle}>
@@ -18,18 +37,54 @@ const articles = graph.nodes.filter((n) => n.type === 'article');
     <p>{site.graphSubtitle}</p>
   </header>
 
-  <ConnectionGraph
-    nodes={graph.nodes}
-    edges={graph.edges}
-    height={560}
-    title="All arguments & articles"
-  />
+  <div class="graph-tabs" role="tablist" aria-label="Filter graph by area">
+    <button type="button" class="g-tab active" data-target="core">Core Arguments Network</button>
+    {areas.map((area) => (
+      <button type="button" class="g-tab" data-target={area}>{area}</button>
+    ))}
+  </div>
+
+  <div class="graph-panel" data-panel="core">
+    <ConnectionGraph
+      nodes={coreNodes}
+      edges={coreEdges}
+      height={520}
+      title="Core arguments & directly linked articles"
+    />
+  </div>
+
+  {areaGraphs.map(({ area, nodes, edges }) => (
+    <div class="graph-panel" data-panel={area} hidden>
+      <ConnectionGraph
+        nodes={nodes}
+        edges={edges}
+        height={Math.min(680, Math.max(460, nodes.length * 18))}
+        title={`${area} (${nodes.length} pages · ${edges.length} links)`}
+      />
+    </div>
+  ))}
 </BaseLayout>
+
+<script is:inline>
+  (function () {
+    const tabs = Array.from(document.querySelectorAll('.g-tab'));
+    const panels = Array.from(document.querySelectorAll('.graph-panel'));
+    tabs.forEach((tab) => {
+      tab.addEventListener('click', () => {
+        const target = tab.dataset.target;
+        tabs.forEach((t) => t.classList.toggle('active', t === tab));
+        panels.forEach((p) => {
+          p.hidden = p.dataset.panel !== target;
+        });
+      });
+    });
+  })();
+</script>
 
 <style>
   .graph-page-head {
     max-width: 640px;
-    margin-bottom: 1.5rem;
+    margin-bottom: 1.25rem;
   }
 
   .eyebrow {
@@ -50,5 +105,34 @@ const articles = graph.nodes.filter((n) => n.type === 'article');
     margin: 0;
     color: var(--text-muted);
     font-size: 0.95rem;
+  }
+
+  .graph-tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.45rem;
+    margin-bottom: 0.5rem;
+  }
+
+  .g-tab {
+    padding: 0.36rem 0.78rem;
+    border-radius: 999px;
+    border: 1px solid var(--border);
+    background: var(--bg-elevated);
+    color: var(--text-muted);
+    font-size: 0.8rem;
+    cursor: pointer;
+    transition: all 140ms ease;
+  }
+
+  .g-tab:hover {
+    border-color: var(--border-strong);
+    color: var(--text);
+  }
+
+  .g-tab.active {
+    border-color: var(--accent-border);
+    background: var(--accent-soft);
+    color: var(--accent);
   }
 </style>

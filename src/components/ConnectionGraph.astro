@@ -43,8 +43,8 @@ const uid = `graph-${Math.random().toString(36).slice(2, 9)}`;
 
     const NS = 'http://www.w3.org/2000/svg';
     const rect = svg.getBoundingClientRect();
-    const width = Math.max(rect.width || 640, 320);
-    const height = Math.max(rect.height || 260, 220);
+    const width = Math.max(rect.width || 980, 320);
+    const height = Math.max(rect.height || 460, 220);
     svg.setAttribute('viewBox', `0 0 ${width} ${height}`);
 
     const cx = width / 2;

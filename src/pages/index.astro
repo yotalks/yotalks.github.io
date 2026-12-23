@@ -26,6 +26,17 @@ for (const t of articles) {
   areaCounts.set(t.data.area, entry);
 }
 const activeAreas = [...areaCounts.entries()];
+
+// Keep homepage preview graph clean & uncluttered: show all Arguments + their top directly connected articles
+const argIds = new Set(args.map((a) => `argument:${a.id}`));
+const hubArticleIds = new Set<string>();
+for (const e of graph.edges) {
+  if (argIds.has(e.source) && e.target.startsWith('article:')) hubArticleIds.add(e.target);
+  if (argIds.has(e.target) && e.source.startsWith('article:')) hubArticleIds.add(e.source);
+}
+const homeNodes = graph.nodes.filter((n) => argIds.has(n.id) || hubArticleIds.has(n.id));
+const homeNodeIds = new Set(homeNodes.map((n) => n.id));
+const homeEdges = graph.edges.filter((e) => homeNodeIds.has(e.source) && homeNodeIds.has(e.target));
 ---
 
 <BaseLayout title={`${site.siteName} — Arguments & Articles`}>
@@ -109,10 +120,10 @@ const activeAreas = [...areaCounts.entries()];
       <a href="/graph" class="section-link">Full graph →</a>
     </div>
     <ConnectionGraph
-      nodes={graph.nodes}
-      edges={graph.edges}
-      height={380}
-      title="Knowledge network"
+      nodes={homeNodes}
+      edges={homeEdges}
+      height={400}
+      title="Core arguments & linked evidence"
     />
   </section>
 </BaseLayout>
