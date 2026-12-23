@@ -95,44 +95,4 @@ Protect your heart: Apoptosis causes permanent loss of cardiomyocytes which isn'
 
 Protect your kidneys: Apoptosis destroys kidney cells which doesn't get picked up by bloodwork. Ideally you take regular blood pressure measurements at home and log in a spreadsheet with daily measurements in the same location, position, and state every day. IF numbers start going too high on-cycle, it might be an early sign of kidney damage. You can also get a urine test for protein to creatinine ratio or albumin to creatinine ratio to pick up early signs of glomerular permeability which is downstream damage of oxidative stress in kidney.
 
-Exogenous AAS cause apoptosis (and other cell death mechanisms) through multiple pathways and not just through oxidative damage. They're especially good at stimulating this when damage is produced by other causes like exercise or ischemia. Apoptosis causes permanent loss of tissue in the heart, brain, and part of the kidney. The capacity of the liver to regenerate after apoptosis is high but can be impaired by AAS in other regards. At least two of the mechanisms where AAS cause apoptosis involve the mitochondria so it's important to sleep good and do cardio and use proper supplements.
-
-## Ancillaries
-
-Apoptosis can cause permanent loss of cells in organs like the heart and brain where the ability to replace damaged cells is limited.
-
-### Oxidative stress
-
-AAS damage mitochondria, increase ROS production and suppress our antioxidant defenses. This oxidative damage can trigger mitochondrial apoptosis.
-
-A 2025 study found that NAC reduced cardiac apoptosis in nandrolone exposed rats, and found improvements in oxidative stress and inflammatory signaling.
-[Amini 2025](https://pubmed.ncbi.nlm.nih.gov/39894191/)
-
-### Inflammation
-
-AAS also increase inflammation through oxidative damage and direct signaling to immune cells. This can then cause apoptosis through inflammatory mediators.
-
-### Direct androgen effect on apoptosis
-
-AAS can also directly influence the cellular signaling pathways for apoptosis, potentially causing cell death independently of oxidative damage and inflammation.
-[Zaugg 2001](https://pubmed.ncbi.nlm.nih.gov/11241353/)
-
-Melatonin: In addition to reducing oxidative stress, it may help prevent excessive apoptosis by supporting the mechanisms that protect mitochondria from triggering apoptosis. Melatonin has also been shown protection against cardiovascular damage in stanozolol-exposed rats, though this didn't directly measure apoptosis.
-[Radogna 2008](https://pubmed.ncbi.nlm.nih.gov/18339127/) · [Dos Santos 2013](https://pubmed.ncbi.nlm.nih.gov/25610273/)
-
-CoQ10: This is an essential part of the ETC that helps transport electrons and protect mitochondrial membranes. In rats exposed to nandrolone, CoQ10 reduced cardiac apoptosis and fibrosis.
-[Ali 2018](https://doi.org/10.21608/ejfsat.2018.28292)
-
-SS-31 (elamipretide): A peptide that binds to cardiolipin in mitochondrial membranes, helping maintain their structure. Animal studies have found reductions in mitochondrial-mediated apoptosis.
-[Wang 2019](https://pubmed.ncbi.nlm.nih.gov/30734599/) · [Yang 2019](https://pubmed.ncbi.nlm.nih.gov/31281569/)
-
-Losartan: An ARB that may help prevent apoptosis by blocking signaling pathways that promote cell death. In a 2015 study, they found high concentrations of testosterone increased apoptosis in cultured heart cells and losartan significantly reduced apoptosis.
-[Do Nascimento 2015](https://pubmed.ncbi.nlm.nih.gov/25673179/)
-
-### Apoptosis accelerators
-
-AAS may increase the likelihood of apoptosis when cells are exposed to damage from other sources, with some studies finding AAS amplify apoptosis after additional stressors, including ischemia and growth factor withdrawal.
-[Ling 2002](https://pubmed.ncbi.nlm.nih.gov/11861539/) · [Crisostomo 2006](https://pubmed.ncbi.nlm.nih.gov/16439666/)
-
-Thymosin β4 (TB4): A peptide that's involved in tissue repair and cell survival. In animal studies, it reduced heart cell apoptosis, inflammation, and scarring after a heart attack, while improving heart function and reducing risk of cardiac rupture.
-[Bock-Marquette 2004](https://pubmed.ncbi.nlm.nih.gov/15565145/) · [Peng 2014](https://pubmed.ncbi.nlm.nih.gov/25015963/)
+Exogenous AAS cause apoptosis (and other cell death mechanisms) through multiple pathways and not just through oxidative damage. They're especially good at stimulating this when damage is produced by other causes like exercise or ischemia. Apoptosis causes permanent loss of tissue in the heart, brain, and part of the kidney. The capacity of the liver to regenerate after apoptosis is high but can be impaired by AAS in other regards. At least two of the mechanisms where AAS cause apoptosis involve the mitochondria so it's important to sleep good and do cardio.

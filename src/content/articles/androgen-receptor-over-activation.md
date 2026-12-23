@@ -97,60 +97,6 @@ Yet, androgens stimulate androgen receptors to produce an increase in EPO synthe
 
 People have suggested that this implies more frequent AAS dosing could help keep hematocrit/hemoglobin levels under control on cycle. But weekly ([Coviello et al. 2008](https://pmc.ncbi.nlm.nih.gov/articles/PMC2266950/)) and daily ([Bachman et al. 2014](https://pmc.ncbi.nlm.nih.gov/articles/PMC4022090/)) dosing schedules both elevate hematocrit/hemoglobin levels. There is no evidence to point to a more frequent dosing schedule being helpful. And androgen receptor driven effects are almost exclusively dose-dependent and don't depend much on frequency of dosage application. For example, muscle growth with AAS use is androgen receptor-driven and doesn't depend much on the schedule of the doses. If it did, then pro bodybuilders would pin multiple times a day rather than once a week. The muscle growth response to AAS depends on the integrated area under the curve of the AAS dose across the week. And we'd expect RBC production to follow exactly like this.
 
-## Ancillaries
-
-There a number of supplements, medications, and lifestyle interventions that might help mitigate some of these effects of how AAS increase red blood cell production by increasing EPO production in the kidneys, while suppressing hepcidin production in the liver which can increase blood viscosity.
-
-### Increased EPO production
-AAS increase EPO production in the kidneys leading to increased RBC production.
-
-Eenalapril/lisinopril (ACE inhibitors): These reduce the production of angiotensin II, which can stimulate EPO production. Enalapril has been shown to reduce hemoglobin concentrations in people with post-transplant erythrocytosis (1).
-
-Losartan/telmisartan: ARBs inhibit AT1 receptors through which angiotensin II stimulates erythropoiesis. Losartan has been shown to reduce hemoglobin in patients with post-transplant erythrocytosis (1).
-
-Treating sleep apnea: Obstructive sleep apnea can increase EPO production through intermittent hypoxia (2). Ensuring healthy bodyweight and addressing nasal obstruction may help mild cases while CPAP treatment is generally recommended for more severe cases.
-
-### Hepcidin suppression
-
-AAS suppress hepcidin production in the liver which increases the amount of available iron for RBC production by increasing ferroprotin-mediated iron transport.
-
-Icariin: A compound found in horny goat weed that stimulates liver hepcidin expression. Animal studies have found increases in hepcidin and reductions in circulating iron concentrations (3).
-
-### Increased iron absorption
-
-Due to hepcidin suppression, AAS can increase intestinal iron absorption which makes iron more available for hemoglobin synthesis.
-
-Green tea polyphenols: Binds iron within the GI tract, reducing absorption. A human study found that green tea extract reduced non-heme iron absorption by around 26% (4).
-
-IP6 (phytic acid): Binds iron within the GI tract, reducing absorption. Studies have shown a dose-dependent reduction in non-heme iron absorption (5).
-
-Quercetin: Reduces intestinal iron transport through downregulation of ferroportin expression. Animal studies have shown reduction in serum iron and transferrin saturated (6).
-
-AAS can already contribute to depleted iron stores through the downregulation of ferroportin expression so one must be cautious about reducing iron availability.
-
-### Reduced plasma volume
-
-Hematocrit represents the percentage of blood volume that's taken up by RBCs, so reductions in plasma volume can increase hematocrit.
-
-Adequate hydration: Helps maintain plasma volume and prevent dehydration-induced increases in hemoglobin and hematocrit.
-
-Aerobic exercise: Stimulates plasma volume expansion. A systematic review found the exercise increased plasma volume by around 6.6-16% in untrained individuals (7).
-
-### Increased circulating RBC mass
-
-AAS increase the total number of RBCs in circulation, which can persist for as long as the androgen-mediated stimulus for erythropoiesis is there.
-
-Blood donation / phlebotomy: Reduces circulating RBC mass through the removal of blood. But, the reduction in oxygen-carrying capacity can cause a compensatory increase in EPO production, which may contribute to a rebound in hematocrit. Repeated blood removal can also deplete iron stores, so this should only be used when medically necessary (8, 14, 15).
-
-### Increased blood viscosity and thrombotic risk
-
-Increases in hematocrit increases blood viscosity which can worsen blood flow and increasing risk of thromboembolic events.
-
-Omega 3s: EPA and DHA may reduce plasma viscosity. A human study found that hematocrit reduced after omega 3 supplementation in patients with abdominal aortic aneurysms (9, 16).
-
-Nattokinase: A fibrinolytic enzyme that promotes the breakdown of fibrin. Research has shown reductions in RBC aggregation and blood viscosity (10, 11).
-
-Ginkgo biloba: May reduce blood viscosity by improving RBC deformability and reducing RBC aggregation. A meta-analysis found that supplementation with ginkgo biloba extract significantly reduced blood viscosity (12, 13).
 ## Androgen receptor markers
 
 Androgen receptor markers are in blood panels if you know where to look.

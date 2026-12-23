@@ -109,32 +109,4 @@ Protect your kidneys: AAS-induced inflammation damages the kidneys and doesn't g
 
 Protect your testicles: AAS-induced inflammation damages the testes, causing fibrosis. The oxidative stress and inflammation produces fibrosis in the interstitial compartment is quite bad as it causes irreversible damage. This doesn't really impact fertility as it's governed by a separate part of the testes, it will impede normal endogenous testosterone production from returning to baseline levels.
 
-All in all, AAS produce a strong pro-inflammatory response that can damage various organs, like the kidney, liver, heart, and brain. This is mainly through the inflammatory response to excessive oxidative stress and the suppression of antioxidant defenses. Unlike well-known changes to endocrine function, this isn't detected in bloodwork except maybe in the liver. Anti-inflammatory meds are mostly useless, but there are some exceptions like omega 3 supplementation. Supporting the mitochondria directly is likely helpful and can be done with cardio and good sleep and proper supplementation.
-
-## Mitigating inflammation
-
-There are several compounds that may help mitigate these effects though it's important to distinguish suppressing inflammation and helping the body regulate and resolve it because inflammation is still an important body process for tissue repair and training adaptations.
-
-### Downstream effects of oxidative stress-induced damage
-
-AAS increase oxidative stress by damaging mitochondria, increasing ROS production and suppressing our natural antioxidant defenses. This then activates inflammatory signaling pathways and increases production of inflammatory cytokines and leads to apoptosis and fibrosis.
-
-So doing the oxidative stress ancillaries would help reduce inflammation through that.
-
-### Direct signaling to immune cells
-
-AAS can directly influence immune cells through androgen receptor-mediated signaling. Sellau et al. 2020 has shown androgen signaling increased the production of inflammatory mediators which can potentially amplify the inflammatory response.
-[Sellau 2020 - androgen signaling and monocyte responses](https://pubmed.ncbi.nlm.nih.gov/32651360/)
-
-PEA (palmitoylethanolamide): This is a naturally occurring lipid involved in regulating inflammation, especially through PPAR-a signaling and modulation of mast cells and microglia, shown to improve inflammatory conditions and reduce inflammatory biomarkers. While conventional anti-inflammatories like NSAIDs can interfere with training adaptations, PEA has not been demonstrated to do that.
-[Bortoletto 2025 - systematic review of PEA trials in patient populations](https://pmc.ncbi.nlm.nih.gov/articles/PMC11745966/)
-[Huschtscha 2024 - PEA and resistance-training adaptations](https://pubmed.ncbi.nlm.nih.gov/38844675/)
-
-### Supporting inflammation resolution
-
-Excessive inflammation can happen when pro-inflammatory activity isn't matched with a proper resolution response
-
-Omega 3 fatty acids and/or SPMs: SPMs are signaling molecules involved in the resolution of inflammation, including resolvins, protectins, and maresins, with many produced from omega 3 fatty acids. Omega 3 supplementation has been shown to increase lipid mediators associated with inflammation resolution, while SPM-enriched marine oil supplementation has been shown to increase circulating SPM concentrations, improve immune-cell phagocytic activity and reduce markers of immune-cell activation.
-[Oakes 2024 - marine omega-3 and circulating lipid mediators](https://pubmed.ncbi.nlm.nih.gov/38518540/)
-[Souza 2020 - enriched marine oil, circulating SPMs and immune-cell responses](https://pubmed.ncbi.nlm.nih.gov/31829100/)
-[Gracia Aznar 2024 - SPM-enriched marine oil in post-COVID syndrome](https://www.mdpi.com/2227-9059/12/10/2221)
+All in all, AAS produce a strong pro-inflammatory response that can damage various organs, like the kidney, liver, heart, and brain. This is mainly through the inflammatory response to excessive oxidative stress and the suppression of antioxidant defenses. Unlike well-known changes to endocrine function, this isn't detected in bloodwork except maybe in the liver. Anti-inflammatory meds are mostly useless, but there are some exceptions like omega 3 supplementation. Supporting the mitochondria directly is likely helpful and can be done with cardio and good sleep.

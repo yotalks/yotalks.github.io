@@ -36,7 +36,6 @@ relatedArticles:
 ## Related notes
 
 - [AAS chemistry](/articles/aas-chemistry) — structures, steroid classes and aromatization
-- Best AAS cycles — dose, compound choice and stacking
 - [AAS mechanisms and blood testing](/articles/aas-mechanisms-and-blood-testing)
 - [AAS and oxidative stress](/articles/aas-and-oxidative-stress)
 - [AAS and inflammation](/articles/aas-and-inflammation)
