@@ -141,15 +141,26 @@ export async function buildKnowledgeGraph(): Promise<KnowledgeGraph> {
   return { nodes, edges, nodeMap, outgoing, incoming };
 }
 
-export function getLocalSubgraph(graph: KnowledgeGraph, focusId: string) {
-  const neighborIds = new Set<string>([focusId]);
+export function getLocalSubgraph(graph: KnowledgeGraph, focusId: string, maxNeighbors = 14) {
+  const neighbors = new Set<string>();
   for (const e of graph.edges) {
-    if (e.source === focusId) neighborIds.add(e.target);
-    if (e.target === focusId) neighborIds.add(e.source);
+    if (e.source === focusId) neighbors.add(e.target);
+    if (e.target === focusId) neighbors.add(e.source);
   }
-  const nodes = graph.nodes.filter((n) => neighborIds.has(n.id));
-  const edges = graph.edges.filter(
-    (e) => neighborIds.has(e.source) && neighborIds.has(e.target)
-  );
+  // Prioritize arguments first, then highest-degree articles so dense hubs stay readable
+  const rankedNeighbors = [...neighbors]
+    .map((id) => graph.nodeMap.get(id)!)
+    .filter(Boolean)
+    .sort((a, b) => {
+      if (a.type !== b.type) return a.type === 'argument' ? -1 : 1;
+      const degA = (graph.outgoing.get(a.id)?.length ?? 0) + (graph.incoming.get(a.id)?.length ?? 0);
+      const degB = (graph.outgoing.get(b.id)?.length ?? 0) + (graph.incoming.get(b.id)?.length ?? 0);
+      return degB - degA;
+    })
+    .slice(0, maxNeighbors);
+
+  const keepIds = new Set<string>([focusId, ...rankedNeighbors.map((n) => n.id)]);
+  const nodes = graph.nodes.filter((n) => keepIds.has(n.id));
+  const edges = graph.edges.filter((e) => keepIds.has(e.source) && keepIds.has(e.target));
   return { nodes, edges };
 }

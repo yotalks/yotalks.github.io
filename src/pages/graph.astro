@@ -9,12 +9,20 @@ const args = graph.nodes.filter((n) => n.type === 'argument');
 const articles = graph.nodes.filter((n) => n.type === 'article');
 const areas = [...new Set(graph.nodes.map((n) => n.area))].sort();
 
-// Build per-area subgraphs so large knowledge bases stay crisp and scannable
+// Build per-area hub subgraphs (capped to top 26 most-connected nodes per area so graphs stay readable)
 const areaGraphs = areas.map((area) => {
-  const areaNodes = graph.nodes.filter((n) => n.area === area);
-  const ids = new Set(areaNodes.map((n) => n.id));
+  const allAreaNodes = graph.nodes.filter((n) => n.area === area);
+  const ranked = [...allAreaNodes]
+    .sort((a, b) => {
+      if (a.type !== b.type) return a.type === 'argument' ? -1 : 1;
+      const degA = (graph.outgoing.get(a.id)?.length ?? 0) + (graph.incoming.get(a.id)?.length ?? 0);
+      const degB = (graph.outgoing.get(b.id)?.length ?? 0) + (graph.incoming.get(b.id)?.length ?? 0);
+      return degB - degA;
+    })
+    .slice(0, 26);
+  const ids = new Set(ranked.map((n) => n.id));
   const areaEdges = graph.edges.filter((e) => ids.has(e.source) && ids.has(e.target));
-  return { area, nodes: areaNodes, edges: areaEdges };
+  return { area, totalCount: allAreaNodes.length, nodes: ranked, edges: areaEdges };
 });
 
 // Core overview: all Arguments + directly linked Articles
@@ -53,13 +61,17 @@ const coreEdges = graph.edges.filter((e) => linkedIds.has(e.source) && linkedIds
     />
   </div>
 
-  {areaGraphs.map(({ area, nodes, edges }) => (
+  {areaGraphs.map(({ area, totalCount, nodes, edges }) => (
     <div class="graph-panel" data-panel={area} hidden>
       <ConnectionGraph
         nodes={nodes}
         edges={edges}
-        height={Math.min(680, Math.max(460, nodes.length * 18))}
-        title={`${area} (${nodes.length} pages · ${edges.length} links)`}
+        height={540}
+        title={
+          totalCount > nodes.length
+            ? `${area} — top ${nodes.length} connected hubs of ${totalCount} pages (${edges.length} links)`
+            : `${area} (${nodes.length} pages · ${edges.length} links)`
+        }
       />
     </div>
   ))}
