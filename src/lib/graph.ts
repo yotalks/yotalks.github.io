@@ -1,28 +1,17 @@
 import { getCollection } from 'astro:content';
 
-export interface GraphNode {
-  id: string; // e.g., "argument:name-the-trait" or "article:ldl-and-heart-disease"
+export interface LinkedItem {
+  id: string;
   type: 'argument' | 'article';
   slug: string;
   title: string;
   area: string;
   href: string;
-  summary: string;
-  confidence?: number;
-  premiseCount?: number;
 }
 
-export interface GraphEdge {
-  source: string;
-  target: string;
-}
-
-export interface KnowledgeGraph {
-  nodes: GraphNode[];
-  edges: GraphEdge[];
-  nodeMap: Map<string, GraphNode>;
-  outgoing: Map<string, GraphNode[]>;
-  incoming: Map<string, GraphNode[]>;
+export interface LinkIndex {
+  outgoing: Map<string, LinkedItem[]>;
+  incoming: Map<string, LinkedItem[]>;
 }
 
 function extractInternalLinks(markdown: string): string[] {
@@ -37,64 +26,70 @@ function extractInternalLinks(markdown: string): string[] {
 
 function hrefToId(href: string): string | null {
   const clean = href.replace(/\/$/, '').split('#')[0].split('?')[0];
-  if (clean.startsWith('/arguments/')) {
-    return `argument:${clean.slice('/arguments/'.length)}`;
-  }
-  if (clean.startsWith('/articles/')) {
-    return `article:${clean.slice('/articles/'.length)}`;
-  }
+  if (clean.startsWith('/arguments/')) return `argument:${clean.slice('/arguments/'.length)}`;
+  if (clean.startsWith('/articles/')) return `article:${clean.slice('/articles/'.length)}`;
   return null;
 }
 
-export async function buildKnowledgeGraph(): Promise<KnowledgeGraph> {
+let cachedPromise: Promise<LinkIndex> | null = null;
+
+// Cached per build so Astro doesn't recompute links 300+ times across every static page!
+export function buildKnowledgeGraph(): Promise<LinkIndex> {
+  if (cachedPromise) return cachedPromise;
+  cachedPromise = computeLinks();
+  return cachedPromise;
+}
+
+async function computeLinks(): Promise<LinkIndex> {
   const [args, articles] = await Promise.all([
     getCollection('arguments'),
     getCollection('articles'),
   ]);
 
-  const nodes: GraphNode[] = [];
-  const nodeMap = new Map<string, GraphNode>();
+  const nodeMap = new Map<string, LinkedItem>();
 
   for (const a of args) {
-    const node: GraphNode = {
-      id: `argument:${a.id}`,
+    const id = `argument:${a.id}`;
+    nodeMap.set(id, {
+      id,
       type: 'argument',
       slug: a.id,
       title: a.data.title,
       area: a.data.area,
       href: `/arguments/${a.id}`,
-      summary: a.data.summary,
-      confidence: a.data.confidence,
-      premiseCount: a.data.premises.length,
-    };
-    nodes.push(node);
-    nodeMap.set(node.id, node);
+    });
   }
 
   for (const t of articles) {
-    const node: GraphNode = {
-      id: `article:${t.id}`,
+    const id = `article:${t.id}`;
+    nodeMap.set(id, {
+      id,
       type: 'article',
       slug: t.id,
       title: t.data.title,
       area: t.data.area,
       href: `/articles/${t.id}`,
-      summary: t.data.bottomLine,
-    };
-    nodes.push(node);
-    nodeMap.set(node.id, node);
+    });
   }
 
   const edgeKeys = new Set<string>();
-  const edges: GraphEdge[] = [];
+  const outgoing = new Map<string, LinkedItem[]>();
+  const incoming = new Map<string, LinkedItem[]>();
+  for (const id of nodeMap.keys()) {
+    outgoing.set(id, []);
+    incoming.set(id, []);
+  }
 
   function addEdge(sourceId: string, targetId: string) {
     if (sourceId === targetId) return;
-    if (!nodeMap.has(sourceId) || !nodeMap.has(targetId)) return;
+    const src = nodeMap.get(sourceId);
+    const dst = nodeMap.get(targetId);
+    if (!src || !dst) return;
     const key = `${sourceId}->${targetId}`;
     if (edgeKeys.has(key)) return;
     edgeKeys.add(key);
-    edges.push({ source: sourceId, target: targetId });
+    outgoing.get(sourceId)!.push(dst);
+    incoming.get(targetId)!.push(src);
   }
 
   for (const a of args) {
@@ -123,44 +118,5 @@ export async function buildKnowledgeGraph(): Promise<KnowledgeGraph> {
     }
   }
 
-  const outgoing = new Map<string, GraphNode[]>();
-  const incoming = new Map<string, GraphNode[]>();
-  for (const n of nodes) {
-    outgoing.set(n.id, []);
-    incoming.set(n.id, []);
-  }
-  for (const e of edges) {
-    const src = nodeMap.get(e.source);
-    const dst = nodeMap.get(e.target);
-    if (src && dst) {
-      outgoing.get(e.source)!.push(dst);
-      incoming.get(e.target)!.push(src);
-    }
-  }
-
-  return { nodes, edges, nodeMap, outgoing, incoming };
-}
-
-export function getLocalSubgraph(graph: KnowledgeGraph, focusId: string, maxNeighbors = 14) {
-  const neighbors = new Set<string>();
-  for (const e of graph.edges) {
-    if (e.source === focusId) neighbors.add(e.target);
-    if (e.target === focusId) neighbors.add(e.source);
-  }
-  // Prioritize arguments first, then highest-degree articles so dense hubs stay readable
-  const rankedNeighbors = [...neighbors]
-    .map((id) => graph.nodeMap.get(id)!)
-    .filter(Boolean)
-    .sort((a, b) => {
-      if (a.type !== b.type) return a.type === 'argument' ? -1 : 1;
-      const degA = (graph.outgoing.get(a.id)?.length ?? 0) + (graph.incoming.get(a.id)?.length ?? 0);
-      const degB = (graph.outgoing.get(b.id)?.length ?? 0) + (graph.incoming.get(b.id)?.length ?? 0);
-      return degB - degA;
-    })
-    .slice(0, maxNeighbors);
-
-  const keepIds = new Set<string>([focusId, ...rankedNeighbors.map((n) => n.id)]);
-  const nodes = graph.nodes.filter((n) => keepIds.has(n.id));
-  const edges = graph.edges.filter((e) => keepIds.has(e.source) && keepIds.has(e.target));
-  return { nodes, edges };
+  return { outgoing, incoming };
 }

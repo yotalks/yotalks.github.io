@@ -13,6 +13,8 @@ const {
 } = Astro.props;
 
 const pathname = Astro.url.pathname;
+const canonicalUrl = new URL(pathname, Astro.site ?? 'https://yotalks.github.io').toString();
+const ogImageUrl = new URL('/og-image.jpg', Astro.site ?? 'https://yotalks.github.io').toString();
 const nav = [
   { href: '/arguments', label: 'Arguments' },
   { href: '/articles', label: 'Articles' },
@@ -25,6 +27,17 @@ const nav = [
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="description" content={description} />
+    <link rel="canonical" href={canonicalUrl} />
+    <meta property="og:site_name" content={site.siteName} />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content={canonicalUrl} />
+    <meta property="og:image" content={ogImageUrl} />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content={title} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={ogImageUrl} />
     <link rel="icon" type="image/jpeg" href="/logo.jpg" />
     <title>{title}</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -241,9 +254,25 @@ const nav = [
         function renderResults(query) {
           const q = query.trim().toLowerCase();
           if (!indexData) return;
-          currentItems = q
-            ? indexData.filter((item) => item.searchText.includes(q))
-            : indexData.slice(0, 8);
+          if (!q) {
+            currentItems = indexData.slice(0, 10);
+          } else {
+            const titleHits = [];
+            const otherHits = [];
+            for (const item of indexData) {
+              const titleLow = item.n.toLowerCase();
+              if (titleLow.includes(q)) {
+                titleHits.push(item);
+              } else if (
+                item.a.toLowerCase().includes(q) ||
+                item.s.toLowerCase().includes(q) ||
+                (item.k && item.k.toLowerCase().includes(q))
+              ) {
+                otherHits.push(item);
+              }
+            }
+            currentItems = [...titleHits, ...otherHits].slice(0, 14);
+          }
           activeIdx = 0;
 
           if (!currentItems.length) {
@@ -254,12 +283,12 @@ const nav = [
           resultsEl.innerHTML = currentItems
             .map(
               (item, idx) => `
-              <a href="${item.href}" class="search-result ${idx === 0 ? 'selected' : ''}" data-idx="${idx}">
+              <a href="${item.h}" class="search-result ${idx === 0 ? 'selected' : ''}" data-idx="${idx}">
                 <div class="search-result-top">
-                  <span class="search-result-title">${item.title}</span>
-                  <span class="pill ${item.type === 'argument' ? 'pill-accent' : ''}">${item.type === 'argument' ? 'Argument' : item.area}</span>
+                  <span class="search-result-title">${item.n}</span>
+                  <span class="pill ${item.t === 'argument' ? 'pill-accent' : ''}">${item.t === 'argument' ? 'Argument' : item.a}</span>
                 </div>
-                <div class="search-result-desc">${item.summary}</div>
+                <div class="search-result-desc">${item.s}</div>
               </a>`
             )
             .join('');
@@ -310,8 +339,14 @@ const nav = [
               if (i === activeIdx) el.scrollIntoView({ block: 'nearest' });
             });
           } else if (e.key === 'Enter' && currentItems[activeIdx]) {
-            window.location.href = currentItems[activeIdx].href;
+            window.location.href = currentItems[activeIdx].h;
           }
+        });
+
+        // Open external citation links in a new tab so readers stay on the article
+        document.querySelectorAll('.prose a[href^="http"]').forEach((a) => {
+          a.setAttribute('target', '_blank');
+          a.setAttribute('rel', 'noopener noreferrer');
         });
       })();
     </script>

@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import site from '../../data/site.json';
 import { getCollection, render } from 'astro:content';
 import { buildKnowledgeGraph } from '../../lib/graph';
 
@@ -12,7 +13,11 @@ export async function getStaticPaths() {
 }
 
 const { entry } = Astro.props;
-const { Content } = await render(entry);
+const { Content, headings } = await render(entry);
+
+const tocHeadings = headings.filter((h) => h.depth === 2);
+const wordCount = (entry.body ?? '').trim().split(/\s+/).filter(Boolean).length;
+const readMinutes = Math.max(1, Math.round(wordCount / 220));
 
 const graph = await buildKnowledgeGraph();
 const focusId = `article:${entry.id}`;
@@ -20,13 +25,16 @@ const outgoing = graph.outgoing.get(focusId) ?? [];
 const incoming = graph.incoming.get(focusId) ?? [];
 ---
 
-<BaseLayout title={`${entry.data.title} — YO Teaches`} description={entry.data.bottomLine}>
-  <article class="reading-shell">
-    <nav class="breadcrumb" aria-label="Breadcrumb">
-      <a href="/articles">Articles</a>
-      <span>/</span>
-      <a href={`/articles?area=${encodeURIComponent(entry.data.area)}`}>{entry.data.area}</a>
-    </nav>
+<BaseLayout title={`${entry.data.title} — ${site.siteName}`} description={entry.data.bottomLine}>
+  <article class="reading-shell" id="top">
+    <div class="meta-bar">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="/articles">Articles</a>
+        <span>/</span>
+        <a href={`/articles?area=${encodeURIComponent(entry.data.area)}`}>{entry.data.area}</a>
+      </nav>
+      <span class="read-time">{readMinutes} min read</span>
+    </div>
 
     <header class="article-header">
       <h1>{entry.data.title}</h1>
@@ -43,6 +51,19 @@ const incoming = graph.incoming.get(focusId) ?? [];
       <div class="bottom-line-label">Bottom line</div>
       <p>{entry.data.bottomLine}</p>
     </div>
+
+    {tocHeadings.length >= 3 && (
+      <details class="toc-box">
+        <summary>On this page ({tocHeadings.length} sections)</summary>
+        <ol class="toc-list">
+          {tocHeadings.map((h) => (
+            <li>
+              <a href={`#${h.slug}`}>{h.text}</a>
+            </li>
+          ))}
+        </ol>
+      </details>
+    )}
 
     <div class="prose">
       <Content />
@@ -87,10 +108,24 @@ const incoming = graph.incoming.get(focusId) ?? [];
         )}
       </section>
     )}
+
+    {readMinutes >= 3 && (
+      <div class="back-top">
+        <a href="#top">↑ Back to top</a>
+      </div>
+    )}
   </article>
 </BaseLayout>
 
 <style>
+  .meta-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    margin-bottom: 1.4rem;
+  }
+
   .breadcrumb {
     display: flex;
     align-items: center;
@@ -98,7 +133,6 @@ const incoming = graph.incoming.get(focusId) ?? [];
     font-family: var(--font-mono);
     font-size: 0.78rem;
     color: var(--text-dim);
-    margin-bottom: 1.5rem;
   }
 
   .breadcrumb a {
@@ -108,6 +142,13 @@ const incoming = graph.incoming.get(focusId) ?? [];
 
   .breadcrumb a:hover {
     color: var(--accent);
+  }
+
+  .read-time {
+    font-family: var(--font-mono);
+    font-size: 0.74rem;
+    color: var(--text-dim);
+    white-space: nowrap;
   }
 
   .article-header h1 {
@@ -124,9 +165,55 @@ const incoming = graph.incoming.get(focusId) ?? [];
     gap: 0.4rem;
   }
 
-  .conn-empty {
-    margin: 0;
-    font-size: 0.84rem;
+  .toc-box {
+    margin: 0 0 2rem;
+    padding: 0.85rem 1.05rem;
+    border-radius: var(--radius);
+    border: 1px solid var(--border);
+    background: var(--bg-elevated);
+  }
+
+  .toc-box summary {
+    cursor: pointer;
+    font-family: var(--font-mono);
+    font-size: 0.74rem;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--text-muted);
+    user-select: none;
+  }
+
+  .toc-list {
+    margin: 0.75rem 0 0;
+    padding-left: 1.25rem;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 0.35rem 1rem;
+    font-size: 0.86rem;
+    color: var(--text-muted);
+  }
+
+  .toc-list a {
+    transition: color 140ms ease;
+  }
+
+  .toc-list a:hover {
+    color: var(--accent);
+  }
+
+  .back-top {
+    margin-top: 2.5rem;
+    text-align: right;
+  }
+
+  .back-top a {
+    font-family: var(--font-mono);
+    font-size: 0.76rem;
     color: var(--text-dim);
+    transition: color 140ms ease;
+  }
+
+  .back-top a:hover {
+    color: var(--accent);
   }
 </style>
