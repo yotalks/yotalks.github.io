@@ -2,7 +2,7 @@
 title: "Stretch-Mediated Hypertrophy Limits"
 area: "Exercise Science"
 summary: "Training at long muscle lengths often beats short-length training, but not universally: the advantage depends on whether a given muscle's sarcomeres actually reach the descending limb where passive titin tension contributes meaningfully—and short-term length comparisons can also be partially inflated by greater muscle-damage swelling."
-confidence: 8
+confidence: 7
 definitions:
   - symbol: "G(x)"
     meaning: "long-length training produces genuine stretch-mediated hypertrophy beyond active cross-bridge tension in muscle x"

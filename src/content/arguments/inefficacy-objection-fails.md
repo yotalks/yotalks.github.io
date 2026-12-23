@@ -2,7 +2,7 @@
 title: "Anti Inefficacy Objection"
 area: "Ethics & Society"
 summary: "Claiming that one individual going vegan makes no difference to factory farming ignores expected value: supply chains adjust in discrete thresholds, so each purchase carries a small probability of triggering a large drop in animals bred—yielding roughly the same expected impact per meal as a continuous market."
-confidence: 9
+confidence: 8
 definitions:
   - symbol: "E(x)"
     meaning: "the causal inefficacy objection morally excuses purchasing x"

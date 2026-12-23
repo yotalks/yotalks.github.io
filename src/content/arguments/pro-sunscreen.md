@@ -2,7 +2,7 @@
 title: "Pro Daily Sunscreen"
 area: "Nutrition & Health"
 summary: "In the Nambour randomized controlled trial, daily broad-spectrum sunscreen cut squamous cell carcinoma tumors by 39%, reduced invasive melanoma by 73%, and slowed visible skin aging by 24%—with zero increase in all-cause mortality across 21 years of follow-up."
-confidence: 9
+confidence: 8
 definitions:
   - symbol: "E(x)"
     meaning: "randomized controlled trials establish that daily x substantially reduces skin cancer and visible photoaging"

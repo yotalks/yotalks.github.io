@@ -2,7 +2,7 @@
 title: "Bloodwork Misses AAS Organ Damage"
 area: "Exercise Science"
 summary: "Routine bloodwork detects liver enzymes, lipids, and elevated hematocrit, but largely misses androgen-receptor-driven cardiac hypertrophy, myocardial and renal fibrosis, tissue oxidative stress, chronic organ inflammation, and irreversible cell apoptosis—leaving heavy AAS users with normal labs despite silent structural damage."
-confidence: 9
+confidence: 8
 definitions:
   - symbol: "S(x)"
     meaning: "normal routine bloodwork guarantees that x is free of serious structural organ damage"

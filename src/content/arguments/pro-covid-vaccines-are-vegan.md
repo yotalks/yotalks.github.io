@@ -2,7 +2,7 @@
 title: "COVID Vaccines Are Compatible With Veganism"
 area: "Ethics & Society"
 summary: "mRNA COVID-19 vaccines contain no animal ingredients in the final product (with Moderna being cell-free and plant-derived cholesterol), and even under a conservative steelman of regulatory animal testing (~106 animals ≈ 3.12 human cortical-neuron equivalents), the estimated human lives saved exceed testing costs by tens of thousands to one—justifying vaccination under utilitarian or threshold-deontological veganism."
-confidence: 9
+confidence: 7
 definitions:
   - symbol: "A(x)"
     meaning: "medical intervention x relies on avoidable animal ingredients in its final product for a trivial purpose"

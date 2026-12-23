@@ -2,7 +2,7 @@
 title: "Anti Vandalizing Zoos"
 area: "Ethics & Society"
 summary: "Vandalizing zoos diverts limited institutional budgets away from animal care toward cleanup and repairs—increasing the probability of harm to the innocent captive animals held inside."
-confidence: 8
+confidence: 7
 definitions:
   - symbol: "D(x)"
     meaning: "activist tactic x forces captive-animal facilities to divert funds from animal care toward repairs and cleanup"

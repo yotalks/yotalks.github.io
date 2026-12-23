@@ -2,7 +2,7 @@
 title: "Anti Organic Food (Health & Veganism)"
 area: "Nutrition & Health"
 summary: "Organic food shows no meaningful nutritional or total-cancer advantage over conventional produce in systematic reviews and pooled cohorts—and because USDA organic rules prohibit synthetic nitrogen while permitting factory-farm manure, organic crops send far more demand to animal agriculture than conventional produce (even more than a cup of milk per day for organic corn)."
-confidence: 9
+confidence: 8
 definitions:
   - symbol: "B(x)"
     meaning: "choosing non-veganic organic produce x over conventional produce is justified on health or vegan-ethical grounds"

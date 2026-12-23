@@ -2,7 +2,7 @@
 title: "Anti Anti-Natalism (Pragmatic Natalism)"
 area: "Ethics & Society"
 summary: "Anti-natalism is not established either by Benatar's asymmetry (which assumes what it needs to prove) or by negative utilitarianism—because human presence displaces staggering amounts of wild-animal suffering and future generations may be needed to build the technology to reduce suffering at scale."
-confidence: 7
+confidence: 6
 definitions:
   - symbol: "A"
     meaning: "anti-natalism (the obligation for humans to stop procreating) is established"
@@ -43,4 +43,4 @@ relatedArticles:
   - "rewilding"
 ---
 
-This follows directly from taking **wild-animal suffering** seriously ([Anti Rewilding & Pro Displacing Nature](/arguments/anti-rewilding-and-displacing-nature)): if humans stop reproducing, nature reclaims human land and multiplies sentient suffering through predation, starvation, and parasitism (especially once invertebrates are counted). Confidence is 7/10 because long-run total-suffering forecasts across centuries remain inherently uncertain and depend on whether humanity trends toward veganism.
+This follows directly from taking **wild-animal suffering** seriously ([Anti Rewilding & Pro Displacing Nature](/arguments/anti-rewilding-and-displacing-nature)): if humans stop reproducing, nature reclaims human land and multiplies sentient suffering through predation, starvation, and parasitism (especially once invertebrates are counted). Confidence is 6/10 because long-run total-suffering forecasts across centuries remain inherently uncertain and depend on whether humanity trends toward veganism.

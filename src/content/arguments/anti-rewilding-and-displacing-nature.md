@@ -2,7 +2,7 @@
 title: "Anti Rewilding & Pro Displacing Nature"
 area: "Ethics & Society"
 summary: "Extending trait-adjusted human rights to animals implies animals have a right not to be bred or released into wild ecosystems defined by predation, starvation, and disease—making rewilding morally unjustified and non-violently displacing nature preferable to preserving wild suffering."
-confidence: 8
+confidence: 7
 definitions:
   - symbol: "S(x)"
     meaning: "x is a sentient being covered by trait-adjusted human rights"

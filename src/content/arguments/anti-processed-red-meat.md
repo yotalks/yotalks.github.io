@@ -2,7 +2,7 @@
 title: "Anti Processed & Red Meat"
 area: "Nutrition & Health"
 summary: "Large cohorts consistently link processed meat—and high red meat intake relative to legumes, nuts, whole grains, or poultry—to higher cardiovascular, cancer, and all-cause mortality, while replacing red meat with plant protein lowers LDL-C and mortality. The 2019 NutriRECS 'carry on' guideline relies on a flawed causal inference and mismatched risk timeframes."
-confidence: 8
+confidence: 7
 definitions:
   - symbol: "C(x)"
     meaning: "large prospective cohorts and substitution analyses consistently link x (relative to plant proteins/whole grains) to higher mortality, CVD, stroke, and cancer"

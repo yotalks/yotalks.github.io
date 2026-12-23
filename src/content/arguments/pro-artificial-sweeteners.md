@@ -2,7 +2,7 @@
 title: "Pro Artificial Sweeteners"
 area: "Nutrition & Health"
 summary: "Controlled trials show low- and no-calorie sweeteners do not impair glucose, insulin sensitivity, or lipids, and modestly aid weight loss when replacing sugary drinks. Alarmist headlines on stroke, dementia, and cancer come from unadjusted multiple-comparison outliers or reverse causation in already-high-risk cohorts."
-confidence: 8
+confidence: 7
 definitions:
   - symbol: "T(x)"
     meaning: "randomized trials show x does not impair glucose, insulin, or lipids and lowers body weight when replacing sugar-sweetened drinks"

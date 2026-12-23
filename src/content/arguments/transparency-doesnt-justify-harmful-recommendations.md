@@ -2,7 +2,7 @@
 title: "Transparency Doesn't Justify Harmful Recommendations"
 area: "Research Methods"
 summary: "Disclosing low confidence is an independent axis from whether an action is worth recommending. Being upfront about uncertainty neither licenses a harmful recommendation nor condemns a cheap, safe one—expected harm, acquisition cost, and reach must be evaluated directly."
-confidence: 9
+confidence: 8
 definitions:
   - symbol: "H(x)"
     meaning: "publicly recommending x carries substantial unexamined expected harm or silent sub-symptom risk relative to realistic counterfactuals"

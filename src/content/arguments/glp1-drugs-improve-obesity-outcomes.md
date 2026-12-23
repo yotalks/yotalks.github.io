@@ -2,7 +2,7 @@
 title: "Pro GLP-1s"
 area: "Nutrition & Health"
 summary: "GLP-1 receptor agonists produce large, sustained reductions in calorie intake and body weight in randomized trials—driving substantial cardiovascular, metabolic, and functional improvements that outweigh manageable gastrointestinal side effects for people with obesity."
-confidence: 9
+confidence: 8
 definitions:
   - symbol: "W(x)"
     meaning: "x produces large, sustained weight loss (~15–20%+) and lowers major adverse cardiovascular events in randomized placebo-controlled trials"

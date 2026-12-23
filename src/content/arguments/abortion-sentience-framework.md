@@ -2,7 +2,7 @@
 title: "Anti Post-Sentient Abortions"
 area: "Ethics & Society"
 summary: "The exact same sentience boundary that grounds Animal Rights—rejecting speciesism as well as 'personhood' / psychological-continuity views that would license infanticide—entails that once a fetus becomes sentient, it holds a basic right against being killed. Voluntarily accepting the risk of pregnancy (consensual sex) and waiting until sentience emerges disqualifies aborting a sentient fetus absent a serious maternal health risk."
-confidence: 7
+confidence: 6
 definitions:
   - symbol: "S(x)"
     meaning: "x is sentient (possesses the capacity for conscious experience)"
@@ -66,4 +66,4 @@ The exact same standard governs both debates: **sentience** is the morally relev
 
 - **Rape & incest:** Where consent is absent (rape) or undermined by unbalanced power dynamics (many incest cases), Thomson's violinist analogy applies—a sentient being is being forced onto someone's body without voluntary assumption of risk ([Abortion Position](/articles/abortion-position)).
 - **Serious maternal health risk:** Significant threats to the mother's health justify termination.
-- **Why confidence is 7/10:** Two genuinely open points warrant epistemic humility: (1) the exact gestational onset of fetal pain/sentience is debated (traditionally ~20–24 weeks via thalamocortical maturation, though Derbyshire & Bockmann 2020 argue pain before 24 weeks—possibly ~12 weeks—cannot be ruled out), and (2) the philosophical responsibility objection vs. Thomson's bodily-autonomy defense remains actively contested ([Abortion Ethics](/articles/abortion-ethics)).
+- **Why confidence is 6/10:** Two genuinely open points warrant epistemic humility: (1) the exact gestational onset of fetal pain/sentience is debated (traditionally ~20–24 weeks via thalamocortical maturation, though Derbyshire & Bockmann 2020 argue pain before 24 weeks—possibly ~12 weeks—cannot be ruled out), and (2) the philosophical responsibility objection vs. Thomson's bodily-autonomy defense remains actively contested ([Abortion Ethics](/articles/abortion-ethics)).

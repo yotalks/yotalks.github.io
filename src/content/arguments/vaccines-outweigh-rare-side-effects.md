@@ -2,7 +2,7 @@
 title: "Pro Vaccines"
 area: "Nutrition & Health"
 summary: "Randomized clinical trials and large population surveillance cohorts show routine vaccinations sharply reduce severe infectious disease morbidity and mortality, while serious adverse reactions remain far rarer than complications from the infections they prevent."
-confidence: 10
+confidence: 9
 definitions:
   - symbol: "E(x)"
     meaning: "randomized clinical trials and active surveillance establish that x sharply reduces severe infectious disease morbidity and mortality"

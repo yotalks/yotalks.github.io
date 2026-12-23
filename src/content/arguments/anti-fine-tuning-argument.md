@@ -2,7 +2,7 @@
 title: "Anti Fine-Tuning Argument"
 area: "Philosophy & Science"
 summary: "The fine-tuning argument infers a perfect God because life-permitting physical constants appear improbable by chance. Yet our universe is barely life-permitting and only for a tiny sliver of cosmic history—predicted at least as well by an imperfect designer—and comparing a tailored god against bare naturalism fails to compare like with like."
-confidence: 8
+confidence: 10
 definitions:
   - symbol: "G"
     meaning: "cosmic fine-tuning uniquely favors a perfect divine creator (God) over an imperfect designer or specific naturalism"
