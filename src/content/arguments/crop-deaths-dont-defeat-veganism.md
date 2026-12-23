@@ -39,8 +39,6 @@ conclusion:
   label: "C"
   text: "Incidental crop deaths do not provide a valid ethical or empirical justification for choosing animal agriculture over a plant-based diet."
   formal: "∴ ¬J(a,p)"
-buildsOn:
-  - "name-the-trait"
 relatedArticles:
   - "crop-deaths"
   - "animal-rights"

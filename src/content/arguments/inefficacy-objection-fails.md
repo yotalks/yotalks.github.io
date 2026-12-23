@@ -39,8 +39,6 @@ conclusion:
   label: "C"
   text: "Individual dietary choices matter in expected value, so the inefficacy objection fails to excuse purchasing animal products."
   formal: "∴ ¬E(m)"
-buildsOn:
-  - "name-the-trait"
 relatedArticles:
   - "inefficacy-objection-to-veganism"
   - "hypocrisy-arguments-against-veganism"

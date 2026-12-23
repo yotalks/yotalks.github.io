@@ -98,11 +98,11 @@ const areaDirectory = AREA_ORDER.map((area) => {
   <section class="section">
     <div class="section-head">
       <h2>Core Arguments</h2>
-      <a href="/arguments" class="section-link">All arguments →</a>
+      <a href="/arguments" class="section-link">All {args.length} arguments →</a>
     </div>
     <div class="arg-grid">
       {
-        sortedArgs.map((arg) => (
+        sortedArgs.slice(0, 6).map((arg) => (
           <a href={`/arguments/${arg.id}`} class="arg-preview">
             <div class="arg-preview-top">
               <span class="pill">{arg.data.area}</span>

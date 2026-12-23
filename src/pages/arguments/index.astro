@@ -23,6 +23,20 @@ function confidenceLabel(n: number): string {
   return 'Tentative';
 }
 
+function clip(text: string, max = 128): string {
+  const clean = text.replace(/\s+/g, ' ').trim();
+  if (clean.length <= max) return clean;
+  return clean.slice(0, max).replace(/\s+\S*$/, '') + '…';
+}
+
+const FRAMEWORK_IDS = new Set([
+  'name-the-trait',
+  'anti-predation-and-culling-predators',
+  'anti-rewilding-and-displacing-nature',
+  'anti-anti-natalism',
+  'abortion-sentience-framework',
+]);
+
 const items = args
   .map((a) => ({
     id: a.id,
@@ -32,6 +46,7 @@ const items = args
     confidence: a.data.confidence,
     premiseCount: a.data.premises.length,
     definitionCount: a.data.definitions.length,
+    inFramework: FRAMEWORK_IDS.has(a.id),
     hasProof: Boolean(buildProofUrl(a.data.premises, a.data.conclusion, a.data.proofUrl)),
     searchBlob: [
       a.data.title,
@@ -58,7 +73,7 @@ for (const item of items) {
   countByArea.set(item.area, (countByArea.get(item.area) ?? 0) + 1);
 }
 
-// Structured Ethical Consistency Framework nodes pulled live from collection
+// Structured Ethical Consistency Framework nodes (pulled live from collection, ZERO duplication)
 const coreArg = argById.get('name-the-trait');
 const wildBranch = [
   argById.get('anti-predation-and-culling-predators'),
@@ -67,10 +82,6 @@ const wildBranch = [
 ].filter((a): a is NonNullable<typeof a> => Boolean(a));
 const sentienceBranch = [
   argById.get('abortion-sentience-framework'),
-].filter((a): a is NonNullable<typeof a> => Boolean(a));
-const defenseBranch = [
-  argById.get('crop-deaths-dont-defeat-veganism'),
-  argById.get('inefficacy-objection-fails'),
 ].filter((a): a is NonNullable<typeof a> => Boolean(a));
 ---
 
@@ -121,6 +132,7 @@ const defenseBranch = [
       }
     </div>
 
+    {/* Ethical Consistency Framework — inserted cleanly inside Ethics & Society with ZERO duplicate cards */}
     {coreArg && (
       <section class="framework-map" id="framework-map" aria-label="Ethical consistency framework">
         <div class="fw-header">
@@ -130,13 +142,13 @@ const defenseBranch = [
               One sentience-based baseline connects animal rights, wild-animal intervention, abortion, and natalism.
             </p>
           </div>
-          <button type="button" class="fw-toggle" id="fw-toggle" aria-expanded="true">Hide</button>
+          <button type="button" class="fw-toggle" id="fw-toggle">Show as list</button>
         </div>
 
-        <div class="fw-body" id="fw-body">
+        <div class="fw-body">
           <a href={`/arguments/${coreArg.id}`} class="fw-root">
             <div class="fw-node-top">
-              <span class="fw-badge">Core Baseline</span>
+              <span class="fw-badge">Core Baseline · {coreArg.data.premises.length} premises · {coreArg.data.definitions.length} defs · proof</span>
               <span class="confidence-dots" title={`Confidence: ${coreArg.data.confidence}/10 (${confidenceLabel(coreArg.data.confidence)})`}>
                 {Array.from({ length: 10 }).map((_, i) => (
                   <span class={`confidence-dot sm ${i < coreArg.data.confidence ? 'filled' : ''}`} />
@@ -156,12 +168,16 @@ const defenseBranch = [
                 <>
                   {idx > 0 && <div class="fw-arrow" aria-hidden="true">↓</div>}
                   <a href={`/arguments/${a.id}`} class="fw-node">
-                    <span class="fw-node-title">{a.data.title}</span>
-                    <span class="confidence-dots" title={`Confidence: ${a.data.confidence}/10 (${confidenceLabel(a.data.confidence)})`}>
-                      {Array.from({ length: 10 }).map((_, i) => (
-                        <span class={`confidence-dot sm ${i < a.data.confidence ? 'filled' : ''}`} />
-                      ))}
-                    </span>
+                    <div class="fw-node-top">
+                      <span class="fw-node-title">{a.data.title}</span>
+                      <span class="confidence-dots" title={`Confidence: ${a.data.confidence}/10 (${confidenceLabel(a.data.confidence)})`}>
+                        {Array.from({ length: 10 }).map((_, i) => (
+                          <span class={`confidence-dot sm ${i < a.data.confidence ? 'filled' : ''}`} />
+                        ))}
+                      </span>
+                    </div>
+                    <span class="fw-node-hint">{clip(a.data.summary, 118)}</span>
+                    <span class="fw-node-meta">{a.data.premises.length} premises · {a.data.definitions.length} defs · proof</span>
                   </a>
                 </>
               ))}
@@ -171,33 +187,22 @@ const defenseBranch = [
               <div class="fw-branch-title">Sentience Boundary</div>
               {sentienceBranch.map((a) => (
                 <a href={`/arguments/${a.id}`} class="fw-node">
-                  <span class="fw-node-title">{a.data.title}</span>
-                  <span class="fw-node-hint">Same sentience bar rejects both speciesism &amp; infanticide</span>
-                  <span class="confidence-dots" title={`Confidence: ${a.data.confidence}/10 (${confidenceLabel(a.data.confidence)})`}>
-                    {Array.from({ length: 10 }).map((_, i) => (
-                      <span class={`confidence-dot sm ${i < a.data.confidence ? 'filled' : ''}`} />
-                    ))}
-                  </span>
+                  <div class="fw-node-top">
+                    <span class="fw-node-title">{a.data.title}</span>
+                    <span class="confidence-dots" title={`Confidence: ${a.data.confidence}/10 (${confidenceLabel(a.data.confidence)})`}>
+                      {Array.from({ length: 10 }).map((_, i) => (
+                        <span class={`confidence-dot sm ${i < a.data.confidence ? 'filled' : ''}`} />
+                      ))}
+                    </span>
+                  </div>
+                  <span class="fw-node-hint">Same sentience threshold rejects both speciesism &amp; infanticide; consensual pregnancy after sentience rules out abortion absent serious health risk.</span>
+                  <span class="fw-node-meta">{a.data.premises.length} premises · {a.data.definitions.length} defs · proof</span>
                 </a>
               ))}
               <a href="/articles/vegan-bivalves" class="fw-node subtle">
                 <span class="fw-node-title">Non-Sentient Edge Cases ↗</span>
-                <span class="fw-node-hint">Pre-sentient fetuses &amp; non-sentient bivalves fall below the line</span>
+                <span class="fw-node-hint">Early pre-sentient fetuses &amp; non-sentient bivalves fall below the sentience threshold.</span>
               </a>
-            </div>
-
-            <div class="fw-branch">
-              <div class="fw-branch-title">Core Defenses</div>
-              {defenseBranch.map((a) => (
-                <a href={`/arguments/${a.id}`} class="fw-node">
-                  <span class="fw-node-title">{a.data.title}</span>
-                  <span class="confidence-dots" title={`Confidence: ${a.data.confidence}/10 (${confidenceLabel(a.data.confidence)})`}>
-                    {Array.from({ length: 10 }).map((_, i) => (
-                      <span class={`confidence-dot sm ${i < a.data.confidence ? 'filled' : ''}`} />
-                    ))}
-                  </span>
-                </a>
-              ))}
             </div>
           </div>
         </div>
@@ -215,6 +220,7 @@ const defenseBranch = [
             data-title={item.title.toLowerCase()}
             data-confidence={item.confidence}
             data-premises={item.premiseCount}
+            data-in-framework={item.inFramework ? '1' : '0'}
             data-search={item.searchBlob}
           >
             <div class="arg-card-head">
@@ -275,16 +281,14 @@ const defenseBranch = [
     const cards = Array.from(list.querySelectorAll('.arg-card'));
     const fwMap = document.getElementById('framework-map');
     const fwToggle = document.getElementById('fw-toggle');
-    const fwBody = document.getElementById('fw-body');
 
     let selectedArea = 'all';
+    let preferFramework = true;
 
-    if (fwToggle && fwBody) {
+    if (fwToggle) {
       fwToggle.addEventListener('click', () => {
-        const nextHidden = !fwBody.hidden;
-        fwBody.hidden = nextHidden;
-        fwToggle.textContent = nextHidden ? 'Show' : 'Hide';
-        fwToggle.setAttribute('aria-expanded', String(!nextHidden));
+        preferFramework = !preferFramework;
+        applyFilterAndSort();
       });
     }
 
@@ -302,12 +306,13 @@ const defenseBranch = [
       const q = searchInput.value.trim().toLowerCase();
       clearBtn.hidden = !q;
 
-      if (fwMap) {
-        const showMap = !q && (selectedArea === 'all' || selectedArea === 'Ethics & Society');
-        fwMap.hidden = !showMap;
-      }
-
       const mode = sortSelect.value;
+      const canShowFramework =
+        Boolean(fwMap) &&
+        !q &&
+        (selectedArea === 'Ethics & Society' || (selectedArea === 'all' && mode === 'area'));
+      const showFramework = canShowFramework && preferFramework;
+
       const sorted = [...cards].sort((a, b) => {
         if (mode === 'area') {
           const diff = Number(a.dataset.areaIdx) - Number(b.dataset.areaIdx);
@@ -323,14 +328,52 @@ const defenseBranch = [
         return Number(b.dataset.confidence) - Number(a.dataset.confidence) || a.dataset.title.localeCompare(b.dataset.title);
       });
 
-      list.querySelectorAll('.arg-area-divider').forEach((el) => el.remove());
+      list.querySelectorAll('.arg-area-divider, .fw-restore-bar').forEach((el) => el.remove());
+
+      if (fwMap) {
+        fwMap.hidden = !showFramework;
+      }
 
       let visible = 0;
       let lastArea = '';
+      let ethicsInserted = false;
+
+      function insertEthicsBlock() {
+        if (ethicsInserted) return;
+        ethicsInserted = true;
+        if (showFramework && fwMap) {
+          list.appendChild(fwMap);
+          visible += 5;
+        } else if (canShowFramework && !preferFramework) {
+          const bar = document.createElement('div');
+          bar.className = 'fw-restore-bar';
+          bar.innerHTML = '<span>Viewing Ethics &amp; Society as flat list</span><button type="button" class="fw-toggle">Show framework tree</button>';
+          bar.querySelector('button').addEventListener('click', () => {
+            preferFramework = true;
+            applyFilterAndSort();
+          });
+          list.appendChild(bar);
+        }
+      }
+
       for (const card of sorted) {
+        const isEthics = card.dataset.area === 'Ethics & Society';
         const areaOk = selectedArea === 'all' || card.dataset.area === selectedArea;
         const queryOk = !q || card.dataset.search.includes(q);
-        const show = areaOk && queryOk;
+        const dupInFramework = showFramework && card.dataset.inFramework === '1';
+
+        if (areaOk && queryOk && isEthics && !ethicsInserted) {
+          if (mode === 'area' && selectedArea === 'all' && card.dataset.area !== lastArea) {
+            const hdr = document.createElement('div');
+            hdr.className = 'arg-area-divider';
+            hdr.textContent = card.dataset.area;
+            list.appendChild(hdr);
+            lastArea = card.dataset.area;
+          }
+          insertEthicsBlock();
+        }
+
+        const show = areaOk && queryOk && !dupInFramework;
         card.hidden = !show;
         if (show) {
           if (mode === 'area' && selectedArea === 'all' && card.dataset.area !== lastArea) {
@@ -515,9 +558,8 @@ const defenseBranch = [
     opacity: 0.75;
   }
 
-  /* Ethical Consistency Framework visual tree */
+  /* Ethical Consistency Framework (embedded inside Ethics & Society, zero duplicate cards) */
   .framework-map {
-    margin-bottom: 2rem;
     padding: 1.25rem 1.35rem;
     border-radius: var(--radius);
     border: 1px solid var(--border-strong);
@@ -548,28 +590,43 @@ const defenseBranch = [
     line-height: 1.5;
   }
 
+  .args-list :global(.fw-toggle),
   .fw-toggle {
     border: 1px solid var(--border);
     background: var(--bg-subtle);
     color: var(--text-muted);
     font-family: var(--font-mono);
     font-size: 0.72rem;
-    padding: 0.25rem 0.6rem;
+    padding: 0.28rem 0.65rem;
     border-radius: var(--radius-sm);
     cursor: pointer;
     flex-shrink: 0;
   }
 
+  .args-list :global(.fw-toggle:hover),
   .fw-toggle:hover {
-    color: var(--text);
-    border-color: var(--border-strong);
+    color: var(--accent);
+    border-color: var(--accent-border);
+  }
+
+  .args-list :global(.fw-restore-bar) {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem;
+    padding: 0.55rem 0.9rem;
+    border-radius: var(--radius-sm);
+    border: 1px dashed var(--border-strong);
+    background: var(--bg-elevated);
+    font-size: 0.8rem;
+    color: var(--text-muted);
   }
 
   .fw-root {
     display: flex;
     flex-direction: column;
     gap: 0.35rem;
-    padding: 0.9rem 1.05rem;
+    padding: 0.95rem 1.1rem;
     border-radius: var(--radius-sm);
     border: 1px solid var(--accent-border);
     background: var(--accent-soft);
@@ -585,24 +642,25 @@ const defenseBranch = [
     display: flex;
     align-items: center;
     justify-content: space-between;
-    gap: 0.5rem;
+    gap: 0.6rem;
+    flex-wrap: wrap;
   }
 
   .fw-badge {
     font-family: var(--font-mono);
     font-size: 0.68rem;
     text-transform: uppercase;
-    letter-spacing: 0.07em;
+    letter-spacing: 0.06em;
     color: var(--accent);
   }
 
   .fw-root strong {
-    font-size: 1rem;
+    font-size: 1.02rem;
     color: var(--text);
   }
 
   .fw-note {
-    font-size: 0.83rem;
+    font-size: 0.84rem;
     color: var(--text-secondary);
     line-height: 1.5;
   }
@@ -616,21 +674,21 @@ const defenseBranch = [
 
   .fw-branches {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 0.85rem;
-    padding-top: 0.85rem;
+    grid-template-columns: 1.2fr 1fr;
+    gap: 1rem;
+    padding-top: 0.9rem;
     border-top: 1px solid var(--border-strong);
   }
 
   .fw-branch {
     display: flex;
     flex-direction: column;
-    gap: 0.45rem;
+    gap: 0.5rem;
   }
 
   .fw-branch-title {
     font-family: var(--font-mono);
-    font-size: 0.69rem;
+    font-size: 0.7rem;
     text-transform: uppercase;
     letter-spacing: 0.07em;
     color: var(--text-dim);
@@ -640,7 +698,7 @@ const defenseBranch = [
   .fw-arrow {
     text-align: center;
     font-family: var(--font-mono);
-    font-size: 0.78rem;
+    font-size: 0.8rem;
     color: var(--accent);
     line-height: 1;
   }
@@ -649,7 +707,7 @@ const defenseBranch = [
     display: flex;
     flex-direction: column;
     gap: 0.35rem;
-    padding: 0.62rem 0.72rem;
+    padding: 0.75rem 0.85rem;
     border-radius: var(--radius-sm);
     border: 1px solid var(--border);
     background: var(--bg-subtle);
@@ -667,8 +725,8 @@ const defenseBranch = [
   }
 
   .fw-node-title {
-    font-size: 0.83rem;
-    font-weight: 500;
+    font-size: 0.88rem;
+    font-weight: 600;
     color: var(--text);
     line-height: 1.35;
   }
@@ -678,9 +736,15 @@ const defenseBranch = [
   }
 
   .fw-node-hint {
-    font-size: 0.75rem;
+    font-size: 0.78rem;
     color: var(--text-muted);
-    line-height: 1.4;
+    line-height: 1.45;
+  }
+
+  .fw-node-meta {
+    font-family: var(--font-mono);
+    font-size: 0.69rem;
+    color: var(--text-dim);
   }
 
   .confidence-dot.sm {

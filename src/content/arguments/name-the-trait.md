@@ -33,8 +33,6 @@ entails:
   - "anti-predation-and-culling-predators"
   - "anti-rewilding-and-displacing-nature"
   - "abortion-sentience-framework"
-  - "crop-deaths-dont-defeat-veganism"
-  - "inefficacy-objection-fails"
 relatedArticles:
   - "animal-rights"
   - "vegan-bivalves"
