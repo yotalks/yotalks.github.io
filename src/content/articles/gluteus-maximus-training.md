@@ -1,7 +1,7 @@
 ---
-title: "Gluteus maximus training"
+title: "Gluteus maximus"
 area: "Exercise Science"
-subtopic: "Programming & Muscle Groups"
+subtopic: "Muscles"
 bottomLine: "The glute max has two regions. The upper region has good leverage for hip abduction when the hip is flexed, so the seated hip abduction machine trains it best, possibly leaning forward. The lower region has good leverage for hip extension when the hip is extended, so glute bridges and hip thrusts train it best, with the bridge likely better since it involves the quads less."
 tags:
   - "hypertrophy"

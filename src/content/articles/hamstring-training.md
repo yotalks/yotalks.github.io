@@ -1,7 +1,7 @@
 ---
-title: "Hamstring training"
+title: "Hamstrings"
 area: "Exercise Science"
-subtopic: "Programming & Muscle Groups"
+subtopic: "Muscles"
 bottomLine: "The two-joint hamstrings (semimembranosus, semitendinosus and biceps femoris long head) are best trained with the hip flexed: seated leg curls and 45° back extensions, with the feet turned in for the medial muscles and out for the biceps femoris. The single-joint biceps femoris short head is best trained with the hip extended, in lying leg curls with the feet turned out."
 tags:
   - "hypertrophy"

@@ -1,7 +1,7 @@
 ---
 title: "Drop sets"
 area: "Exercise Science"
-subtopic: "Programming & Muscle Groups"
+subtopic: "Programming"
 bottomLine: "Drop sets probably cause about as much post-workout fatigue as one set to failure with the last load in the sequence. Since that last drop usually uses a light load, and light loads to failure cause far more muscle damage and soreness than moderate or heavy loads, drop sets likely cause more post-workout fatigue than straight sets with moderate loads. Long-term growth and strength gains are similar to traditional sets."
 tags:
   - "exercise"

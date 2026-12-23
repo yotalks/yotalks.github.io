@@ -1,7 +1,7 @@
 ---
 title: "EMG for exercise selection"
 area: "Exercise Science"
-subtopic: "Programming & Muscle Groups"
+subtopic: "Programming"
 bottomLine: "EMG amplitude can't predict how much a muscle will grow, but it may show where growth happens. In unfatigued isometric or heavy contractions, higher EMG tracks more motor units recruited and so more muscle fibers activated. So the muscle or region with the highest EMG in an exercise, or the exercise with the highest EMG for a muscle, likely has the most growth potential. This reasoning is contested, though, and the EMG-force link varies between muscles."
 tags:
   - "hypertrophy"

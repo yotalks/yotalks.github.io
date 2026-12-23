@@ -1,7 +1,7 @@
 ---
 title: "Muscle activation"
 area: "Exercise Science"
-subtopic: "Programming & Muscle Groups"
+subtopic: "Programming"
 bottomLine: "Muscle activation is how many of a muscle's fibers are turned on. EMG, MRI T2 signal, mechanomyography and post-exercise swelling each estimate it in a different way. Comparing muscles within the same exercise, the ones that show more activation tend to be the ones that grow more."
 tags:
   - "neural"

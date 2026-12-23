@@ -1,7 +1,7 @@
 ---
 title: "Progressive overload"
 area: "Exercise Science"
-subtopic: "Programming & Muscle Groups"
+subtopic: "Programming"
 bottomLine: "Progressive overload means lifting more weight for the same reps, or more reps with the same weight. Both come from either more maximum strength or more relative muscular endurance. Maximum strength comes from six adaptations that happen on different timelines, from coordination in the first days to fiber growth and lower antagonist coactivation over years. Endurance gains are limited to the first few weeks and likely come from better buffering of metabolites. Training for maximum strength means managing fatigue more carefully than training for size, because fatigue blocks the neural adaptations."
 tags:
   - "exercise"

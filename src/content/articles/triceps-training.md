@@ -1,7 +1,7 @@
 ---
-title: "Triceps training"
+title: "Triceps"
 area: "Exercise Science"
-subtopic: "Programming & Muscle Groups"
+subtopic: "Muscles"
 bottomLine: "The triceps' long head crosses the shoulder and works best with the arm at the side, so cable pushdowns train it best, especially with a supinated grip. The medial and lateral heads only cross the elbow and work best with the arm raised to 90° or more and the elbow nearly straight, so narrow-grip bench press lockouts and overhead extensions train them best."
 tags:
   - "hypertrophy"

@@ -1,7 +1,7 @@
 ---
 title: "Peaking for strength competitions"
 area: "Exercise Science"
-subtopic: "Programming & Muscle Groups"
+subtopic: "Programming"
 bottomLine: "Peaking means letting accumulated post-workout fatigue clear without losing any key adaptations. Programs that build up a lot of fatigue need a long peaking phase (4–6 weeks), and programs that build up little can use a short one (1–2 weeks). Neural adaptations fade slowly, so the training only needs to protect hypertrophy and sarcomeres, which takes very little volume. There's no need to bring volume down gradually, since a peaking phase can start at minimal volume."
 tags:
   - "exercise"

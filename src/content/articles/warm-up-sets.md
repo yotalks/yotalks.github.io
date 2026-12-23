@@ -1,7 +1,7 @@
 ---
 title: "Warm-up sets"
 area: "Exercise Science"
-subtopic: "Programming & Muscle Groups"
+subtopic: "Programming"
 bottomLine: "Warm-up sets should potentiate performance without causing fatigue. A few maximal-effort reps or isometric holds in the same exercise or movement pattern as the main set produce post-activation potentiation (PAP), which lasts a few minutes, and post-activation performance enhancement (PAPE), which usually peaks about 6–10 minutes later. Short warm-up sets can't raise muscle temperature much. Keep the reps few so they don't cause fatigue."
 tags:
   - "exercise"

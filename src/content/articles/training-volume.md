@@ -1,7 +1,7 @@
 ---
 title: "Training Volume"
 area: "Exercise Science"
-subtopic: "Programming & Muscle Groups"
+subtopic: "Programming"
 bottomLine: "More sets generally produce more muscle growth, with steep diminishing returns. Later sets add less because fatigue builds up and lowers motor unit recruitment and fiber tension, muscle damage rises and directs protein synthesis toward repair, and myofibrillar protein synthesis likely hits a per-session ceiling."
 tags:
   - hypertrophy

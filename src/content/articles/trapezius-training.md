@@ -1,7 +1,7 @@
 ---
-title: "Trapezius training"
+title: "Trapezius"
 area: "Exercise Science"
-subtopic: "Programming & Muscle Groups"
+subtopic: "Muscles"
 bottomLine: "There's no leverage data for the trapezius, so how to train it rests on anatomy and EMG. The upper trapezius attaches to the clavicle, not the scapula, and its fibers run mostly sideways, so it can't lift the scapula directly the way it's usually drawn. It's highly active across many shoulder movements, so pressing and pulling probably train it enough. The middle and lower trapezius pull the scapulae back (retraction), so shrug variations that retract the scapulae should train them. Many surface EMG studies labeled \"upper trapezius\" may actually be recording the middle region."
 tags:
   - "hypertrophy"
