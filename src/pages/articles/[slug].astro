@@ -8,12 +8,21 @@ export async function getStaticPaths() {
   const articles = await getCollection('articles');
   return articles.map((entry) => ({
     params: { slug: entry.id },
-    props: { entry },
+    props: { entry, allArticles: articles },
   }));
 }
 
-const { entry } = Astro.props;
+const { entry, allArticles } = Astro.props;
 const { Content, headings } = await render(entry);
+
+const siblings = entry.data.subtopic
+  ? allArticles
+      .filter((a) => a.data.area === entry.data.area && a.data.subtopic === entry.data.subtopic)
+      .sort((a, b) => a.data.title.localeCompare(b.data.title))
+  : [];
+const sibIdx = siblings.findIndex((a) => a.id === entry.id);
+const prevSib = sibIdx > 0 ? siblings[sibIdx - 1] : null;
+const nextSib = sibIdx >= 0 && sibIdx < siblings.length - 1 ? siblings[sibIdx + 1] : null;
 
 const tocHeadings = headings.filter((h) => h.depth === 2);
 const wordCount = (entry.body ?? '').trim().split(/\s+/).filter(Boolean).length;
@@ -119,6 +128,23 @@ const incoming = graph.incoming.get(focusId) ?? [];
       </section>
     )}
 
+    {(prevSib || nextSib) && (
+      <nav class="sibling-nav" aria-label={`More in ${entry.data.subtopic}`}>
+        {prevSib ? (
+          <a href={`/articles/${prevSib.id}`} class="sib-link prev">
+            <span class="sib-dir">← Previous in {entry.data.subtopic}</span>
+            <span class="sib-title">{prevSib.data.title}</span>
+          </a>
+        ) : <div />}
+        {nextSib ? (
+          <a href={`/articles/${nextSib.id}`} class="sib-link next">
+            <span class="sib-dir">Next in {entry.data.subtopic} →</span>
+            <span class="sib-title">{nextSib.data.title}</span>
+          </a>
+        ) : <div />}
+      </nav>
+    )}
+
     {readMinutes >= 3 && (
       <div class="back-top">
         <a href="#top">↑ Back to top</a>
@@ -209,6 +235,56 @@ const incoming = graph.incoming.get(focusId) ?? [];
 
   .toc-list a:hover {
     color: var(--accent);
+  }
+
+  .sibling-nav {
+    margin-top: 2.5rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid var(--border);
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.9rem;
+  }
+
+  .sib-link {
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+    padding: 0.85rem 1rem;
+    border-radius: var(--radius);
+    border: 1px solid var(--border);
+    background: var(--bg-elevated);
+    transition: border-color 140ms ease, background-color 140ms ease;
+  }
+
+  .sib-link:hover {
+    border-color: var(--accent-border);
+    background: var(--bg-subtle);
+  }
+
+  .sib-link.next {
+    text-align: right;
+  }
+
+  .sib-dir {
+    font-family: var(--font-mono);
+    font-size: 0.68rem;
+    color: var(--text-dim);
+  }
+
+  .sib-title {
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: var(--text);
+  }
+
+  @media (max-width: 640px) {
+    .sibling-nav {
+      grid-template-columns: 1fr;
+    }
+    .sib-link.next {
+      text-align: left;
+    }
   }
 
   .back-top {
