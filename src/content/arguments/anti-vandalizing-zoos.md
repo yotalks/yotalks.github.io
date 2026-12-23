@@ -18,9 +18,6 @@ premises:
   - label: "P1"
     text: "For any activist tactic x, if x forces facilities holding innocent animals captive to divert funds from animal care toward unrelated repairs and cleanup, then x increases the expected risk of harm to those captive animals."
     formal: "∀x(D(x) → H(x))"
-    links:
-      - title: "Vandalizing Zoos"
-        href: "/articles/vandalizing-zoos"
   - label: "P2"
     text: "An animal-advocacy tactic that increases expected risk of harm to innocent captive animals without offsetting systemic rescue is not a justifiable advocacy strategy."
     formal: "∀x(H(x) → ¬J(x))"
@@ -32,7 +29,6 @@ conclusion:
   text: "Therefore, vandalizing zoos is not a justifiable animal-advocacy tactic."
   formal: "∴ ¬J(z)"
 relatedArticles:
-  - "vandalizing-zoos"
   - "animal-rights"
   - "inefficacy-objection-to-veganism"
 ---

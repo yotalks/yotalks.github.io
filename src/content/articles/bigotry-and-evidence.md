@@ -7,7 +7,6 @@ tags:
   - "society"
 relatedArticles:
   - "black-white-iq-gap"
-  - "slurs"
 ---
 
 ## What bigotry is
@@ -86,7 +85,7 @@ Everyone has some bias, so the bare word "racist" misleads. Used alone, it impli
 
 Qualifiers fix this. Saying someone is meaningfully racist means they're well past the bias you'd expect from anyone, without claiming they're the worst kind. It also doesn't need to be conscious, since people aren't always aware of their own feelings.
 
-One statement can be enough when it's clear, the person has had time to reflect, and they never adequately take it back. → [Slurs](/articles/slurs)
+One statement can be enough when it's clear, the person has had time to reflect, and they never adequately take it back. → [Slurs](/arguments/reclaiming-slurs)
 
 ## Bigotry in law
 

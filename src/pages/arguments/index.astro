@@ -35,6 +35,7 @@ const FRAMEWORK_IDS = new Set([
   'anti-rewilding-and-displacing-nature',
   'anti-anti-natalism',
   'abortion-sentience-framework',
+  'vegan-bivalves',
 ]);
 
 const items = args
@@ -82,6 +83,7 @@ const wildBranch = [
 ].filter((a): a is NonNullable<typeof a> => Boolean(a));
 const sentienceBranch = [
   argById.get('abortion-sentience-framework'),
+  argById.get('vegan-bivalves'),
 ].filter((a): a is NonNullable<typeof a> => Boolean(a));
 ---
 
@@ -195,14 +197,10 @@ const sentienceBranch = [
                       ))}
                     </span>
                   </div>
-                  <span class="fw-node-hint">Same sentience threshold rejects both speciesism &amp; infanticide; consensual pregnancy after sentience rules out abortion absent serious health risk.</span>
+                  <span class="fw-node-hint">{clip(a.data.summary, 118)}</span>
                   <span class="fw-node-meta">{a.data.premises.length} premises · {a.data.definitions.length} defs · proof</span>
                 </a>
               ))}
-              <a href="/articles/vegan-bivalves" class="fw-node subtle">
-                <span class="fw-node-title">Non-Sentient Edge Cases ↗</span>
-                <span class="fw-node-hint">Early pre-sentient fetuses &amp; non-sentient bivalves fall below the sentience threshold.</span>
-              </a>
             </div>
           </div>
         </div>
@@ -343,7 +341,7 @@ const sentienceBranch = [
         ethicsInserted = true;
         if (showFramework && fwMap) {
           list.appendChild(fwMap);
-          visible += 5;
+          visible += 6;
         } else if (canShowFramework && !preferFramework) {
           const bar = document.createElement('div');
           bar.className = 'fw-restore-bar';

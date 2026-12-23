@@ -35,14 +35,13 @@ entails:
   - "abortion-sentience-framework"
 relatedArticles:
   - "animal-rights"
-  - "vegan-bivalves"
 ---
 
 ## How this anchors the rest of the ethical framework
 
 This argument establishes **sentience-grounded, trait-adjusted human rights** as the single consistent moral baseline across the site:
 - **Wild animals:** If animals share trait-adjusted human rights, they also have a right not to be hunted and eaten alive ([Anti Predation & Pro Culling Predators](/arguments/anti-predation-and-culling-predators)) and not to be bred into brutal wild ecosystems ([Anti Rewilding & Pro Displacing Nature](/arguments/anti-rewilding-and-displacing-nature)).
-- **Abortion:** Because the moral line tracks **sentience** rather than species or cognitive "personhood" (which fails by permitting infanticide), post-sentient fetuses also cross the moral threshold ([Anti Post-Sentient Abortions](/arguments/abortion-sentience-framework)), while non-sentient organisms like early pre-sentient fetuses and [farmed bivalves](/articles/vegan-bivalves) do not.
+- **Abortion:** Because the moral line tracks **sentience** rather than species or cognitive "personhood" (which fails by permitting infanticide), post-sentient fetuses also cross the moral threshold ([Anti Post-Sentient Abortions](/arguments/abortion-sentience-framework)), while non-sentient organisms like early pre-sentient fetuses and [farmed bivalves](/arguments/vegan-bivalves) do not.
 
 ## Key objections
 

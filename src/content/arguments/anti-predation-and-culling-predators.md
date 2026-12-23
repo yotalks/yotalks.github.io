@@ -46,8 +46,6 @@ entails:
 relatedArticles:
   - "culling-predators"
   - "animal-rights"
-  - "rewilding"
-  - "colonizing-nature"
 ---
 
 ## Why defending predation breaks veganism

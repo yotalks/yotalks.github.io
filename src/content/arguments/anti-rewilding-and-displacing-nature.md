@@ -21,14 +21,10 @@ premises:
     links:
       - title: "Pro Animal Rights (Name the Trait)"
         href: "/arguments/name-the-trait"
-      - title: "Rewilding"
-        href: "/articles/rewilding"
   - label: "P2"
     text: "For any sentient being x with a right not to be bred into wild conditions of routine predation, starvation, and disease, intentionally rewilding x into nature is morally unjustified and non-violently displacing nature is preferable to expanding wild suffering."
     formal: "∀x(R(x) → W(x))"
     links:
-      - title: "Colonizing Nature"
-        href: "/articles/colonizing-nature"
       - title: "Anti Predation & Pro Culling Predators"
         href: "/arguments/anti-predation-and-culling-predators"
   - label: "P3"
@@ -47,8 +43,6 @@ buildsOn:
 entails:
   - "anti-anti-natalism"
 relatedArticles:
-  - "rewilding"
-  - "colonizing-nature"
   - "culling-predators"
   - "animal-rights"
 ---

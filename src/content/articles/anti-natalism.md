@@ -6,7 +6,6 @@ bottomLine: "There's no strong case that coming into existence is always a harm,
 tags:
   - "ethics"
 relatedArticles:
-  - "colonizing-nature"
   - "metaethics"
 ---
 

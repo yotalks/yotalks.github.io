@@ -7,7 +7,6 @@ tags:
   - "policy"
 relatedArticles:
   - "abortion-ethics"
-  - "abortion-position"
   - "emergency-contraception"
 ---
 

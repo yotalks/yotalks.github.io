@@ -39,8 +39,6 @@ buildsOn:
   - "anti-rewilding-and-displacing-nature"
 relatedArticles:
   - "anti-natalism"
-  - "colonizing-nature"
-  - "rewilding"
 ---
 
 This follows directly from taking **wild-animal suffering** seriously ([Anti Rewilding & Pro Displacing Nature](/arguments/anti-rewilding-and-displacing-nature)): if humans stop reproducing, nature reclaims human land and multiplies sentient suffering through predation, starvation, and parasitism (especially once invertebrates are counted). Confidence is 6/10 because long-run total-suffering forecasts across centuries remain inherently uncertain and depend on whether humanity trends toward veganism.

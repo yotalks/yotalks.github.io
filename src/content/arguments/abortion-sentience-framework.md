@@ -29,8 +29,6 @@ premises:
     text: "For any organism x holding a basic moral right against being killed, if the pregnant person consented to pregnancy (or implicitly accepted the risk via consensual sex) and waited until x became sentient without a serious maternal health risk, aborting x is morally unjustified."
     formal: "∀x((M(x) ∧ V(x)) → I(x))"
     links:
-      - title: "Abortion Position"
-        href: "/articles/abortion-position"
       - title: "Abortion Ethics"
         href: "/articles/abortion-ethics"
   - label: "P3"
@@ -48,7 +46,6 @@ conclusion:
 buildsOn:
   - "name-the-trait"
 relatedArticles:
-  - "abortion-position"
   - "personhood-and-abortion"
   - "abortion-ethics"
   - "fetal-sentience"
@@ -60,10 +57,10 @@ relatedArticles:
 
 The exact same standard governs both debates: **sentience** is the morally relevant threshold—not species taxonomy, and not advanced cognitive "personhood" or psychological continuity.
 - **Why "personhood" fails:** Defining rights via psychological continuity permits painlessly killing newborns and severely cognitively disabled humans who lack continuous self-concept ([Personhood and Abortion](/articles/personhood-and-abortion)).
-- **Both sides of the sentience line:** Pre-sentient fetuses (like non-sentient [farmed bivalves](/articles/vegan-bivalves)) have not crossed the sentience threshold; **post-sentient fetuses** have—which is why miscarriage early in pregnancy feels categorically different from a late stillbirth, and why **92.8% of US abortions** (occurring at ≤13 weeks per CDC 2024 data) take place before late-term sentience.
+- **Both sides of the sentience line:** Pre-sentient fetuses (like non-sentient [farmed bivalves](/arguments/vegan-bivalves)) have not crossed the sentience threshold; **post-sentient fetuses** have—which is why miscarriage early in pregnancy feels categorically different from a late stillbirth, and why **92.8% of US abortions** (occurring at ≤13 weeks per CDC 2024 data) take place before late-term sentience.
 
 ## Important exceptions & uncertainty
 
-- **Rape & incest:** Where consent is absent (rape) or undermined by unbalanced power dynamics (many incest cases), Thomson's violinist analogy applies—a sentient being is being forced onto someone's body without voluntary assumption of risk ([Abortion Position](/articles/abortion-position)).
+- **Rape & incest:** Where consent is absent (rape) or undermined by unbalanced power dynamics (many incest cases), Thomson's violinist analogy applies—a sentient being is being forced onto someone's body without voluntary assumption of risk ([Abortion Position](/arguments/abortion-sentience-framework)).
 - **Serious maternal health risk:** Significant threats to the mother's health justify termination.
 - **Why confidence is 6/10:** Two genuinely open points warrant epistemic humility: (1) the exact gestational onset of fetal pain/sentience is debated (traditionally ~20–24 weeks via thalamocortical maturation, though Derbyshire & Bockmann 2020 argue pain before 24 weeks—possibly ~12 weeks—cannot be ruled out), and (2) the philosophical responsibility objection vs. Thomson's bodily-autonomy defense remains actively contested ([Abortion Ethics](/articles/abortion-ethics)).
