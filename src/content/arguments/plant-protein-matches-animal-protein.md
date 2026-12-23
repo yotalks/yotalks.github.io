@@ -1,7 +1,7 @@
 ---
 title: "Plant Protein Matches Animal Protein"
 area: "Exercise Science"
-summary: "While individual plant proteins often have slightly lower digestibility or leucine per gram than animal proteins, meeting total daily protein targets (~1.6 g/kg/day) with varied or complementary plant sources eliminates any measurable difference in resistance-training hypertrophy or strength."
+summary: "While individual plant proteins often have slightly lower digestibility or leucine per gram than animal proteins, meeting adequate total daily protein targets with varied or complementary plant sources eliminates any measurable difference in resistance-training hypertrophy or strength."
 confidence: 8
 definitions:
   - symbol: "Q(x)"
@@ -37,7 +37,7 @@ premises:
         href: "/articles/plant-vs-animal-protein"
 conclusion:
   label: "C"
-  text: "Animal protein is not required to maximize muscle growth; a plant-based diet hitting ~1.6 g/kg/day of total protein supports equivalent hypertrophy."
+  text: "Animal protein is not required to maximize muscle growth; a plant-based diet meeting adequate total daily protein targets supports equivalent hypertrophy."
   formal: "∴ ¬Q(a)"
 relatedArticles:
   - "plant-vs-animal-protein"

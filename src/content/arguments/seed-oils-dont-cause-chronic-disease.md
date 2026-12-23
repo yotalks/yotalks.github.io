@@ -22,7 +22,7 @@ premises:
       - title: "Human Outcomes Beat Mechanisms"
         href: "/arguments/mechanisms-cant-override-human-outcomes"
   - label: "P2"
-    text: "In controlled feeding trials, replacing saturated fat with polyunsaturated seed oils lowers LDL/ApoB and cardiovascular events, and across inflammation (CRP), type 2 diabetes, fatty liver, cancer, and cognitive decline, higher linoleic acid intake is consistently neutral to protective."
+    text: "Replacing saturated fat with polyunsaturated seed oils lowers LDL/ApoB and cardiovascular events, and higher linoleic acid intake is consistently neutral to protective across inflammation, type 2 diabetes, fatty liver, cancer, and cognitive decline."
     formal: "H(s)"
     links:
       - title: "Seed Oils Across Outcomes"

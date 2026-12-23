@@ -1,7 +1,7 @@
 ---
 title: "Omega-3 Supplements Show Little Primary CVD Benefit"
 area: "Nutrition & Health"
-summary: "Comprehensive meta-analyses and large low-risk-of-bias randomized trials (Cochrane, VITAL, ASCEND) show standard-dose marine omega-3 supplements have little to no effect on all-cause mortality, stroke, or primary cardiovascular events in healthy adults—with clearer cardiovascular benefit confined mostly to higher-dose secondary prevention in patients with existing heart disease, alongside fewer early preterm births in pregnancy."
+summary: "Comprehensive meta-analyses and large low-risk-of-bias randomized trials show standard-dose marine omega-3 supplements have little to no effect on all-cause mortality, stroke, or primary cardiovascular events in healthy adults—with clearer cardiovascular benefit confined mostly to higher-dose secondary prevention in patients with existing heart disease, alongside fewer early preterm births in pregnancy."
 confidence: 7
 definitions:
   - symbol: "E"

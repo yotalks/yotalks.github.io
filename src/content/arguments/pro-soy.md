@@ -1,7 +1,7 @@
 ---
 title: "Pro Soy"
 area: "Nutrition & Health"
-summary: "Claims that soy lowers testosterone or raises estrogen in men are directly refuted by a 41-trial meta-analysis covering 1,753 men across doses and durations. Across human cohorts, soy intake is neutral for mortality and associated with lower prostate, lung, and gastrointestinal cancer risk."
+summary: "Soy protein and isoflavones do not lower testosterone or raise estrogen in men or disrupt hormones in women, and human soy intake is neutral for mortality while linking to lower prostate, lung, and gastrointestinal cancer risk."
 confidence: 9
 definitions:
   - symbol: "F(x)"

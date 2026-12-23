@@ -1,7 +1,7 @@
 ---
 title: "Exclude Underpowered Studies When Powered Trials Exist"
 area: "Research Methods"
-summary: "More studies do not always produce a better meta-analysis. Low statistical power inflates effect sizes and reduces replicability; across 14,886 Cochrane meta-analyses, underpowered trials overstated effects by 12–15%, so when enough adequately powered trials exist, excluding underpowered ones improves causal estimates at a modest precision cost."
+summary: "More studies do not always produce a better meta-analysis. Because low statistical power systematically inflates effect sizes and weakens replicability, excluding underpowered studies when enough adequately powered studies exist yields better causal estimates at a modest precision cost."
 confidence: 8
 definitions:
   - symbol: "P"

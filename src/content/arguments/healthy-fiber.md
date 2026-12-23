@@ -1,7 +1,7 @@
 ---
 title: "Pro Dietary Fiber"
 area: "Nutrition & Health"
-summary: "Higher dietary fiber intake lowers cardiovascular and coronary heart disease risk continuously past 60 g/day, lowers LDL-C and ApoB (especially viscous fibers like oat β-glucan), improves glycemic control and satiety, aids modest weight loss, and reliably improves stool frequency and constipation."
+summary: "Higher dietary fiber intake continuously lowers cardiovascular and coronary heart disease risk, lowers LDL-C and ApoB via viscous soluble fibers, improves glycemic control and satiety, aids modest weight loss, and reliably improves stool frequency and constipation."
 confidence: 9
 definitions:
   - symbol: "C(x)"

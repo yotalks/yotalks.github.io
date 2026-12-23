@@ -1,7 +1,7 @@
 ---
 title: "Atherogenic ApoB"
 area: "Nutrition & Health"
-summary: "Converging Mendelian randomization, long-term prospective cohorts, and 49 randomized lipid-lowering trials establish that ApoB-containing lipoproteins (primarily LDL) causally drive atherosclerotic cardiovascular disease—with risk rising continuously by concentration and duration of exposure without a safe threshold."
+summary: "Converging genetic, prospective cohort, and randomized lipid-lowering evidence establishes that ApoB-containing lipoproteins (primarily LDL) causally drive atherosclerotic cardiovascular disease—with risk rising continuously by concentration and duration of exposure without a safe threshold."
 confidence: 9
 definitions:
   - symbol: "G(x)"

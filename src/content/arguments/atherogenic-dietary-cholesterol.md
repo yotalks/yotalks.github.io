@@ -1,7 +1,7 @@
 ---
 title: "Atherogenic Dietary Cholesterol"
 area: "Nutrition & Health"
-summary: "Dietary cholesterol raises blood LDL-C along a hyperbolic curve that flattens at high typical intakes (~300 to 500 mg/day), which is why average-intake cohorts struggle to see it—yet moving from 0 to 300 mg/day raises LDL-C by ~10 mg/dL, and because LDL causally drives heart disease, dietary cholesterol increases risk."
+summary: "Dietary cholesterol raises blood LDL-C along a saturating curve that flattens at high typical intakes, which is why average-intake cohorts often miss the effect—yet moving from low to moderate intakes raises LDL-C meaningfully, and because LDL causally drives heart disease, dietary cholesterol increases risk."
 confidence: 9
 definitions:
   - symbol: "R(x)"
@@ -37,7 +37,7 @@ premises:
         href: "/articles/dietary-cholesterol#why-it-still-raises-heart-disease-risk"
 conclusion:
   label: "C"
-  text: "Therefore, dietary cholesterol increases atherosclerotic cardiovascular disease risk (most meaningfully between 0 and ~300 mg/day)."
+  text: "Therefore, dietary cholesterol increases atherosclerotic cardiovascular disease risk, most meaningfully at low-to-moderate baseline intakes."
   formal: "∴ D(c)"
 buildsOn:
   - "atherogenic-apob"

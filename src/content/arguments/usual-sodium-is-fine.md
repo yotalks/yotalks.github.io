@@ -1,7 +1,7 @@
 ---
 title: "Usual Sodium Intake Is Fine for Healthy Adults"
 area: "Nutrition & Health"
-summary: "For healthy individuals without pre-existing conditions like hypertension, heart disease, diabetes, cirrhosis, or kidney failure, usual sodium intake (~2.6–4.9 g/day) sits at the lowest-mortality trough of a U-shaped curve—so strict sodium restriction is unnecessary for healthy people."
+summary: "For healthy individuals without pre-existing conditions like hypertension, heart disease, diabetes, cirrhosis, or kidney failure, usual sodium intake sits at the lowest-mortality trough of a U-shaped curve—so strict sodium restriction is unnecessary for healthy people."
 confidence: 7
 definitions:
   - symbol: "R(x)"
