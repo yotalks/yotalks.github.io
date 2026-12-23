@@ -1,5 +1,5 @@
 ---
-title: "Transparency Doesn't Justify Harmful Recommendations"
+title: "Transparency Doesn't Justify Harm"
 area: "Research Methods"
 summary: "Disclosing low confidence is an independent axis from whether an action is worth recommending. Being upfront about uncertainty neither licenses a harmful recommendation nor condemns a cheap, safe one—expected harm, acquisition cost, and reach must be evaluated directly."
 confidence: 8

@@ -1,5 +1,5 @@
 ---
-title: "Usual Sodium Intake Is Fine for Healthy Adults"
+title: "Usual Sodium Is Fine"
 area: "Nutrition & Health"
 summary: "For healthy individuals without pre-existing conditions like hypertension, heart disease, diabetes, cirrhosis, or kidney failure, usual sodium intake sits at the lowest-mortality trough of a U-shaped curve—so strict sodium restriction is unnecessary for healthy people."
 confidence: 7

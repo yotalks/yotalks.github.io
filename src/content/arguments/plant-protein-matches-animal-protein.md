@@ -1,5 +1,5 @@
 ---
-title: "Plant Protein Matches Animal Protein"
+title: "Pro Plant Protein"
 area: "Exercise Science"
 summary: "While individual plant proteins often have slightly lower digestibility or leucine per gram than animal proteins, meeting adequate total daily protein targets with varied or complementary plant sources eliminates any measurable difference in resistance-training hypertrophy or strength."
 confidence: 8

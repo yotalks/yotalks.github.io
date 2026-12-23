@@ -1,5 +1,5 @@
 ---
-title: "Ultra-Processed Foods Are Not Inherently Harmful"
+title: "UPFs Aren't Inherently Harmful"
 area: "Nutrition & Health"
 summary: "Poor health on ultra-processed Western diets reflects mono-diet substitution, excess calorie intake, lower thermic effect, and low protein/micronutrient density—not inherent toxicity of processing itself. Several ultra-processed foods improve health outcomes in human trials, and most additive-scare claims lack strong human evidence (with titanium dioxide E171 as an exception)."
 confidence: 9

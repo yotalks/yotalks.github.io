@@ -1,5 +1,5 @@
 ---
-title: "Anti-Causal TMAO"
+title: "Anti Causal TMAO"
 area: "Nutrition & Health"
 summary: "Fish and seafood raise TMAO far more than meat or eggs despite fish being associated with lower cardiovascular risk, and Mendelian randomization shows genetically elevated TMAO does not cause heart disease—whereas diabetes and chronic kidney disease causally raise TMAO, explaining the confounded cohort correlations."
 confidence: 9

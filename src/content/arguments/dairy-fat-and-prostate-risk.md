@@ -1,5 +1,5 @@
 ---
-title: "Dairy Fat Raises LDL & Links to Prostate Risk"
+title: "Anti Dairy Fat"
 area: "Nutrition & Health"
 summary: "Null cohort associations for full-fat dairy fail to control what dairy replaces; when background diet is held constant in crossover trials, whole milk raises LDL and ApoB compared with skim milk and vegetable-oil cheese lowers LDL. Across prospective cohort meta-analyses, total dairy is also linked to slightly higher prostate cancer risk, while dairy looks mildly anti-inflammatory in trials."
 confidence: 7

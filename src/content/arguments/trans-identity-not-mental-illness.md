@@ -1,5 +1,5 @@
 ---
-title: "Being Transgender Is Not a Mental Illness"
+title: "Trans Isn't a Mental Illness"
 area: "Ethics & Society"
 summary: "Having a gender that does not match one's birth sex does not entail clinically significant distress or functional impairment. Because it is logically possible for a transgender person to not have a mental illness, being transgender is not a mental illness by definition (distinct from clinical gender dysphoria)."
 confidence: 10

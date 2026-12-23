@@ -1,5 +1,5 @@
 ---
-title: "Pro Dark Chocolate (LDL-Neutral to Lowering)"
+title: "Pro Dark Chocolate"
 area: "Nutrition & Health"
 summary: "Despite containing saturated fat, dark chocolate does not raise LDL cholesterol and modestly lowers it in human trials: cocoa solids supply LDL-lowering polyphenols and fiber, while cocoa butter's primary saturated fat—stearic acid—largely converts to LDL-lowering monounsaturated fats."
 confidence: 7

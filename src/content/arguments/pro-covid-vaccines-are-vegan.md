@@ -1,5 +1,5 @@
 ---
-title: "COVID Vaccines Are Compatible With Veganism"
+title: "COVID Vaccines Are Vegan"
 area: "Ethics & Society"
 summary: "mRNA COVID-19 vaccines contain no animal ingredients in the final product, and even under conservative sentience-weighted estimates of regulatory animal testing, expected human lives saved vastly outweigh the testing costs—justifying vaccination under utilitarian or threshold-deontological veganism."
 confidence: 7

@@ -1,5 +1,5 @@
 ---
-title: "Anti-Plant-Based CVD Reversal"
+title: "Anti Plant-Based CVD Reversal"
 area: "Nutrition & Health"
 summary: "Very low-fat plant-based lifestyle programs genuinely improve what matters most—fewer cardiac events, less angina, and better blood flow—but none of the existing evidence demonstrates true atherosclerotic plaque regression. Angiograms don't measure plaque, perfusion improves without regression, and Lifestyle Heart Trial perfusion gains were significant only against worsening controls."
 confidence: 8

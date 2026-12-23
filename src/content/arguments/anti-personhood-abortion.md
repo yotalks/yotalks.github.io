@@ -1,5 +1,5 @@
 ---
-title: "Anti Psychological-Continuity Personhood"
+title: "Anti Personhood Criterion"
 area: "Ethics & Society"
 summary: "Grounding the right not to be killed in psychological-continuity 'personhood' faces a trilemma: defining continuity narrowly permits killing people in dreamless sleep or comas, defining it broadly entails sperm rights, and requiring prior personhood permits painlessly killing newborns and severely cognitively disabled humans."
 confidence: 7

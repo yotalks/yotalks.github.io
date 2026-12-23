@@ -1,5 +1,5 @@
 ---
-title: "EMG Indicates Where (Not How Much) Muscle Grows"
+title: "Pro EMG for Exercise Selection"
 area: "Exercise Science"
 summary: "Acute EMG amplitude cannot predict how much total hypertrophy an exercise produces, but within the same muscle during unfatigued isometric or heavy contractions, higher EMG tracks higher motor unit recruitment and more activated fibers—indicating where growth potential is highest."
 confidence: 6

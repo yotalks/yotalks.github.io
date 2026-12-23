@@ -1,5 +1,5 @@
 ---
-title: "Pro Dietary Fiber"
+title: "Pro Fiber"
 area: "Nutrition & Health"
 summary: "Higher dietary fiber intake continuously lowers cardiovascular and coronary heart disease risk, lowers LDL-C and ApoB via viscous soluble fibers, improves glycemic control and satiety, aids modest weight loss, and reliably improves stool frequency and constipation."
 confidence: 9

@@ -1,5 +1,5 @@
 ---
-title: "Anti Kalam (B-Theory of Time)"
+title: "Anti Kalam"
 area: "Philosophy & Science"
 summary: "The Kalam cosmological argument claims the universe 'began to exist' and therefore requires a cause. On the B-theory of time—where all moments tenselessly coexist like inches on a yardstick—having an earliest temporal boundary is not 'coming into being,' stripping the causal premise of its force."
 confidence: 6

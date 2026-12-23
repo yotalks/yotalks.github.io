@@ -1,5 +1,5 @@
 ---
-title: "Pro Daily Sunscreen"
+title: "Pro Sunscreen"
 area: "Nutrition & Health"
 summary: "Daily broad-spectrum sunscreen substantially reduces skin cancer and visible photoaging without increasing long-term all-cause, cardiovascular, or cancer mortality."
 confidence: 8

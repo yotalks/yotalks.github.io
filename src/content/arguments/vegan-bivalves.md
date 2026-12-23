@@ -1,5 +1,5 @@
 ---
-title: "Bivalves Are Compatible With Veganism"
+title: "Pro Vegan Bivalves"
 area: "Ethics & Society"
 summary: "If animal rights are grounded in sentience as the extension of trait-adjusted human rights, non-sentient sessile bivalves (such as farmed oysters and mussels, which lack brains and centralized nervous systems) fall outside the scope of sentient moral patients."
 confidence: 8

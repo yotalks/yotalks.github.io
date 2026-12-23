@@ -1,5 +1,5 @@
 ---
-title: "Reclaiming Slurs"
+title: "Pro Reclaiming Slurs"
 area: "Ethics & Society"
 summary: "Historically, bigoted terms lose their power to harm targeted groups primarily when usage shifts toward non-bigoted meanings—not through taboo alone. Moreover, terms almost never directed at the historically targeted minority differ meaningfully from slurs routinely aimed at marginalized people."
 confidence: 7

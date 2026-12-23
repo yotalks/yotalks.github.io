@@ -1,5 +1,5 @@
 ---
-title: "Healthy Fish (Low-Contaminant)"
+title: "Pro Fish"
 area: "Nutrition & Health"
 summary: "Modern cohorts from the 2000s onward consistently link fish intake to lower all-cause and colorectal cancer mortality—matching falling mercury and dioxin contamination over the same period—meaning low-contaminant fish is health-promoting (even though its edge over vegan diets isn't explained by B12, vitamin D, or standard omega-3 supplements)."
 confidence: 8

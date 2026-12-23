@@ -1,5 +1,5 @@
 ---
-title: "Nutritional Epidemiology Carries Causal Signal"
+title: "Pro Nutritional Epidemiology"
 area: "Research Methods"
 summary: "Dismissing cohort studies purely for being \"correlational\" fails under the Duhem–Quine thesis because all empirical findings—including RCTs—are correlational. Intake-matched nutrition cohorts agree closely with randomized trials in aggregate, meaning well-done cohorts carry genuine causal signal when trials are absent (while still ranking below well-done RCTs)."
 confidence: 8

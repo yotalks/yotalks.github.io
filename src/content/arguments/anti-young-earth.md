@@ -1,5 +1,5 @@
 ---
-title: "Anti Young Earth Creationism"
+title: "Anti Young Earth"
 area: "Philosophy & Science"
 summary: "Geometric parallax and eclipsing-binary measurements place distant stars tens of thousands to over a hundred thousand light years away. Because starlight travelling through ordinary space-time requires far longer than 6,000 years even under claimed speed-of-light decay curves, the universe is older than Young Earth creationism allows."
 confidence: 10

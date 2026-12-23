@@ -1,5 +1,5 @@
 ---
-title: "All Knowledge Bottoms Out in Axioms (Coherentism)"
+title: "Pro Axiomatic Coherentism"
 area: "Philosophy & Science"
 summary: "Under the Münchhausen trilemma, every attempt to justify a belief terminates in circularity, infinite regress, or an assumed starting point—and shifting from certainty to probability does not escape it. Holding non-contradictory axioms that justify downstream beliefs remains logically compatible with coherentism."
 confidence: 9

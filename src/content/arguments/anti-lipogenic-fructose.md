@@ -1,5 +1,5 @@
 ---
-title: "Anti-Lipogenic Fructose"
+title: "Anti Lipogenic Fructose"
 area: "Nutrition & Health"
 summary: "Overfeeding fructose raises liver fat more than glucose, but on a weight-maintaining eucaloric diet the postprandial rise is temporary and burned off without altering fasting insulin or triglycerides. The primary driver of non-alcoholic fatty liver disease (NAFLD) is excess weight from a calorie surplus—and weight loss reverses NAFLD regardless of carbohydrate intake."
 confidence: 8

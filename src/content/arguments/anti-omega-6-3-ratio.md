@@ -1,5 +1,5 @@
 ---
-title: "Anti Omega-6:3 Ratio Hypothesis"
+title: "Anti Omega-6:3 Ratio"
 area: "Nutrition & Health"
 summary: "No optimal omega-6 to omega-3 ratio has been established in humans: even in populations with high baseline omega-6:3 ratios, shifting the ratio with omega-3 supplementation shows no reliable primary cardiovascular benefit—and higher linoleic acid itself is neutral to protective."
 confidence: 7

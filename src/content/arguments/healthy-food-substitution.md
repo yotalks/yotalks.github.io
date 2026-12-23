@@ -1,5 +1,5 @@
 ---
-title: "Food Healthiness Is Comparative (Substitution)"
+title: "Comparative Food Healthiness"
 area: "Nutrition & Health"
 summary: "Healthiness is always comparative and context-dependent, never an intrinsic binary label. One food is healthier than another in a given context if substituting it extends time before illness or disease—meaning the exact same food can be healthier in one setting (e.g., calories preventing starvation) and less healthy in another."
 confidence: 10

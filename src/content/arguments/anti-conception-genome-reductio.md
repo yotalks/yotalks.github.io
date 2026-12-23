@@ -1,5 +1,5 @@
 ---
-title: "Anti Genetic-Uniqueness Abortion Criterion (Mole Reductio)"
+title: "Anti Genetic-Uniqueness Criterion"
 area: "Ethics & Society"
 summary: "If being alive, genetically human, and genetically distinct were sufficient for moral value, then hydatidiform moles—fertilized placental growths with no embryo—would hold full moral value. Excluding moles requires adding viability, fetal tissue, or ad hoc exceptions that abandon the original criterion."
 confidence: 9

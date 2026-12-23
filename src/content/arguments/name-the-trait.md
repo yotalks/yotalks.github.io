@@ -1,5 +1,5 @@
 ---
-title: "Pro Animal Rights (Name the Trait)"
+title: "Pro Animal Rights"
 area: "Ethics & Society"
 summary: "Animal rights are the logical extension of trait-adjusted human rights to all sentient beings. If humans hold a moral right not to be farmed and killed while non-human animals do not, there must be a morally relevant trait accounting for that difference—and every proposed trait either excludes some humans or licenses unacceptable harm against them."
 confidence: 10

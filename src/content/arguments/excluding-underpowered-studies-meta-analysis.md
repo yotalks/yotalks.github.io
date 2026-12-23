@@ -1,5 +1,5 @@
 ---
-title: "Exclude Underpowered Studies When Powered Trials Exist"
+title: "Exclude Underpowered Studies"
 area: "Research Methods"
 summary: "More studies do not always produce a better meta-analysis. Because low statistical power systematically inflates effect sizes and weakens replicability, excluding underpowered studies when enough adequately powered studies exist yields better causal estimates at a modest precision cost."
 confidence: 8

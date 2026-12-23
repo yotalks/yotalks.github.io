@@ -1,5 +1,5 @@
 ---
-title: "Anti Anti-Natalism (Pragmatic Natalism)"
+title: "Anti Anti-Natalism"
 area: "Ethics & Society"
 summary: "Anti-natalism is not established either by Benatar's asymmetry (which assumes what it needs to prove) or by negative utilitarianism—because human presence displaces staggering amounts of wild-animal suffering and future generations may be needed to build the technology to reduce suffering at scale."
 confidence: 6

@@ -1,5 +1,5 @@
 ---
-title: "Agnosticism Over Unfalsifiable Deism"
+title: "Anti Deism"
 area: "Philosophy & Science"
 summary: "Being agnostic does not mean treating God and non-God as 50/50 or conceding deism. Because a non-intervening deist god yields no distinctive evidence—and what is asserted without evidence can be dismissed without evidence—withholding belief in deism is warranted without needing 100% proof of non-existence."
 confidence: 9

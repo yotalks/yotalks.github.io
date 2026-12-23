@@ -1,5 +1,5 @@
 ---
-title: "Anti Flat Earth (Hemispheric Star Rotation)"
+title: "Anti Flat Earth"
 area: "Philosophy & Science"
 summary: "Opposite apparent star rotation directions in the northern and southern hemispheres are geometrically impossible on a flat Earth. Because stars rotate counter-clockwise around the north celestial pole and clockwise around the south celestial pole, the flat Earth model is refuted."
 confidence: 10

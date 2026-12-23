@@ -1,5 +1,5 @@
 ---
-title: "The Inheritance Case for Reparations"
+title: "Pro Reparations"
 area: "Ethics & Society"
 summary: "The strongest case for reparations does not rest on skin color, but on unjustly interrupted inheritance: if rightful inheritance creates a compensatory claim against the wrongdoer who blocked it, and neither relocation nor elapsed generations cancel a continuing state's debt, then descendants of enslaved people are owed repayment."
 confidence: 6
