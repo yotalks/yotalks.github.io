@@ -26,7 +26,10 @@ const areaDirectory = AREA_ORDER.map((area) => {
     if (t.data.subtopic) subMap.set(t.data.subtopic, (subMap.get(t.data.subtopic) ?? 0) + 1);
   }
   const subtopics = [...subMap.entries()].sort((a, b) => a[0].localeCompare(b[0]));
-  return { area, arguments: areaArgs.length, articles: areaArts.length, subtopics };
+  const previewArticles = [...areaArts]
+    .sort((a, b) => a.data.title.localeCompare(b.data.title))
+    .slice(0, 4);
+  return { area, arguments: areaArgs.length, articles: areaArts.length, subtopics, previewArticles };
 }).filter((x) => x.arguments > 0 || x.articles > 0);
 ---
 
@@ -58,7 +61,7 @@ const areaDirectory = AREA_ORDER.map((area) => {
               <span class="area-name">{dir.area}</span>
               <span class="area-meta">{dir.articles} articles</span>
             </a>
-            {dir.subtopics.length > 0 && (
+            {dir.subtopics.length > 0 ? (
               <div class="area-subs">
                 {dir.subtopics.map(([sub, count]) => (
                   <a
@@ -68,6 +71,22 @@ const areaDirectory = AREA_ORDER.map((area) => {
                     {sub} <span>{count}</span>
                   </a>
                 ))}
+              </div>
+            ) : (
+              <div class="area-subs">
+                {dir.previewArticles.map((art) => (
+                  <a href={`/articles/${art.id}`} class="area-sub-chip">
+                    {art.data.title}
+                  </a>
+                ))}
+                {dir.articles > dir.previewArticles.length && (
+                  <a
+                    href={`/articles?area=${encodeURIComponent(dir.area)}`}
+                    class="area-sub-chip area-more-chip"
+                  >
+                    See {dir.articles - dir.previewArticles.length} more →
+                  </a>
+                )}
               </div>
             )}
           </div>
@@ -287,6 +306,14 @@ const areaDirectory = AREA_ORDER.map((area) => {
   .area-sub-chip:hover {
     border-color: var(--accent-border);
     color: var(--accent);
+  }
+
+  .area-more-chip {
+    border-color: var(--accent-border);
+    background: var(--accent-soft);
+    color: var(--accent);
+    font-family: var(--font-mono);
+    font-size: 0.72rem;
   }
 
   .arg-grid {

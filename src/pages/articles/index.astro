@@ -43,7 +43,8 @@ const tree = areas.map((area) => {
     name: sub,
     count: areaItems.filter((i) => i.subtopic === sub).length,
   }));
-  return { area, count: areaItems.length, subgroups };
+  const previewArticles = areaItems.slice(0, 5);
+  return { area, count: areaItems.length, subgroups, previewArticles };
 });
 
 // Serialize compact data for zero-lag client navigation, sorting, and view switching
@@ -183,9 +184,20 @@ const clientTree = JSON.stringify(tree);
                   ))}
                 </div>
               ) : (
-                <button type="button" class="dir-all-btn" data-open-area={g.area}>
-                  Browse all {g.count} {g.area} articles →
-                </button>
+                <div class="dir-sub-list">
+                  {g.previewArticles.map((art) => (
+                    <a href={`/articles/${art.id}`} class="dir-sub-item">
+                      <span>{art.title}</span>
+                      <span class="dir-sub-count">{art.mins}m</span>
+                    </a>
+                  ))}
+                  {g.count > g.previewArticles.length && (
+                    <button type="button" class="dir-see-more" data-open-area={g.area}>
+                      <span>See {g.count - g.previewArticles.length} more</span>
+                      <span>→</span>
+                    </button>
+                  )}
+                </div>
               )}
             </section>
           ))
@@ -783,6 +795,30 @@ const clientTree = JSON.stringify(tree);
     font-family: var(--font-mono);
     font-size: 0.72rem;
     color: var(--text-dim);
+    flex-shrink: 0;
+  }
+
+  .dir-see-more {
+    width: 100%;
+    margin-top: 0.2rem;
+    border: none;
+    border-top: 1px dashed var(--border);
+    background: transparent;
+    padding: 0.45rem 0.5rem 0.25rem;
+    border-radius: 6px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-family: var(--font-mono);
+    font-size: 0.76rem;
+    color: var(--accent);
+    cursor: pointer;
+    text-align: left;
+    transition: background-color 120ms ease;
+  }
+
+  .dir-see-more:hover {
+    background: var(--accent-soft);
   }
 
   /* Results List & Cards */
