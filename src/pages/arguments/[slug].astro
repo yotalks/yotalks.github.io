@@ -3,7 +3,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import site from '../../data/site.json';
 import { getCollection, render } from 'astro:content';
 import { buildKnowledgeGraph } from '../../lib/graph';
-import { buildProofUrl, formatDisplayFormula } from '../../lib/logic';
+import { formatDisplayFormula } from '../../lib/logic';
 
 export async function getStaticPaths() {
   const args = await getCollection('arguments');
@@ -40,9 +40,6 @@ function confidenceLabel(n: number): string {
   return 'Tentative';
 }
 
-const proofUrl = buildProofUrl(entry.data.premises, entry.data.conclusion, entry.data.proofUrl);
-const challengeUrl = site.socials?.discord || '';
-
 const graph = await buildKnowledgeGraph();
 const focusId = `argument:${entry.id}`;
 const outgoing = graph.outgoing.get(focusId) ?? [];
@@ -70,34 +67,6 @@ const incoming = graph.incoming.get(focusId) ?? [];
           <>
             <span class="meta-dot">·</span>
             <span>{entry.data.definitions.length} definitions</span>
-          </>
-        )}
-        {proofUrl && (
-          <>
-            <span class="meta-dot">·</span>
-            <a
-              href={proofUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              class="meta-action"
-              title="Verify deductive validity in Tree Proof Generator"
-            >
-              proof
-            </a>
-          </>
-        )}
-        {challengeUrl && (
-          <>
-            <span class="meta-dot">·</span>
-            <a
-              href={challengeUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              class="meta-action"
-              title="Challenge this argument on Discord"
-            >
-              challenge
-            </a>
           </>
         )}
       </div>

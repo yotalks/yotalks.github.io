@@ -2,7 +2,6 @@
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import site from '../../data/site.json';
 import { getCollection } from 'astro:content';
-import { buildProofUrl } from '../../lib/logic';
 
 const args = await getCollection('arguments');
 const argById = new Map(args.map((a) => [a.id, a]));
@@ -48,7 +47,6 @@ const items = args
     premiseCount: a.data.premises.length,
     definitionCount: a.data.definitions.length,
     inFramework: FRAMEWORK_IDS.has(a.id),
-    hasProof: Boolean(buildProofUrl(a.data.premises, a.data.conclusion, a.data.proofUrl)),
     searchBlob: [
       a.data.title,
       a.data.area,
@@ -150,7 +148,7 @@ const sentienceBranch = [
         <div class="fw-body">
           <a href={`/arguments/${coreArg.id}`} class="fw-root">
             <div class="fw-node-top">
-              <span class="fw-badge">Core Baseline · {coreArg.data.premises.length} premises · {coreArg.data.definitions.length} defs · proof</span>
+              <span class="fw-badge">Core Baseline · {coreArg.data.premises.length} premises · {coreArg.data.definitions.length} defs</span>
               <span class="confidence-dots" title={`Confidence: ${coreArg.data.confidence}/10 (${confidenceLabel(coreArg.data.confidence)})`}>
                 {Array.from({ length: 10 }).map((_, i) => (
                   <span class={`confidence-dot sm ${i < coreArg.data.confidence ? 'filled' : ''}`} />
@@ -179,7 +177,7 @@ const sentienceBranch = [
                       </span>
                     </div>
                     <span class="fw-node-hint">{clip(a.data.summary, 118)}</span>
-                    <span class="fw-node-meta">{a.data.premises.length} premises · {a.data.definitions.length} defs · proof</span>
+                    <span class="fw-node-meta">{a.data.premises.length} premises · {a.data.definitions.length} defs</span>
                   </a>
                 </>
               ))}
@@ -198,7 +196,7 @@ const sentienceBranch = [
                     </span>
                   </div>
                   <span class="fw-node-hint">{clip(a.data.summary, 118)}</span>
-                  <span class="fw-node-meta">{a.data.premises.length} premises · {a.data.definitions.length} defs · proof</span>
+                  <span class="fw-node-meta">{a.data.premises.length} premises · {a.data.definitions.length} defs</span>
                 </a>
               ))}
             </div>
@@ -235,12 +233,6 @@ const sentienceBranch = [
                   <>
                     <span>·</span>
                     <span>{item.definitionCount} definitions</span>
-                  </>
-                )}
-                {item.hasProof && (
-                  <>
-                    <span>·</span>
-                    <span class="meta-proof">proof</span>
                   </>
                 )}
               </div>
