@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import site from '../../data/site.json';
 import { getCollection } from 'astro:content';
 import { buildKnowledgeGraph } from '../../lib/graph';
 
@@ -26,14 +27,12 @@ const items = articles
   .sort((a, b) => a.title.localeCompare(b.title));
 ---
 
-<BaseLayout title="Articles — YO Teaches" description="Interconnected evidence-based articles grouped by subject area.">
+<BaseLayout title={`${site.articlesTitle} — ${site.siteName}`} description={site.articlesSubtitle}>
   <div class="articles-shell">
     <header class="page-head">
       <div class="page-eyebrow">{items.length} evidence articles</div>
-      <h1>Articles</h1>
-      <p>
-        Informational, citation-backed articles organized by subject area rather than date.
-      </p>
+      <h1>{site.articlesTitle}</h1>
+      <p>{site.articlesSubtitle}</p>
     </header>
 
     <div class="controls-bar">

@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import site from '../../data/site.json';
 import { getCollection } from 'astro:content';
 import { buildKnowledgeGraph } from '../../lib/graph';
 
@@ -34,15 +35,12 @@ const items = args
   .sort((a, b) => b.confidence - a.confidence);
 ---
 
-<BaseLayout title="Arguments — YO Teaches" description="Structured arguments with premises, definitions, confidence ratings, and linked evidence.">
+<BaseLayout title={`${site.argumentsTitle} — ${site.siteName}`} description={site.argumentsSubtitle}>
   <div class="args-shell">
     <header class="page-head">
       <div class="page-eyebrow">{items.length} structured arguments</div>
-      <h1>Arguments</h1>
-      <p>
-        Premise-by-premise breakdowns across exercise science, nutrition, and ethics—each linked
-        directly to supporting evidence notes.
-      </p>
+      <h1>{site.argumentsTitle}</h1>
+      <p>{site.argumentsSubtitle}</p>
     </header>
 
     <div class="controls-bar">

@@ -1,6 +1,7 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import ConnectionGraph from '../components/ConnectionGraph.astro';
+import site from '../data/site.json';
 import { getCollection } from 'astro:content';
 import { buildKnowledgeGraph } from '../lib/graph';
 
@@ -27,7 +28,7 @@ for (const t of articles) {
 const activeAreas = [...areaCounts.entries()];
 ---
 
-<BaseLayout title="YO Teaches — Arguments & Articles">
+<BaseLayout title={`${site.siteName} — Arguments & Articles`}>
   <section class="hero">
     <div class="hero-eyebrow">
       <span>{args.length} arguments</span>
@@ -36,14 +37,11 @@ const activeAreas = [...areaCounts.entries()];
       <span class="sep">·</span>
       <span>{graph.edges.length} connections</span>
     </div>
-    <h1>Arguments &amp; evidence, connected.</h1>
-    <p class="hero-sub">
-      A non-blog reference of structured arguments and evidence-based articles across exercise
-      science, nutrition, and ethics—linked together where premises depend on data.
-    </p>
+    <h1>{site.heroTitle}</h1>
+    <p class="hero-sub">{site.heroSubtitle}</p>
     <div class="hero-actions">
-      <a href="/arguments" class="btn-primary">Browse Arguments</a>
-      <a href="/articles" class="btn-secondary">Explore Articles</a>
+      <a href="/arguments" class="btn-primary">{site.heroPrimaryCta}</a>
+      <a href="/articles" class="btn-secondary">{site.heroSecondaryCta}</a>
     </div>
   </section>
 

@@ -1,0 +1,22 @@
+{
+  "siteName": "YO Teaches",
+  "metaDescription": "Structured arguments and evidence-based articles across exercise science, nutrition, and ethics.",
+  "heroTitle": "Arguments & evidence, connected.",
+  "heroSubtitle": "A non-blog reference of structured arguments and evidence-based articles across exercise science, nutrition, and ethics—linked together where premises depend on data.",
+  "heroPrimaryCta": "Browse Arguments",
+  "heroSecondaryCta": "Explore Articles",
+  "argumentsTitle": "Arguments",
+  "argumentsSubtitle": "Premise-by-premise breakdowns across exercise science, nutrition, and ethics—each linked directly to supporting evidence articles.",
+  "articlesTitle": "Articles",
+  "articlesSubtitle": "Informational, citation-backed articles organized by subject area rather than date.",
+  "graphTitle": "Knowledge Graph",
+  "graphSubtitle": "Hover over any node to highlight its direct connections. Click any diamond (argument) or circle (article) to jump straight into it.",
+  "footerText": "YO Teaches",
+  "socials": {
+    "youtube": "https://www.youtube.com/@yo_talks",
+    "x": "https://twitter.com/yo_talks",
+    "instagram": "https://instagram.com/yotalks",
+    "tiktok": "https://tiktok.com/@yo_talks",
+    "discord": "https://discord.gg/qJgVp8PWcH"
+  }
+}
