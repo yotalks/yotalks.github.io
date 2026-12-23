@@ -33,7 +33,7 @@ premises:
         href: "/arguments/saturated-fat-causes-heart-disease"
 conclusion:
   label: "C"
-  text: "Therefore, full-fat dairy is not shown to be LDL-neutral—its saturated fat raises LDL/ApoB when properly isolated, alongside a modest cohort link between total dairy and prostate cancer risk."
+  text: "Therefore, full-fat dairy is not shown to be LDL-neutral; its saturated fat raises LDL/ApoB when properly isolated."
   formal: "∴ ¬H(d)"
 relatedArticles:
   - "dairy"
