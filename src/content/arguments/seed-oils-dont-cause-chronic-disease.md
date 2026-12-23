@@ -41,6 +41,8 @@ conclusion:
   label: "C"
   text: "Polyunsaturated seed oils are not a unique driver of chronic disease; replacing saturated fats with seed oils improves cardiometabolic risk when overall calorie balance is controlled."
   formal: "∴ ¬U(s)"
+buildsOn:
+  - "mechanisms-cant-override-human-outcomes"
 relatedArticles:
   - "seed-oils"
   - "saturated-fat"

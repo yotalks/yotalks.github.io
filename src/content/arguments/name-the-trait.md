@@ -1,8 +1,8 @@
 ---
 title: "Pro Animal Rights (Name the Trait)"
 area: "Ethics & Society"
-summary: "If humans hold moral value protecting them from being farmed and killed for food while non-human animals do not, there must be a morally relevant trait (or conjunction of traits) absent in animals that justifies the difference. In practice, every proposed trait either excludes some humans or licenses unacceptable harm against them."
-confidence: 9
+summary: "Animal rights are the logical extension of trait-adjusted human rights to all sentient beings. If humans hold a moral right not to be farmed and killed while non-human animals do not, there must be a morally relevant trait accounting for that difference—and every proposed trait either excludes some humans or licenses unacceptable harm against them."
+confidence: 10
 definitions:
   - symbol: "P(x)"
     meaning: "it is morally permissible to farm and kill x for taste or convenience"
@@ -29,9 +29,22 @@ conclusion:
   label: "C"
   text: "To remain morally consistent while upholding basic human rights, it is not morally permissible to farm and kill sentient non-human animals for taste or convenience."
   formal: "∴ ¬P(a)"
+entails:
+  - "anti-predation-and-culling-predators"
+  - "anti-rewilding-and-displacing-nature"
+  - "abortion-sentience-framework"
+  - "crop-deaths-dont-defeat-veganism"
+  - "inefficacy-objection-fails"
 relatedArticles:
   - "animal-rights"
+  - "vegan-bivalves"
 ---
+
+## How this anchors the rest of the ethical framework
+
+This argument establishes **sentience-grounded, trait-adjusted human rights** as the single consistent moral baseline across the site:
+- **Wild animals:** If animals share trait-adjusted human rights, they also have a right not to be hunted and eaten alive ([Anti Predation & Pro Culling Predators](/arguments/anti-predation-and-culling-predators)) and not to be bred into brutal wild ecosystems ([Anti Rewilding & Pro Displacing Nature](/arguments/anti-rewilding-and-displacing-nature)).
+- **Abortion:** Because the moral line tracks **sentience** rather than species or cognitive "personhood" (which fails by permitting infanticide), post-sentient fetuses also cross the moral threshold ([Anti Post-Sentient Abortions](/arguments/abortion-sentience-framework)), while non-sentient organisms like early pre-sentient fetuses and [farmed bivalves](/articles/vegan-bivalves) do not.
 
 ## Key objections
 

@@ -39,6 +39,8 @@ conclusion:
   label: "C"
   text: "The risk–benefit balance of routine vaccination strongly favors vaccination across target populations."
   formal: "∴ F(w)"
+buildsOn:
+  - "mechanisms-cant-override-human-outcomes"
 relatedArticles:
   - "vaccine-safety"
   - "evidence-hierarchy"

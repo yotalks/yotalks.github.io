@@ -5,6 +5,7 @@ import { getCollection } from 'astro:content';
 import { buildProofUrl } from '../../lib/logic';
 
 const args = await getCollection('arguments');
+const argById = new Map(args.map((a) => [a.id, a]));
 
 const AREA_ORDER = [
   'Exercise Science',
@@ -13,6 +14,14 @@ const AREA_ORDER = [
   'Philosophy & Science',
   'Research Methods',
 ];
+
+function confidenceLabel(n: number): string {
+  if (n >= 10) return 'Near-certain';
+  if (n >= 9) return 'Very high';
+  if (n >= 8) return 'High';
+  if (n >= 6) return 'Moderate';
+  return 'Tentative';
+}
 
 const items = args
   .map((a) => ({
@@ -48,6 +57,21 @@ const countByArea = new Map<string, number>();
 for (const item of items) {
   countByArea.set(item.area, (countByArea.get(item.area) ?? 0) + 1);
 }
+
+// Structured Ethical Consistency Framework nodes pulled live from collection
+const coreArg = argById.get('name-the-trait');
+const wildBranch = [
+  argById.get('anti-predation-and-culling-predators'),
+  argById.get('anti-rewilding-and-displacing-nature'),
+  argById.get('anti-anti-natalism'),
+].filter((a): a is NonNullable<typeof a> => Boolean(a));
+const sentienceBranch = [
+  argById.get('abortion-sentience-framework'),
+].filter((a): a is NonNullable<typeof a> => Boolean(a));
+const defenseBranch = [
+  argById.get('crop-deaths-dont-defeat-veganism'),
+  argById.get('inefficacy-objection-fails'),
+].filter((a): a is NonNullable<typeof a> => Boolean(a));
 ---
 
 <BaseLayout title={`${site.argumentsTitle} — ${site.siteName}`} description={site.argumentsSubtitle}>
@@ -77,8 +101,8 @@ for (const item of items) {
         <span>Sort by:</span>
         <select id="arg-sort">
           <option value="area">By Area</option>
-          <option value="alpha">Alphabetical</option>
           <option value="confidence">Confidence</option>
+          <option value="alpha">Alphabetical</option>
           <option value="premises">Premises</option>
         </select>
       </label>
@@ -96,6 +120,89 @@ for (const item of items) {
         ))
       }
     </div>
+
+    {coreArg && (
+      <section class="framework-map" id="framework-map" aria-label="Ethical consistency framework">
+        <div class="fw-header">
+          <div>
+            <div class="fw-kicker">Ethical Consistency Framework</div>
+            <p class="fw-sub">
+              One sentience-based baseline connects animal rights, wild-animal intervention, abortion, and natalism.
+            </p>
+          </div>
+          <button type="button" class="fw-toggle" id="fw-toggle" aria-expanded="true">Hide</button>
+        </div>
+
+        <div class="fw-body" id="fw-body">
+          <a href={`/arguments/${coreArg.id}`} class="fw-root">
+            <div class="fw-node-top">
+              <span class="fw-badge">Core Baseline</span>
+              <span class="confidence-dots" title={`Confidence: ${coreArg.data.confidence}/10 (${confidenceLabel(coreArg.data.confidence)})`}>
+                {Array.from({ length: 10 }).map((_, i) => (
+                  <span class={`confidence-dot sm ${i < coreArg.data.confidence ? 'filled' : ''}`} />
+                ))}
+              </span>
+            </div>
+            <strong>{coreArg.data.title}</strong>
+            <span class="fw-note">Trait-adjusted human rights extend to all sentient beings (sentience—not species or cognitive "personhood").</span>
+          </a>
+
+          <div class="fw-stem" aria-hidden="true"></div>
+
+          <div class="fw-branches">
+            <div class="fw-branch">
+              <div class="fw-branch-title">Wild Animals → Nature</div>
+              {wildBranch.map((a, idx) => (
+                <>
+                  {idx > 0 && <div class="fw-arrow" aria-hidden="true">↓</div>}
+                  <a href={`/arguments/${a.id}`} class="fw-node">
+                    <span class="fw-node-title">{a.data.title}</span>
+                    <span class="confidence-dots" title={`Confidence: ${a.data.confidence}/10 (${confidenceLabel(a.data.confidence)})`}>
+                      {Array.from({ length: 10 }).map((_, i) => (
+                        <span class={`confidence-dot sm ${i < a.data.confidence ? 'filled' : ''}`} />
+                      ))}
+                    </span>
+                  </a>
+                </>
+              ))}
+            </div>
+
+            <div class="fw-branch">
+              <div class="fw-branch-title">Sentience Boundary</div>
+              {sentienceBranch.map((a) => (
+                <a href={`/arguments/${a.id}`} class="fw-node">
+                  <span class="fw-node-title">{a.data.title}</span>
+                  <span class="fw-node-hint">Same sentience bar rejects both speciesism &amp; infanticide</span>
+                  <span class="confidence-dots" title={`Confidence: ${a.data.confidence}/10 (${confidenceLabel(a.data.confidence)})`}>
+                    {Array.from({ length: 10 }).map((_, i) => (
+                      <span class={`confidence-dot sm ${i < a.data.confidence ? 'filled' : ''}`} />
+                    ))}
+                  </span>
+                </a>
+              ))}
+              <a href="/articles/vegan-bivalves" class="fw-node subtle">
+                <span class="fw-node-title">Non-Sentient Edge Cases ↗</span>
+                <span class="fw-node-hint">Pre-sentient fetuses &amp; non-sentient bivalves fall below the line</span>
+              </a>
+            </div>
+
+            <div class="fw-branch">
+              <div class="fw-branch-title">Core Defenses</div>
+              {defenseBranch.map((a) => (
+                <a href={`/arguments/${a.id}`} class="fw-node">
+                  <span class="fw-node-title">{a.data.title}</span>
+                  <span class="confidence-dots" title={`Confidence: ${a.data.confidence}/10 (${confidenceLabel(a.data.confidence)})`}>
+                    {Array.from({ length: 10 }).map((_, i) => (
+                      <span class={`confidence-dot sm ${i < a.data.confidence ? 'filled' : ''}`} />
+                    ))}
+                  </span>
+                </a>
+              ))}
+            </div>
+          </div>
+        </div>
+      </section>
+    )}
 
     <div class="args-list" id="args-list">
       {
@@ -134,13 +241,16 @@ for (const item of items) {
                 )}
               </div>
 
-              <span class="confidence-meter" title={`Confidence ${item.confidence}/10`}>
-                <span class="confidence-dots">
+              <span
+                class="confidence-meter"
+                title={`Confidence: ${item.confidence}/10 (${confidenceLabel(item.confidence)})`}
+              >
+                <span class="conf-word">confidence:</span>
+                <span class="confidence-dots" aria-label={`${item.confidence} out of 10`}>
                   {Array.from({ length: 10 }).map((_, i) => (
                     <span class={`confidence-dot ${i < item.confidence ? 'filled' : ''}`} />
                   ))}
                 </span>
-                <span>{item.confidence}/10</span>
               </span>
             </div>
           </a>
@@ -163,8 +273,20 @@ for (const item of items) {
     const emptyEl = document.getElementById('args-empty');
     const pills = Array.from(document.querySelectorAll('.filter-pill'));
     const cards = Array.from(list.querySelectorAll('.arg-card'));
+    const fwMap = document.getElementById('framework-map');
+    const fwToggle = document.getElementById('fw-toggle');
+    const fwBody = document.getElementById('fw-body');
 
     let selectedArea = 'all';
+
+    if (fwToggle && fwBody) {
+      fwToggle.addEventListener('click', () => {
+        const nextHidden = !fwBody.hidden;
+        fwBody.hidden = nextHidden;
+        fwToggle.textContent = nextHidden ? 'Show' : 'Hide';
+        fwToggle.setAttribute('aria-expanded', String(!nextHidden));
+      });
+    }
 
     const params = new URLSearchParams(window.location.search);
     const initialArea = params.get('area');
@@ -180,6 +302,11 @@ for (const item of items) {
       const q = searchInput.value.trim().toLowerCase();
       clearBtn.hidden = !q;
 
+      if (fwMap) {
+        const showMap = !q && (selectedArea === 'all' || selectedArea === 'Ethics & Society');
+        fwMap.hidden = !showMap;
+      }
+
       const mode = sortSelect.value;
       const sorted = [...cards].sort((a, b) => {
         if (mode === 'area') {
@@ -193,7 +320,7 @@ for (const item of items) {
         if (mode === 'premises') {
           return Number(b.dataset.premises) - Number(a.dataset.premises);
         }
-        return Number(b.dataset.confidence) - Number(a.dataset.confidence);
+        return Number(b.dataset.confidence) - Number(a.dataset.confidence) || a.dataset.title.localeCompare(b.dataset.title);
       });
 
       list.querySelectorAll('.arg-area-divider').forEach((el) => el.remove());
@@ -249,7 +376,7 @@ for (const item of items) {
 
 <style>
   .args-shell {
-    max-width: 760px;
+    max-width: 820px;
     margin: 0 auto;
   }
 
@@ -274,7 +401,7 @@ for (const item of items) {
 
   .page-head p {
     margin: 0 auto;
-    max-width: 600px;
+    max-width: 620px;
     color: var(--text-muted);
     font-size: 0.95rem;
     line-height: 1.65;
@@ -354,7 +481,7 @@ for (const item of items) {
     flex-wrap: wrap;
     justify-content: center;
     gap: 0.45rem;
-    margin-bottom: 1.65rem;
+    margin-bottom: 1.6rem;
   }
 
   .filter-pill {
@@ -386,6 +513,179 @@ for (const item of items) {
     font-family: var(--font-mono);
     font-size: 0.7rem;
     opacity: 0.75;
+  }
+
+  /* Ethical Consistency Framework visual tree */
+  .framework-map {
+    margin-bottom: 2rem;
+    padding: 1.25rem 1.35rem;
+    border-radius: var(--radius);
+    border: 1px solid var(--border-strong);
+    background: var(--bg-elevated);
+  }
+
+  .fw-header {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 1rem;
+    margin-bottom: 1rem;
+  }
+
+  .fw-kicker {
+    font-family: var(--font-mono);
+    font-size: 0.73rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--accent);
+    margin-bottom: 0.25rem;
+  }
+
+  .fw-sub {
+    margin: 0;
+    font-size: 0.86rem;
+    color: var(--text-muted);
+    line-height: 1.5;
+  }
+
+  .fw-toggle {
+    border: 1px solid var(--border);
+    background: var(--bg-subtle);
+    color: var(--text-muted);
+    font-family: var(--font-mono);
+    font-size: 0.72rem;
+    padding: 0.25rem 0.6rem;
+    border-radius: var(--radius-sm);
+    cursor: pointer;
+    flex-shrink: 0;
+  }
+
+  .fw-toggle:hover {
+    color: var(--text);
+    border-color: var(--border-strong);
+  }
+
+  .fw-root {
+    display: flex;
+    flex-direction: column;
+    gap: 0.35rem;
+    padding: 0.9rem 1.05rem;
+    border-radius: var(--radius-sm);
+    border: 1px solid var(--accent-border);
+    background: var(--accent-soft);
+    transition: border-color 140ms ease, transform 140ms ease;
+  }
+
+  .fw-root:hover {
+    border-color: var(--accent);
+    transform: translateY(-1px);
+  }
+
+  .fw-node-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.5rem;
+  }
+
+  .fw-badge {
+    font-family: var(--font-mono);
+    font-size: 0.68rem;
+    text-transform: uppercase;
+    letter-spacing: 0.07em;
+    color: var(--accent);
+  }
+
+  .fw-root strong {
+    font-size: 1rem;
+    color: var(--text);
+  }
+
+  .fw-note {
+    font-size: 0.83rem;
+    color: var(--text-secondary);
+    line-height: 1.5;
+  }
+
+  .fw-stem {
+    width: 1px;
+    height: 18px;
+    background: var(--accent-border);
+    margin: 0 auto;
+  }
+
+  .fw-branches {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 0.85rem;
+    padding-top: 0.85rem;
+    border-top: 1px solid var(--border-strong);
+  }
+
+  .fw-branch {
+    display: flex;
+    flex-direction: column;
+    gap: 0.45rem;
+  }
+
+  .fw-branch-title {
+    font-family: var(--font-mono);
+    font-size: 0.69rem;
+    text-transform: uppercase;
+    letter-spacing: 0.07em;
+    color: var(--text-dim);
+    margin-bottom: 0.1rem;
+  }
+
+  .fw-arrow {
+    text-align: center;
+    font-family: var(--font-mono);
+    font-size: 0.78rem;
+    color: var(--accent);
+    line-height: 1;
+  }
+
+  .fw-node {
+    display: flex;
+    flex-direction: column;
+    gap: 0.35rem;
+    padding: 0.62rem 0.72rem;
+    border-radius: var(--radius-sm);
+    border: 1px solid var(--border);
+    background: var(--bg-subtle);
+    transition: border-color 140ms ease, background-color 140ms ease;
+  }
+
+  .fw-node:hover {
+    border-color: var(--accent-border);
+    background: var(--bg-hover);
+  }
+
+  .fw-node.subtle {
+    border-style: dashed;
+    background: transparent;
+  }
+
+  .fw-node-title {
+    font-size: 0.83rem;
+    font-weight: 500;
+    color: var(--text);
+    line-height: 1.35;
+  }
+
+  .fw-node:hover .fw-node-title {
+    color: var(--accent);
+  }
+
+  .fw-node-hint {
+    font-size: 0.75rem;
+    color: var(--text-muted);
+    line-height: 1.4;
+  }
+
+  .confidence-dot.sm {
+    width: 5px;
+    height: 5px;
   }
 
   .args-list {
@@ -477,11 +777,24 @@ for (const item of items) {
     color: var(--accent);
   }
 
+  .conf-word {
+    font-style: italic;
+    font-family: var(--font-sans);
+    font-size: 0.76rem;
+    color: var(--text-dim);
+  }
+
   .empty-state {
     padding: 3rem 1rem;
     text-align: center;
     color: var(--text-dim);
     border: 1px dashed var(--border);
     border-radius: var(--radius);
+  }
+
+  @media (max-width: 720px) {
+    .fw-branches {
+      grid-template-columns: 1fr;
+    }
   }
 </style>

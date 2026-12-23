@@ -17,6 +17,29 @@ const { entry } = Astro.props;
 const { Content } = await render(entry);
 const hasBody = (entry.body ?? '').trim().length > 0;
 
+const allArgs = await getCollection('arguments');
+const argById = new Map(allArgs.map((a) => [a.id, a]));
+
+// Symmetric logical chain: union explicit buildsOn/entails with reverse references
+const buildsOnIds = new Set<string>(entry.data.buildsOn ?? []);
+const entailsIds = new Set<string>(entry.data.entails ?? []);
+for (const other of allArgs) {
+  if (other.id === entry.id) continue;
+  if ((other.data.entails ?? []).includes(entry.id)) buildsOnIds.add(other.id);
+  if ((other.data.buildsOn ?? []).includes(entry.id)) entailsIds.add(other.id);
+}
+
+const upstream = [...buildsOnIds].map((id) => argById.get(id)).filter((a): a is NonNullable<typeof a> => Boolean(a));
+const downstream = [...entailsIds].map((id) => argById.get(id)).filter((a): a is NonNullable<typeof a> => Boolean(a));
+
+function confidenceLabel(n: number): string {
+  if (n >= 10) return 'Near-certain';
+  if (n >= 9) return 'Very high';
+  if (n >= 8) return 'High';
+  if (n >= 6) return 'Moderate';
+  return 'Tentative';
+}
+
 const proofUrl = buildProofUrl(entry.data.premises, entry.data.conclusion, entry.data.proofUrl);
 const challengeUrl = site.socials?.discord || '';
 
@@ -79,9 +102,12 @@ const incoming = graph.incoming.get(focusId) ?? [];
         )}
       </div>
 
-      <div class="confidence-row" title={`Confidence: ${entry.data.confidence}/10`}>
+      <div
+        class="confidence-row"
+        title={`Confidence: ${entry.data.confidence}/10 (${confidenceLabel(entry.data.confidence)})`}
+      >
         <span class="confidence-label">confidence:</span>
-        <span class="confidence-dots" aria-label={`${entry.data.confidence} out of 10`}>
+        <span class="confidence-dots" aria-label={`${entry.data.confidence} out of 10 (${confidenceLabel(entry.data.confidence)})`}>
           {Array.from({ length: 10 }).map((_, i) => (
             <span class={`confidence-dot ${i < entry.data.confidence ? 'filled' : ''}`} />
           ))}
@@ -154,6 +180,55 @@ const incoming = graph.incoming.get(focusId) ?? [];
     </section>
 
     <hr class="arg-divider" />
+
+    {(upstream.length > 0 || downstream.length > 0) && (
+      <section class="chain-section" aria-label="Logical consistency chain">
+        <div class="chain-head">
+          <span class="chain-kicker">Logical Consistency Chain</span>
+          <a href="/arguments?area=Ethics%20%26%20Society#framework-map" class="chain-map-link">
+            View full framework →
+          </a>
+        </div>
+
+        <div class={`chain-grid ${upstream.length > 0 && downstream.length > 0 ? '' : 'single-col'}`}>
+          {upstream.length > 0 && (
+            <div class="chain-col">
+              <div class="chain-dir">← Follows from</div>
+              <div class="chain-nodes">
+                {upstream.map((a) => (
+                  <a href={`/arguments/${a.id}`} class="chain-node">
+                    <span class="chain-node-title">{a.data.title}</span>
+                    <span class="confidence-dots" title={`Confidence: ${a.data.confidence}/10`}>
+                      {Array.from({ length: 10 }).map((_, i) => (
+                        <span class={`confidence-dot sm ${i < a.data.confidence ? 'filled' : ''}`} />
+                      ))}
+                    </span>
+                  </a>
+                ))}
+              </div>
+            </div>
+          )}
+
+          {downstream.length > 0 && (
+            <div class="chain-col">
+              <div class="chain-dir">Leads to / supports →</div>
+              <div class="chain-nodes">
+                {downstream.map((a) => (
+                  <a href={`/arguments/${a.id}`} class="chain-node">
+                    <span class="chain-node-title">{a.data.title}</span>
+                    <span class="confidence-dots" title={`Confidence: ${a.data.confidence}/10`}>
+                      {Array.from({ length: 10 }).map((_, i) => (
+                        <span class={`confidence-dot sm ${i < a.data.confidence ? 'filled' : ''}`} />
+                      ))}
+                    </span>
+                  </a>
+                ))}
+              </div>
+            </div>
+          )}
+        </div>
+      </section>
+    )}
 
     {hasBody && (
       <section class="notes-section">
@@ -296,6 +371,7 @@ const incoming = graph.incoming.get(focusId) ?? [];
     font-size: 0.82rem;
     color: var(--text-dim);
     margin-bottom: 1.5rem;
+    cursor: default;
   }
 
   .confidence-label {
@@ -316,7 +392,7 @@ const incoming = graph.incoming.get(focusId) ?? [];
     margin: 2rem 0;
   }
 
-  /* Definiendum / Definiens table (upRoot Nutrition inspired) */
+  /* Definiendum / Definiens table */
   .defs-section {
     margin-bottom: 2.25rem;
   }
@@ -372,7 +448,7 @@ const incoming = graph.incoming.get(focusId) ?? [];
     line-height: 1.55;
   }
 
-  /* Centered syllogism (P1..Pn, C) */
+  /* Centered syllogism */
   .syllogism-section {
     max-width: 700px;
     margin: 0 auto;
@@ -444,12 +520,108 @@ const incoming = graph.incoming.get(focusId) ?? [];
     color: var(--accent);
   }
 
+  /* Logical Consistency Chain */
+  .chain-section {
+    margin: 0 auto 2.25rem;
+    padding: 1.15rem 1.25rem;
+    border-radius: var(--radius);
+    border: 1px solid var(--border);
+    background: var(--bg-elevated);
+  }
+
+  .chain-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem;
+    margin-bottom: 0.9rem;
+    flex-wrap: wrap;
+  }
+
+  .chain-kicker {
+    font-family: var(--font-mono);
+    font-size: 0.72rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--accent);
+  }
+
+  .chain-map-link {
+    font-family: var(--font-mono);
+    font-size: 0.74rem;
+    color: var(--text-muted);
+    transition: color 140ms ease;
+  }
+
+  .chain-map-link:hover {
+    color: var(--accent);
+  }
+
+  .chain-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+  }
+
+  .chain-grid.single-col {
+    grid-template-columns: 1fr;
+  }
+
+  .chain-dir {
+    font-family: var(--font-mono);
+    font-size: 0.72rem;
+    color: var(--text-dim);
+    margin-bottom: 0.5rem;
+  }
+
+  .chain-nodes {
+    display: flex;
+    flex-direction: column;
+    gap: 0.45rem;
+  }
+
+  .chain-node {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem;
+    padding: 0.55rem 0.75rem;
+    border-radius: var(--radius-sm);
+    border: 1px solid var(--border);
+    background: var(--bg-subtle);
+    transition: border-color 140ms ease, background-color 140ms ease;
+  }
+
+  .chain-node:hover {
+    border-color: var(--accent-border);
+    background: var(--bg-hover);
+  }
+
+  .chain-node-title {
+    font-size: 0.86rem;
+    font-weight: 500;
+    color: var(--text);
+  }
+
+  .chain-node:hover .chain-node-title {
+    color: var(--accent);
+  }
+
+  .confidence-dot.sm {
+    width: 5px;
+    height: 5px;
+  }
+
   .notes-section {
     max-width: 700px;
     margin: 0 auto;
   }
 
-  @media (max-width: 600px) {
+  @media (max-width: 640px) {
+    .chain-grid {
+      grid-template-columns: 1fr;
+    }
+
     .col-definiendum,
     .def-symbol {
       width: 96px;

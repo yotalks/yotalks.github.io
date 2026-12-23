@@ -261,13 +261,12 @@ select {
   width: 7px;
   height: 7px;
   border-radius: 999px;
-  border: 1px solid var(--border-strong);
-  background: transparent;
+  border: none;
+  background: var(--border-strong);
 }
 
 .confidence-dot.filled {
   background: var(--accent);
-  border-color: var(--accent);
 }
 
 /* Bottom Line Callout */

@@ -39,6 +39,9 @@ conclusion:
   label: "C"
   text: "Whenever concordant human outcome evidence conflicts with a plausible biological mechanism, human outcome evidence should govern conclusions—with mechanisms used to explain demonstrated effects and design better trials."
   formal: "∴ ∀x((C(x) ∧ M(x)) → G(x))"
+entails:
+  - "seed-oils-dont-cause-chronic-disease"
+  - "vaccines-outweigh-rare-side-effects"
 relatedArticles:
   - "evidence-hierarchy"
   - "nutritional-epidemiology"
