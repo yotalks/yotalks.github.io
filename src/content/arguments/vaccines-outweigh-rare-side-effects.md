@@ -1,5 +1,5 @@
 ---
-title: "Routine Vaccines Provide Large Net Benefits Over Rare Side Effects"
+title: "Pro Vaccines"
 area: "Nutrition & Health"
 summary: "Randomized clinical trials and large population surveillance cohorts show routine vaccinations sharply reduce severe infectious disease morbidity and mortality, while serious adverse reactions remain far rarer than complications from the infections they prevent."
 confidence: 10

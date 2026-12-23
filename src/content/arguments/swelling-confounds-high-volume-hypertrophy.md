@@ -1,5 +1,5 @@
 ---
-title: "Swelling Confounds High-Volume Hypertrophy Studies"
+title: "Swelling Confounds High Volume"
 area: "Exercise Science"
 summary: "Muscle-damaging workouts produce fluid swelling that persists for days and cannot be distinguished from contractile tissue growth on standard ultrasound or MRI. When high-volume programs are measured only 48–72 hours after the final session, extra swelling can inflate apparent hypertrophy without corresponding strength gains."
 confidence: 8

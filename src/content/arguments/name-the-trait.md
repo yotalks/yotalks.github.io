@@ -1,5 +1,5 @@
 ---
-title: "Name the Trait (Animal Rights Consistency)"
+title: "Pro Animal Rights (Name the Trait)"
 area: "Animal Ethics"
 summary: "If humans hold moral value protecting them from being farmed and killed for food while non-human animals do not, there must be a morally relevant trait (or set of traits) absent in animals that justifies the difference. In practice, every proposed trait either excludes some humans or licenses unacceptable harm against them."
 confidence: 9

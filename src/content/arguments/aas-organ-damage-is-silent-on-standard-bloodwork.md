@@ -1,5 +1,5 @@
 ---
-title: "Standard Blood Panels Miss Major AAS Organ Damage"
+title: "Bloodwork Misses AAS Organ Damage"
 area: "Exercise Science"
 summary: "Routine bloodwork detects liver enzymes, lipids, and elevated hematocrit, but largely misses androgen-receptor-driven cardiac hypertrophy, myocardial and renal fibrosis, tissue oxidative stress, chronic organ inflammation, and irreversible cell apoptosis—leaving heavy AAS users with normal labs despite silent structural damage."
 confidence: 9

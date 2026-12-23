@@ -1,5 +1,5 @@
 ---
-title: "Seed Oils Do Not Cause Chronic Disease"
+title: "Pro Seed Oils"
 area: "Nutrition & Health"
 summary: "Claims that polyunsaturated seed oils drive heart disease, inflammation, diabetes, or cancer rely on mechanistic speculation and ecological correlations that are directly contradicted by human randomized trials, prospective cohorts, and Mendelian randomization."
 confidence: 9

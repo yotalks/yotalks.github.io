@@ -1,5 +1,5 @@
 ---
-title: "Mechanisms Alone Cannot Override Human Outcome Data"
+title: "Human Outcomes Beat Mechanisms"
 area: "Research Methods"
 summary: "Appealing to plausible biological mechanisms (in-vitro assays, rodent studies, or isolated biomarkers) cannot overturn concordant human randomized trials, prospective cohorts, and Mendelian randomization—because real human physiology contains feedback loops and thresholds that mechanistic speculation routinely misses."
 confidence: 9

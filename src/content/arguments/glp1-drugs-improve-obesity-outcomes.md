@@ -1,5 +1,5 @@
 ---
-title: "GLP-1 Drugs Improve Health Outcomes Primarily Through Appetite Reduction and Weight Loss"
+title: "Pro GLP-1s"
 area: "Nutrition & Health"
 summary: "GLP-1 receptor agonists produce large, sustained reductions in calorie intake and body weight in randomized trials—driving substantial cardiovascular, metabolic, and functional improvements that outweigh manageable gastrointestinal side effects for people with obesity."
 confidence: 9

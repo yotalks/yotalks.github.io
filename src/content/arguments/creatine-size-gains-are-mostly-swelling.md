@@ -1,5 +1,5 @@
 ---
-title: "Creatine's Muscle Size Gains Are Mostly Swelling"
+title: "Creatine Size Gains Are Swelling"
 area: "Exercise Science"
 summary: "Creatine meaningfully improves repetition strength via proton buffering and fatigue resistance, but its rapid increases in measured muscle size largely reflect one-time osmotic water retention inside muscle fibers rather than accelerated myofibrillar hypertrophy."
 confidence: 8

@@ -1,5 +1,5 @@
 ---
-title: "Crop Deaths Do Not Defeat Veganism"
+title: "Anti Crop-Deaths Objection"
 area: "Animal Ethics"
 summary: "Appealing to incidental field deaths during crop harvesting fails as an argument against veganism: animal foods require far more land and crops per calorie than plant foods, popular anti-vegan crop-death estimates overstate mouse plagues by ~43×, and accidental deaths are not morally equivalent to intentional breeding and slaughter."
 confidence: 9

@@ -1,5 +1,5 @@
 ---
-title: "Sentience Grounds Moral Status in the Abortion Debate"
+title: "Pro-Sentience on Abortion"
 area: "Ethics & Society"
 summary: "If moral rights against being killed depend on sentience rather than mere genetic humanity, then early fetuses lacking the cortical neural architecture required for conscious experience do not yet hold the experiential rights of sentient beings—while later fetal development warrants increasing moral weight as sentience emerges."
 confidence: 8

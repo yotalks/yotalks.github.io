@@ -1,5 +1,5 @@
 ---
-title: "Plant Protein Matches Animal Protein for Hypertrophy at Sufficient Intake"
+title: "Plant Protein Matches Animal Protein"
 area: "Exercise Science"
 summary: "While individual plant proteins often have slightly lower digestibility or leucine per gram than animal proteins, meeting total daily protein targets (~1.6 g/kg/day) with varied or complementary plant sources eliminates any measurable difference in resistance-training hypertrophy or strength."
 confidence: 9
