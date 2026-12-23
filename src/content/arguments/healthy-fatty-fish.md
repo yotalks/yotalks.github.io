@@ -1,5 +1,5 @@
 ---
-title: "Pro Fish"
+title: "Healthy Fish"
 area: "Nutrition & Health"
 summary: "Modern cohorts consistently link fish intake to lower all-cause and colorectal cancer mortality—aligning with substantial declines in mercury and dioxin contamination since older 1990s cohorts—making low-contaminant fish health-promoting in human dietary patterns (separate from animal-ethics considerations)."
 confidence: 8
