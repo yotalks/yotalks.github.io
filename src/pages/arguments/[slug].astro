@@ -1,8 +1,7 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
-import ConnectionGraph from '../../components/ConnectionGraph.astro';
 import { getCollection, render } from 'astro:content';
-import { buildKnowledgeGraph, getLocalSubgraph } from '../../lib/graph';
+import { buildKnowledgeGraph } from '../../lib/graph';
 
 export async function getStaticPaths() {
   const args = await getCollection('arguments');
@@ -20,7 +19,6 @@ const graph = await buildKnowledgeGraph();
 const focusId = `argument:${entry.id}`;
 const outgoing = graph.outgoing.get(focusId) ?? [];
 const incoming = graph.incoming.get(focusId) ?? [];
-const subgraph = getLocalSubgraph(graph, focusId);
 ---
 
 <BaseLayout title={`${entry.data.title} — YO Teaches`} description={entry.data.summary}>
@@ -136,21 +134,11 @@ const subgraph = getLocalSubgraph(graph, focusId);
       </section>
     )}
 
-    {subgraph.nodes.length > 1 && (
-      <ConnectionGraph
-        nodes={subgraph.nodes}
-        edges={subgraph.edges}
-        focusId={focusId}
-        height={260}
-        title="Local connections"
-      />
-    )}
-
     {(outgoing.length > 0 || incoming.length > 0) && (
-      <section class="connections-grid" aria-label="Related notes and backlinks">
-        <div class="conn-panel">
-          <h3 class="conn-title">Linked evidence &amp; arguments ({outgoing.length})</h3>
-          {outgoing.length > 0 ? (
+      <section class={`connections-grid ${outgoing.length > 0 && incoming.length > 0 ? '' : 'single-col'}`} aria-label="Related notes">
+        {outgoing.length > 0 && (
+          <div class="conn-panel">
+            <h3 class="conn-title">Related</h3>
             <ul class="conn-list">
               {outgoing.map((n) => (
                 <li class="conn-item">
@@ -163,14 +151,12 @@ const subgraph = getLocalSubgraph(graph, focusId);
                 </li>
               ))}
             </ul>
-          ) : (
-            <p class="conn-empty">No outgoing links yet.</p>
-          )}
-        </div>
+          </div>
+        )}
 
-        <div class="conn-panel">
-          <h3 class="conn-title">Referenced by ({incoming.length})</h3>
-          {incoming.length > 0 ? (
+        {incoming.length > 0 && (
+          <div class="conn-panel">
+            <h3 class="conn-title">Referenced by</h3>
             <ul class="conn-list">
               {incoming.map((n) => (
                 <li class="conn-item">
@@ -183,10 +169,8 @@ const subgraph = getLocalSubgraph(graph, focusId);
                 </li>
               ))}
             </ul>
-          ) : (
-            <p class="conn-empty">No incoming backlinks yet.</p>
-          )}
-        </div>
+          </div>
+        )}
       </section>
     )}
   </article>

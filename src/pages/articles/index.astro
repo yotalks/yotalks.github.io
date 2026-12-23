@@ -2,12 +2,8 @@
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import site from '../../data/site.json';
 import { getCollection } from 'astro:content';
-import { buildKnowledgeGraph } from '../../lib/graph';
 
-const [articles, graph] = await Promise.all([
-  getCollection('articles'),
-  buildKnowledgeGraph(),
-]);
+const articles = await getCollection('articles');
 
 const areas = [...new Set(articles.map((t) => t.data.area))].sort();
 const items = articles
@@ -17,9 +13,6 @@ const items = articles
     area: t.data.area,
     bottomLine: t.data.bottomLine,
     tags: t.data.tags,
-    linkCount:
-      (graph.outgoing.get(`article:${t.id}`)?.length ?? 0) +
-      (graph.incoming.get(`article:${t.id}`)?.length ?? 0),
     searchBlob: [t.data.title, t.data.area, t.data.bottomLine, ...t.data.tags]
       .join(' ')
       .toLowerCase(),
@@ -79,9 +72,6 @@ const items = articles
                   >
                     <div class="article-card-head">
                       <h3>{item.title}</h3>
-                      <span class="conn-count">
-                        {item.linkCount} {item.linkCount === 1 ? 'link' : 'links'}
-                      </span>
                     </div>
                     <p>{item.bottomLine}</p>
                     {item.tags.length > 0 && (
