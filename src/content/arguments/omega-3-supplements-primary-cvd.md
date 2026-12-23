@@ -9,7 +9,7 @@ definitions:
   - symbol: "R"
     meaning: "large low-risk-of-bias randomized trials and comprehensive meta-analyses consistently demonstrate meaningful reductions in primary CVD events and mortality"
   - symbol: "N"
-    meaning: "the largest low-risk-of-bias primary-prevention trials (VITAL, ASCEND) and comprehensive meta-analyses (Cochrane/Abdelhamid 2018, Aung 2018, Rizos 2012) show little to no effect on mortality, stroke, or primary CVD, with larger and longer trials showing smaller effects"
+    meaning: "large low-risk-of-bias primary-prevention trials and comprehensive meta-analyses show little to no effect on mortality, stroke, or primary CVD, with larger and longer trials showing smaller effects"
 premises:
   - label: "P1"
     text: "If standard-dose marine omega-3 supplements provided a clear primary-prevention reduction in cardiovascular events or all-cause mortality for healthy adults, then large low-risk-of-bias randomized trials and comprehensive meta-analyses would consistently detect it."
@@ -18,13 +18,13 @@ premises:
       - title: "Omega-3 supplementation — Cardiovascular disease"
         href: "/articles/omega-3-supplementation#cardiovascular-disease"
   - label: "P2"
-    text: "If the largest low-risk-of-bias trials and comprehensive meta-analyses show little to no effect and benefits shrink in larger, longer trials, then no consistent primary-prevention CVD or mortality benefit is demonstrated."
+    text: "If large low-risk-of-bias primary-prevention trials and comprehensive meta-analyses show little to no effect and benefits shrink in larger, longer trials, then no consistent primary-prevention CVD or mortality benefit is demonstrated."
     formal: "N → ¬R"
     links:
       - title: "Filion 2010 (Larger/longer trials show smaller effects)"
         href: "https://pubmed.ncbi.nlm.nih.gov/20525225/"
   - label: "P3"
-    text: "Cochrane's comprehensive review (Abdelhamid 2018), Aung 2018, Rizos 2012, VITAL, and ASCEND (15,000+ patients without ASCVD) find little to no effect of standard omega-3 supplements on mortality, stroke, or primary CVD (and little effect on depression/anxiety per Deane 2021)—whereas meaningful CVD protection appears mainly with higher doses in secondary prevention (Casula 2013) and DHA cuts early preterm birth in pregnancy (Makrides 2010)."
+    text: "Large low-risk-of-bias primary-prevention trials and comprehensive meta-analyses find little to no effect of standard-dose marine omega-3 supplements on all-cause mortality, stroke, or primary CVD, with larger and longer trials showing progressively smaller effects."
     formal: "N"
     links:
       - title: "Abdelhamid 2018 (Cochrane)"

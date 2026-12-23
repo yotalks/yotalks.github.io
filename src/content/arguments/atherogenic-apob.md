@@ -22,7 +22,7 @@ premises:
       - title: "LDL and Heart Disease"
         href: "/articles/ldl-and-heart-disease"
   - label: "P2"
-    text: "Across 312,321 people in Mendelian randomization, each 1 mmol/L lifelong lower LDL-C cuts CHD by ~54.5% regardless of gene pathway, and multivariable MR confirms ApoB retains the robust independent causal signal."
+    text: "Lifelong genetically lower LDL-C and ApoB strongly reduce coronary heart disease risk regardless of gene pathway, with ApoB retaining the independent causal signal."
     formal: "G(b)"
     links:
       - title: "Genetic Evidence"
@@ -30,7 +30,7 @@ premises:
       - title: "Why ApoB Is the Sharpest Marker"
         href: "/articles/ldl-and-heart-disease#why-apob-is-the-sharpest-marker"
   - label: "P3"
-    text: "Across 49 randomized trials (312,175 participants), each 1 mmol/L reduction in LDL-C lowers major vascular events by 21–25% across statins, ezetimibe, diet, bile acid sequestrants, and PCSK9 inhibitors—even starting below 70 mg/dL."
+    text: "Lowering LDL-C and ApoB across distinct dietary and pharmacological mechanisms consistently reduces major vascular events in proportion to the reduction, even from low baselines."
     formal: "T(b)"
     links:
       - title: "Randomized Trials"

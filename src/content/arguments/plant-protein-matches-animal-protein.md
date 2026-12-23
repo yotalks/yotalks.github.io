@@ -7,7 +7,7 @@ definitions:
   - symbol: "Q(x)"
     meaning: "protein source x is strictly required to maximize resistance-training muscle hypertrophy"
   - symbol: "M(x,y)"
-    meaning: "matching total daily protein around ~1.6 g/kg/day with y produces equivalent hypertrophy and strength gains to x in controlled trials"
+    meaning: "matching adequate total daily protein with y produces equivalent hypertrophy and strength gains to x"
   - symbol: "O(y)"
     meaning: "normal meal doses and complementary sources readily overcome single-meal leucine and digestibility differences for y"
   - symbol: "a"
@@ -16,13 +16,13 @@ definitions:
     meaning: "varied plant protein"
 premises:
   - label: "P1"
-    text: "Animal protein is strictly required to maximize muscle growth only if matching total daily protein (~1.6 g/kg/day) with varied plant protein fails to produce equivalent hypertrophy or cannot overcome single-meal amino-acid differences."
+    text: "Animal protein is strictly required to maximize muscle growth only if matching adequate total daily protein with varied plant protein fails to produce equivalent hypertrophy or cannot overcome single-meal amino-acid differences."
     formal: "Q(a) → (¬M(a,p) ∨ ¬O(p))"
     links:
       - title: "Protein Intake"
         href: "/articles/protein-intake"
   - label: "P2"
-    text: "Lean mass gains from resistance training plateau around ~1.6 g/kg/day, and controlled trials matching total daily protein at that target find equivalent muscle mass and strength gains between vegan and omnivorous lifters."
+    text: "Once adequate total daily protein is matched, varied plant protein produces equivalent resistance-training hypertrophy and strength gains to animal protein."
     formal: "M(a,p)"
     links:
       - title: "Plant vs Animal Protein"

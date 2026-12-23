@@ -19,13 +19,13 @@ premises:
     text: "For any dietary fat x, if higher intake of x reliably raises circulating LDL-C/ApoB in controlled feeding trials and elevating LDL-C/ApoB via x causally increases ASCVD risk, then high intake of x relative to unsaturated fat increases ASCVD risk."
     formal: "∀x((R(x) ∧ L(x)) → D(x))"
   - label: "P2"
-    text: "In tightly controlled metabolic-ward and feeding trials, dietary saturated fat consistently raises LDL-C compared with polyunsaturated fat, monounsaturated fat, or complex carbohydrates."
+    text: "Dietary saturated fat consistently raises circulating LDL-C and ApoB compared with polyunsaturated fat, monounsaturated fat, or complex carbohydrates."
     formal: "R(f)"
     links:
       - title: "Saturated Fat & Blood Cholesterol"
         href: "/articles/saturated-fat"
   - label: "P3"
-    text: "ApoB-containing lipoproteins (primarily LDL) are a direct, cumulative cause of ASCVD, and across prospective cohorts and 2+ year randomized trials, replacing saturated fat with polyunsaturated fat lowers coronary events in proportion to the LDL reduction."
+    text: "ApoB-containing lipoproteins (primarily LDL) are a direct, cumulative cause of ASCVD, and replacing saturated fat with polyunsaturated fat lowers coronary events in proportion to the LDL reduction."
     formal: "L(f)"
     links:
       - title: "LDL and Heart Disease"

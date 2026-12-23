@@ -18,7 +18,7 @@ premises:
       - title: "Fine Tuning"
         href: "/articles/fine-tuning"
   - label: "P2"
-    text: "Astrophysics indicates our universe sits close to the edge of the life-permitting range and supports stars for only a tiny sliver of cosmic history (~10^14 out of 10^100+ years)—an 'undertuned' universe predicted at least as well by an imperfect, non-divine designer."
+    text: "Our universe sits close to the edge of the life-permitting range and supports stars for only a tiny fraction of cosmic history—an 'undertuned' universe predicted at least as well by an imperfect, non-divine designer."
     formal: "¬O"
     links:
       - title: "The Undertuning Objection"

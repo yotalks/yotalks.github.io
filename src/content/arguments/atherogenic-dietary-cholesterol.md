@@ -22,7 +22,7 @@ premises:
       - title: "Atherogenic ApoB"
         href: "/arguments/atherogenic-apob"
   - label: "P2"
-    text: "Across 55 randomized feeding trials (2,652 subjects), dietary cholesterol raises LDL-C along a flattening hyperbolic curve—adding ~10 mg/dL from 0 to 300 mg/day even though changes above 300 mg/day are small."
+    text: "Dietary cholesterol raises circulating LDL-C along a saturating curve, producing meaningful increases at low-to-moderate baseline intakes and smaller marginal increases at already high intakes."
     formal: "R(c)"
     links:
       - title: "Dietary Cholesterol Dose Response"

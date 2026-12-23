@@ -18,7 +18,7 @@ premises:
       - title: "Omega 6 3 Ratio"
         href: "/articles/omega-6-3-ratio"
   - label: "P2"
-    text: "In the Cochrane systematic review and the VITAL randomized trial, omega-3 supplementation produced no statistically significant primary cardiovascular benefit—even in American populations with high baseline omega-6:3 ratios."
+    text: "Lowering the omega-6:3 ratio through omega-3 supplementation does not reliably reduce primary cardiovascular events, even in populations with high baseline omega-6:3 ratios."
     formal: "¬O"
     links:
       - title: "Omega 6 3 Ratio"
@@ -26,7 +26,7 @@ premises:
       - title: "Omega-3 Supplementation"
         href: "/articles/omega-3-supplementation"
   - label: "P3"
-    text: "Across human RCTs, cohorts, and genetic studies, higher omega-6 linoleic acid intake does not raise systemic inflammation and lowers LDL and cardiovascular events when replacing saturated fat."
+    text: "Higher dietary omega-6 (linoleic acid) intake does not raise systemic inflammation and lowers LDL and cardiovascular events when replacing saturated fat."
     formal: "¬L"
     links:
       - title: "Pro Seed Oils"

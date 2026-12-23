@@ -20,13 +20,13 @@ premises:
       - title: "Plant Based Diet CVD Reversal"
         href: "/articles/plant-based-diet-cvd-reversal"
   - label: "P2"
-    text: "No trial of plant-based lifestyle programs has demonstrated coronary plaque regression using direct plaque imaging such as intravascular ultrasound."
+    text: "Direct plaque imaging has not demonstrated coronary plaque regression from very low-fat plant-based lifestyle programs."
     formal: "¬P(d)"
     links:
       - title: "Angiography vs. Direct Plaque Imaging"
         href: "/articles/plant-based-diet-cvd-reversal#angiography"
   - label: "P3"
-    text: "Angiogram changes correlate weakly with actual plaque volume (r = 0.14), perfusion and symptoms improve via endothelial/vascular tone changes without plaque regression (e.g., pomegranate juice or yoga), and Ornish's 5-year PET changes were not significant from baseline."
+    text: "Angiographic lumen changes correlate poorly with actual plaque volume, and improvements in blood flow or symptoms occur via endothelial and vascular-tone changes without requiring plaque regression."
     formal: "¬S(d)"
     links:
       - title: "Perfusion Imaging & Outcomes"

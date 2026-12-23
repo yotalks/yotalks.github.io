@@ -9,7 +9,7 @@ definitions:
   - symbol: "P(x)"
     meaning: "population x has pre-existing sodium-sensitive comorbidities (e.g., hypertension, CHD, kidney disease, cirrhosis)"
   - symbol: "L(x)"
-    meaning: "lowering sodium below usual intakes (~2.6–4.9 g/day) reduces all-cause mortality in population x"
+    meaning: "lowering sodium below usual intakes reduces all-cause mortality in population x"
   - symbol: "h"
     meaning: "healthy adults without pre-existing cardiometabolic, hepatic, or renal comorbidities"
 premises:
@@ -20,10 +20,10 @@ premises:
       - title: "Sodium"
         href: "/articles/sodium"
   - label: "P2"
-    text: "By definition, healthy adults without cardiometabolic, hepatic, or renal disease do not have those pre-existing comorbidities."
+    text: "Healthy adults without cardiometabolic, hepatic, or renal disease do not have those pre-existing sodium-sensitive comorbidities."
     formal: "¬P(h)"
   - label: "P3"
-    text: "Meta-analyses of sodium and mortality show a U-shaped relationship where usual intakes (~2.6–4.9 g sodium / 6.6–12.3 g NaCl) are associated with lower mortality than either very low or very high intakes."
+    text: "Usual daily sodium intake sits at the lowest-mortality trough of a U-shaped relationship, so restricting sodium below usual intakes does not reduce all-cause mortality in healthy adults."
     formal: "¬L(h)"
     links:
       - title: "Sodium"

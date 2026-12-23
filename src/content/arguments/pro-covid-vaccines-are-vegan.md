@@ -22,13 +22,13 @@ premises:
       - title: "COVID Vax Being Vegan"
         href: "/articles/covid-vax-being-vegan"
   - label: "P2"
-    text: "mRNA COVID-19 vaccines contain no animal ingredients in the final vaccine (Moderna's process is cell-free using plant-derived cholesterol; Pfizer contains no animal products in the final dose)."
+    text: "mRNA COVID-19 vaccines contain no animal ingredients in the final vaccine product."
     formal: "¬A(m)"
     links:
       - title: "Ingredients and Manufacturing"
         href: "/articles/covid-vax-being-vegan#ingredients-and-manufacturing"
   - label: "P3"
-    text: "Even steelmanning regulatory animal testing at ~106 animals (~3.12 human cortical-neuron equivalents), mRNA COVID-19 vaccination saves tens to hundreds of thousands of human lives per sentience-weighted equivalent."
+    text: "Even under conservative sentience-weighted estimates of regulatory animal testing, the expected human lives saved by mRNA COVID-19 vaccination vastly outweigh those testing costs."
     formal: "B(m)"
     links:
       - title: "Sentience-Weighted Comparison"

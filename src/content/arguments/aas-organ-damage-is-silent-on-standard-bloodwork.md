@@ -19,7 +19,7 @@ premises:
     text: "For any exposure x, normal routine bloodwork guarantees x is free of serious structural organ damage only if x either does not cause structural organ pathology or routine blood panels reliably detect it."
     formal: "∀x(S(x) → (¬O(x) ∨ B(x)))"
   - label: "P2"
-    text: "Exogenous AAS drive dose- and duration-dependent left ventricular hypertrophy, renal remodeling, mitochondrial oxidative stress, persistent organ-level inflammation, and cardiomyocyte/neuronal/podocyte apoptosis—contributing to a 2–3× higher risk of cardiovascular morbidity and mortality."
+    text: "Supraphysiological exogenous AAS use drives structural cardiac and renal remodeling, tissue oxidative stress, chronic organ inflammation, and irreversible cell apoptosis."
     formal: "O(a)"
     links:
       - title: "Androgen Receptor Over-activation"
@@ -31,7 +31,7 @@ premises:
       - title: "AAS and Apoptosis"
         href: "/articles/aas-and-apoptosis"
   - label: "P3"
-    text: "Standard medical and bodybuilding blood panels do not directly measure cardiac hypertrophy, fibrosis, tissue oxidative stress, or early apoptosis—and even standard ECG criteria miss roughly two-thirds of AAS-induced cardiac hypertrophy detected on echocardiography."
+    text: "Standard medical and bodybuilding blood panels do not reliably detect structural cardiac hypertrophy, organ fibrosis, tissue oxidative stress, or early cell apoptosis."
     formal: "¬B(a)"
     links:
       - title: "Anabolic Androgenic Steroids"

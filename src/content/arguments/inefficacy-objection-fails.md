@@ -24,7 +24,7 @@ premises:
       - title: "Vegan Diets"
         href: "/articles/vegan-diets"
   - label: "P2"
-    text: "For any consumer product x whose supply chain adjusts in discrete order thresholds (e.g., 100 or 1,000 units), each purchase carries roughly a 1-in-N chance of crossing a threshold that shifts production by N units—so expected impact does not vanish."
+    text: "For any consumer product x whose supply chain adjusts in discrete order thresholds of size N, each purchase carries roughly a 1-in-N chance of crossing a threshold that shifts production by N units—so expected impact does not vanish."
     formal: "∀x(T(x) → ¬Z(x))"
     links:
       - title: "Inefficacy Objection to Veganism"

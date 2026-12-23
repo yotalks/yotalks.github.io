@@ -5,7 +5,7 @@ summary: "GLP-1 receptor agonists produce large, sustained reductions in calorie
 confidence: 8
 definitions:
   - symbol: "W(x)"
-    meaning: "x produces large, sustained weight loss (~15–20%+) and lowers major adverse cardiovascular events in randomized placebo-controlled trials"
+    meaning: "x produces large, sustained weight loss and lowers major adverse cardiovascular events"
   - symbol: "B(x)"
     meaning: "the clinical benefits of x outweigh its primarily dose-dependent gastrointestinal side effects for people with obesity"
   - symbol: "I(x)"
@@ -16,7 +16,7 @@ definitions:
     meaning: "GLP-1 receptor agonist therapy"
 premises:
   - label: "P1"
-    text: "For any clinical obesity therapy x, if x produces large, sustained weight loss and cardiovascular event reductions in randomized trials and its net clinical benefits outweigh its adverse-event profile, then x is an effective, evidence-backed medical intervention for obesity."
+    text: "For any clinical obesity therapy x, if x produces large, sustained weight loss and reduces major cardiovascular events and its net clinical benefits outweigh its adverse-event profile, then x is an effective, evidence-backed medical intervention for obesity."
     formal: "∀x((W(x) ∧ B(x)) → I(x))"
     links:
       - title: "Costs of Obesity"
@@ -24,7 +24,7 @@ premises:
       - title: "Bariatric Surgery"
         href: "/articles/bariatric-surgery"
   - label: "P2"
-    text: "In large randomized placebo-controlled trials, GLP-1 receptor agonists reliably lower appetite and produce ~15–20%+ weight loss alongside significant reductions in major adverse cardiovascular events."
+    text: "GLP-1 receptor agonists reliably lower appetite and produce large, sustained weight loss alongside meaningful reductions in major adverse cardiovascular events."
     formal: "W(g)"
     links:
       - title: "GLP-1s"

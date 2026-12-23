@@ -33,7 +33,7 @@ premises:
       - title: "Evidence hierarchy"
         href: "/articles/evidence-hierarchy"
   - label: "P4"
-    text: "Meta-epidemiological reviews matching 950+ nutrition RCTs against 750+ cohorts (Schwingshackl 2021; Stadelmaier 2024–2026) find ~92% aggregate concordance when both measure dietary intake (RoRR 0.98, I² = 4%) and 53 of 64 PI/ECO-matched pairs agreeing by direction and confidence interval—with discordance driven largely by mismatched exposures (supplements vs blood levels) and risk of bias, even factoring in Calkins 2026's critique of small noisy effects."
+    text: "Intake-matched prospective nutrition cohorts agree with randomized controlled trials meaningfully better than chance on average when evaluating the same dietary exposure, with most discordance driven by mismatched exposures or risk of bias."
     formal: "R"
     links:
       - title: "Schwingshackl 2021 (950 RCTs vs 750 cohorts)"

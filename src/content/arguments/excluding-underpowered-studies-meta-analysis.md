@@ -16,7 +16,7 @@ premises:
       - title: "Underpowered studies in meta-analysis"
         href: "/articles/underpowered-studies-in-meta-analysis"
   - label: "P2"
-    text: "Low statistical power makes statistically significant findings less likely to reflect true effects and systematically inflates effect sizes (Button 2013); across 14,886 Cochrane meta-analyses (Turner 2013), underpowered trials showed 12–15% larger effects than adequately powered trials, and excluding them reduced heterogeneity while raising pooled standard error by only a median of 11%."
+    text: "Underpowered studies are less likely to reflect true effects and systematically inflate effect sizes, so they provide weaker, more biased causal estimates than adequately powered studies."
     formal: "P"
     links:
       - title: "Button 2013 (Power failure)"

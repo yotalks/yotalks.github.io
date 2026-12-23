@@ -19,7 +19,7 @@ premises:
     text: "For any whole food group x, if modern cohorts after declining contamination consistently associate x with lower mortality and cancer risk and earlier mixed findings align with higher contaminant burdens, then low-contaminant x is health-promoting."
     formal: "∀x((B(x) ∧ T(x)) → H(x))"
   - label: "P2"
-    text: "In modern cohorts (such as Adventist Health Study 2), pesco-vegetarians had the lowest all-cause mortality (HR 0.81) and 43% lower colorectal cancer risk."
+    text: "Modern prospective cohorts consistently associate fish consumption with lower all-cause and colorectal cancer mortality."
     formal: "B(f)"
     links:
       - title: "Fish and Health"
@@ -27,7 +27,7 @@ premises:
       - title: "Vegetarian Diets and Mortality"
         href: "/articles/vegetarian-diets-and-mortality"
   - label: "P3"
-    text: "Older 1990s cohorts showed mixed or null fish results while mercury, dioxins, and dioxin-like PCBs in fish subsequently declined substantially over the 2000s."
+    text: "Earlier mixed or null findings for fish align with historically higher mercury, dioxin, and PCB contamination levels that have since declined substantially."
     formal: "T(f)"
     links:
       - title: "Contaminants and Changing Results"

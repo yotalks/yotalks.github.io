@@ -20,13 +20,13 @@ premises:
       - title: "Chocolate"
         href: "/articles/chocolate"
   - label: "P2"
-    text: "Cocoa butter's main saturated fat is stearic acid, which does not raise LDL-C in controlled feeding studies (WHO/Mensink 2016) and largely converts into oleic and palmitoleic monounsaturated fats."
+    text: "Cocoa butter's main saturated fat is stearic acid, which largely converts to monounsaturated fats in the body and does not raise circulating LDL-C."
     formal: "¬F(c)"
     links:
       - title: "Cocoa Butter and Stearic Acid"
         href: "/articles/chocolate#cocoa-butter-and-stearic-acid"
   - label: "P3"
-    text: "Cocoa solids contain flavanols/polyphenols and fiber that lower LDL-C (~7% vs. white chocolate) and improve blood pressure in randomized human trials."
+    text: "Cocoa solids contain flavanols and dietary fiber that modestly lower LDL-C and improve blood pressure."
     formal: "¬N(c)"
     links:
       - title: "Cocoa Solids"

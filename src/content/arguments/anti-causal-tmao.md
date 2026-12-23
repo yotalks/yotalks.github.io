@@ -20,13 +20,13 @@ premises:
       - title: "TMAO"
         href: "/articles/tmao"
   - label: "P2"
-    text: "Mendelian randomization finds no causal link from genetically predicted TMAO to coronary artery disease, heart attack, stroke, or diabetes—instead, diabetes and kidney disease causally elevate TMAO."
+    text: "Genetically elevated TMAO does not causally increase coronary artery disease, heart attack, stroke, or diabetes; rather, diabetes and kidney disease causally elevate TMAO."
     formal: "¬G(t)"
     links:
       - title: "Mendelian Randomization and Atherosclerosis"
         href: "/articles/mendelian-randomization-and-atherosclerosis"
   - label: "P3"
-    text: "Of 46 foods tested in humans, fish and seafood raise urinary TMAO dramatically more than beef or eggs, yet seafood is associated with neutral-to-lower cardiovascular risk."
+    text: "Fish and seafood elevate circulating TMAO far more than red meat or eggs, yet seafood is associated with neutral-to-lower cardiovascular risk."
     formal: "¬F(t)"
     links:
       - title: "Fish and Health"

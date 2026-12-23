@@ -22,7 +22,7 @@ premises:
       - title: "Animal Rights"
         href: "/articles/animal-rights"
   - label: "P2"
-    text: "Even under critics' harvest-mortality assumptions—and once the ~43-fold overstatement of Australian mouse plagues is corrected—animal foods kill far more animals per million calories than plant foods, not fewer."
+    text: "Because animal foods require far more land and harvested crops per calorie than plant foods, animal-product diets cause more total sentient animal deaths per calorie than plant-based diets."
     formal: "¬F(a,p)"
     links:
       - title: "Crop Deaths Data & Table"

@@ -5,27 +5,27 @@ summary: "In the Nambour randomized controlled trial, daily broad-spectrum sunsc
 confidence: 8
 definitions:
   - symbol: "E(x)"
-    meaning: "randomized controlled trials establish that daily x substantially reduces skin cancer and visible photoaging"
+    meaning: "daily use of x substantially reduces skin cancer and visible photoaging"
   - symbol: "M(x)"
-    meaning: "long-term randomized trial follow-up shows daily x increases all-cause mortality"
+    meaning: "daily use of x increases all-cause, cardiovascular, or cancer mortality"
   - symbol: "H(x)"
-    meaning: "daily x is a high-yield, evidence-backed preventive skin-health intervention"
+    meaning: "daily use of x is a high-yield preventive skin-health intervention"
   - symbol: "x"
     meaning: "a topical dermatological intervention"
   - symbol: "s"
     meaning: "daily broad-spectrum sunscreen (SPF 30+)"
 premises:
   - label: "P1"
-    text: "For any topical intervention x, if randomized controlled trials show daily x substantially cuts skin cancer and visible photoaging without increasing long-term all-cause mortality, then daily x is a high-yield preventive skin-health intervention."
+    text: "For any topical intervention x, if daily use of x substantially reduces skin cancer and visible photoaging without increasing all-cause, cardiovascular, or cancer mortality, then daily use of x is a high-yield preventive skin-health intervention."
     formal: "∀x((E(x) ∧ ¬M(x)) → H(x))"
   - label: "P2"
-    text: "In the Nambour randomized trial (1,621 adults), daily sunscreen reduced squamous cell carcinoma tumors by 39%, invasive melanoma by 73% at 10-year follow-up, and visible skin aging by 24% over 4.5 years."
+    text: "Daily broad-spectrum sunscreen substantially reduces skin cancer and visible photoaging."
     formal: "E(s)"
     links:
       - title: "Sun Exposure and Sunscreen — RCTs"
         href: "/articles/sun-exposure-and-sunscreen#randomized-trial-evidence"
   - label: "P3"
-    text: "21-year follow-up of the Nambour randomized trial found no increase in all-cause (HR 0.94), cardiovascular (HR 0.77), or cancer mortality from daily sunscreen use."
+    text: "Daily broad-spectrum sunscreen does not increase all-cause, cardiovascular, or cancer mortality."
     formal: "¬M(s)"
     links:
       - title: "Sunlight and Mortality"

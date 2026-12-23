@@ -14,7 +14,7 @@ definitions:
     meaning: "some ultra-processed foods demonstrably improve health or functional outcomes in controlled human studies"
 premises:
   - label: "P1"
-    text: "If ultra-processed foods as a category were inherently harmful solely due to their degree of processing, then every ultra-processed food would worsen health outcomes independent of dietary context and substitution (whereas harms from eating ~70% UPFs—just like an all-fruit mono-diet—reflect substitution and overconsumption rather than intrinsic toxicity)."
+    text: "If ultra-processed foods as a category were inherently harmful solely due to their degree of processing, then every ultra-processed food would worsen health outcomes independent of dietary context and substitution."
     formal: "H → P"
     links:
       - title: "Ultra-processed food and additives — Are UPFs inherently harmful?"
@@ -22,10 +22,10 @@ premises:
       - title: "Food Healthiness Is Comparative (Substitution)"
         href: "/arguments/healthy-food-substitution"
   - label: "P2"
-    text: "If every ultra-processed food worsened health independent of context, then no ultra-processed food could improve health or functional outcomes in controlled human studies."
+    text: "If every ultra-processed food worsened health independent of context, then no ultra-processed food could improve health or functional outcomes in human studies."
     formal: "P → ¬B"
   - label: "P3"
-    text: "Controlled human studies show that specific ultra-processed foods improve health or functional outcomes (e.g., whey protein isolate preserving lean mass in older adults, yeast extracts lowering blood pressure and lipids, and processed fruit/vegetable juices improving endothelial markers), while metabolic-ward trials (Hall 2019; Dicken 2025) point to higher calorie intake and lower thermic effect rather than toxicity, and most MAHA additive claims (food dyes, BHT, aspartame) lack robust human support (except titanium dioxide E171)."
+    text: "Specific ultra-processed foods—such as whey protein isolate, yeast extracts, and certain processed fruit and vegetable juices—improve health or functional outcomes in human studies, while harms on ultra-processed diets reflect excess calorie intake, lower thermic effect, and nutrient displacement rather than intrinsic toxicity of processing."
     formal: "B"
     links:
       - title: "Ultra-processed food and additives — Feeding trials"
