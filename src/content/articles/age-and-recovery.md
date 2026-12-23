@@ -1,6 +1,7 @@
 ---
 title: "Age and recovery"
 area: "Exercise Science"
+subtopic: "Fatigue & Recovery"
 bottomLine: "Older muscle takes similar damage but recovers more slowly, likely because of blunted inflammation, and is more prone to strain injury. Older lifters do better with lower volumes, heavier loads, a couple of reps in reserve, and frequency matched to volume."
 tags:
   - "aging"

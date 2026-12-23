@@ -1,6 +1,7 @@
 ---
 title: "Junk volume"
 area: "Exercise Science"
+subtopic: "Programming & Muscle Groups"
 bottomLine: "Junk volume is reps, sets or workouts that give little or no hypertrophy stimulus, usually because they're done while fatigued. Fatigue from earlier exercise lowers both motor unit recruitment and fiber tension, so extra reps after failure (drop sets), extra sets late in a long workout, and extra workouts before recovering from the last one all add less than they seem to."
 tags:
   - "exercise"

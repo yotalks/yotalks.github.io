@@ -1,6 +1,7 @@
 ---
 title: "Stretch-shortening cycle"
 area: "Exercise Science"
+subtopic: "Strength & Performance"
 bottomLine: "The stretch-shortening cycle (SSC) effect is the boost in concentric strength, speed and power when an eccentric phase comes right before it. It's a measurable outcome, not a single physiological process, and five mechanisms contribute: the stretch reflex, pre-activation, residual force enhancement in titin, elastic energy stored in tendons, and muscle-tendon interactions that let fibers shorten more slowly."
 tags:
   - "exercise"

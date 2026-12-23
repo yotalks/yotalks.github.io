@@ -1,6 +1,7 @@
 ---
 title: "Plant toxins and antinutrients"
 area: "Nutrition & Health"
+subtopic: "Vegan & Plant-Based Diets"
 bottomLine: "Claims that plants are harmful don't hold up. Most plants being inedible is irrelevant, since we eat the edible ones. CYP450 genes don't track diet across species, vegans don't have more thyroid disease or lower free testosterone, pooled IBS studies in vegetarians are null, and sulforaphane trials found it safe."
 tags:
   - "nutrition"

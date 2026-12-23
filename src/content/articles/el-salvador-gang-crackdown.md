@@ -1,6 +1,7 @@
 ---
 title: "El Salvador gang crackdown"
 area: "Ethics & Society"
+subtopic: "Society, Law & Economics"
 bottomLine: "El Salvador went from the world's highest homicide rate to one of the lowest after mass arrests under a state of exception declared in March 2022. The fall looks real rather than manufactured, because it reached levels the country had never seen before, extortion only fell once members were arrested, and the offenses the policy shouldn't touch didn't move. The cost was about 1.7% of the population detained, due process suspended, and at least 261 deaths in custody. What hasn't clearly followed is growth. Through 2025 the country doesn't stand out from its neighbors on investment, nightlights or household incomes, which is a problem for the view that security alone produces development."
 tags:
   - "society"

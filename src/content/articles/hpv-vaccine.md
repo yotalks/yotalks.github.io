@@ -1,6 +1,7 @@
 ---
 title: "HPV vaccine"
 area: "Nutrition & Health"
+subtopic: "Medicine, Skin & Vaccines"
 bottomLine: "The HPV vaccine prevents 95–98% of precancers from the types it covers, and cervical cancer has already fallen in young women since it was introduced. Most Gardasil trials used an aluminum-containing placebo, but one trial in 9–15-year-olds used a saline placebo. Against saline, Gardasil caused more injection-site reactions but not more systemic side effects, new medical conditions or autoimmune conditions. Across all trials, autoimmune conditions were equally common with Gardasil and placebo. The polysorbate 80 in a dose is thousands of times below the levels that cause problems."
 tags:
   - "health"

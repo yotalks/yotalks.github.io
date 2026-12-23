@@ -1,6 +1,7 @@
 ---
 title: "Biological sex"
 area: "Ethics & Society"
+subtopic: "Sex & Gender"
 bottomLine: "Sex can be defined by chromosomes, by gametes, by the gametes an organism produces, or by secondary sex characteristics, and each gives sex different properties. Biologically, sex is defined by gamete size. In species with two gamete sizes, females are the phenotype that produces the larger gametes and males the phenotype that produces the smaller ones. There are only two sexes, but sex isn't binary in the scientific sense of a dichotomous variable, where each case takes exactly one of two values, because some organisms are both male and female. Hermaphrodites are common in plants and invertebrates like earthworms, and rare humans have produced both eggs and sperm. Whether sex is a spectrum depends on whether there's a wide range of possible sexes, but it can be bimodal even with only a few possible values, as long as two of them are far more common than the rest."
 tags:
   - "society"

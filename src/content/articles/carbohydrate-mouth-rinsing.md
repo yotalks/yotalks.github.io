@@ -1,6 +1,7 @@
 ---
 title: "Carbohydrate mouth rinsing"
 area: "Exercise Science"
+subtopic: "Protein & Supplements"
 bottomLine: "Rinsing carbohydrate without swallowing it increases reps to failure but not maximum strength, likely by reducing perceived effort and supraspinal CNS fatigue."
 tags:
   - "fatigue"

@@ -1,6 +1,7 @@
 ---
 title: "TMAO"
 area: "Nutrition & Health"
+subtopic: "Diet & Disease"
 bottomLine: "Fish raises TMAO far more than eggs or meat, and Mendelian randomization finds no causal link between TMAO and heart disease. Choline supplements can raise fasting TMAO and platelet reactivity, eggs and phosphatidylcholine don't seem to, and neither result has been tied to disease outcomes. Vegans and vegetarians have lower fasting TMAO than omnivores, but among vegetarians it didn't depend on how strictly they avoided animal foods. In the main cohort, only the top quarter of TMAO stayed linked to heart attacks, strokes and deaths after adjustment."
 tags:
   - "nutrition"

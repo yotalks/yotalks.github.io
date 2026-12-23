@@ -1,6 +1,7 @@
 ---
 title: "Organic on the environment"
 area: "Nutrition & Health"
+subtopic: "Food Systems & Organic"
 bottomLine: "Per unit of food, organic farming has lower and less stable yields, equal or higher greenhouse gas emissions and energy use, and mixed effects on erosion. Gains in biodiversity and soil carbon don't offset the extra land needed."
 tags:
   - "organic"

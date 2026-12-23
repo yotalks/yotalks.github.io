@@ -1,6 +1,7 @@
 ---
 title: "Sentience and the cortex"
 area: "Ethics & Society"
+subtopic: "Abortion & Reproduction"
 bottomLine: "Having a developing cortex doesn't by itself show consciousness, and evidence from decorticate animals and children born without most of a cortex suggests basic awareness may not need one."
 tags:
   - "sentience"

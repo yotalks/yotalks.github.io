@@ -1,6 +1,7 @@
 ---
 title: "Arthrogenic inhibition"
 area: "Exercise Science"
+subtopic: "Hypertrophy & Mechanisms"
 bottomLine: "After a joint injury, the muscles around it can't recruit all their motor units. Five separate mechanisms contribute: pain, inflammation, joint swelling, joint laxity and damage to the joint's sensory nerves or receptors. The first three fade as the injury settles, so recruitment should return to baseline. Laxity and sensory damage probably persist without surgery, and training or rehab can do little about them."
 tags:
   - "neural"

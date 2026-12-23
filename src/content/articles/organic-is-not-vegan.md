@@ -1,6 +1,7 @@
 ---
 title: "Organic is not vegan"
 area: "Nutrition & Health"
+subtopic: "Food Systems & Organic"
 bottomLine: "Organic corn fertilized with manure sends more money to animal agriculture than conventional corn, more than drinking a cup of milk a day. So unless produce is known to be veganic, conventional is the better choice for vegans."
 tags:
   - "organic"

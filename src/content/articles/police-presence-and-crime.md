@@ -1,6 +1,7 @@
 ---
 title: "Police presence and crime"
 area: "Ethics & Society"
+subtopic: "Society, Law & Economics"
 bottomLine: "Police reduce crime, but mostly where and while they are present. When London closed most of its police stations without cutting front-line officers, violent crime rose and fewer crimes were solved near the closed stations, and the city as a whole ended up with slightly more violent crime. Fishing patrols, a police strike and federal grants for new officers point the same way: deterrence fades quickly once police leave, and adding officers cuts crime. Tokyo spreads its officers across hundreds of small neighborhood posts, so police are rarely far away."
 tags:
   - "society"

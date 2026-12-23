@@ -1,6 +1,7 @@
 ---
 title: "Pro-Life"
 area: "Ethics & Society"
+subtopic: "Abortion & Reproduction"
 bottomLine: "Rebuttals to common pro-life claims: post-abortion syndrome isn't established, conception is a multi-hour process rather than a moment, not every fertilization yields an embryo, and pregnancy itself carries substantial maternal risk."
 tags:
   - "ethics"

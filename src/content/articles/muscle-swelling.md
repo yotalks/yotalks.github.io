@@ -1,6 +1,7 @@
 ---
 title: "Muscle swelling"
 area: "Exercise Science"
+subtopic: "Hypertrophy & Mechanisms"
 bottomLine: "Muscle swelling (the pump) doesn't stimulate hypertrophy; if anything it reduces mechanical tension through calcium ion-related fatigue."
 tags:
   - "hypertrophy"

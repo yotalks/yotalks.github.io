@@ -1,6 +1,7 @@
 ---
 title: "Muscle fiber hyperplasia"
 area: "Exercise Science"
+subtopic: "Hypertrophy & Mechanisms"
 bottomLine: "Hyperplasia is an increase in the number of muscle fibers, as opposed to hypertrophy (the cross-sectional area of one fiber) or sarcomerogenesis (its length). It's thought to follow fiber splitting, which has been reported in loaded rats and in powerlifters' biopsies. Splitting is usually attributed to regeneration after severe damage, but it also appears in aged muscle with no sign of prior regeneration, and fiber counts rise without satellite cells. The better explanation is that fibers split on hitting the size ceiling set by oxygen diffusion, which makes hyperplasia a continuation of hypertrophy rather than something a separate training method or drug can target."
 tags:
   - "exercise"

@@ -1,6 +1,7 @@
 ---
 title: "AAS and oxidative stress"
 area: "Exercise Science"
+subtopic: "Anabolic Steroids (AAS)"
 bottomLine: "AAS raise ROS through three routes: impaired mitochondrial electron transport, which is the most important and becomes self-reinforcing once ROS attack the mitochondrial membranes, upregulated NADPH oxidase, and cytochrome P450 metabolism, which is why 17a-alkylated orals are the worst offenders. Antioxidant defenses fail three ways at once, through a response too weak to matter, active suppression below untreated levels, and glutathione depleting faster than it is resynthesized, so damage accumulates within cycles and across years of use. The heart and brain are most vulnerable because they barely regenerate. Glutathione depletion is the most reversible part and the part NAC addresses, which is why protecting the mitochondria matters more than taking generic antioxidants."
 tags:
   - "supplements"

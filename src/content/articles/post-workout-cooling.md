@@ -1,6 +1,7 @@
 ---
 title: "Post-workout cooling"
 area: "Exercise Science"
+subtopic: "Fatigue & Recovery"
 bottomLine: "Post-workout cooling, like cold water immersion, doesn't change fatigue right after a workout, but it speeds strength recovery by reducing secondary muscle damage from oxidative stress and inflammation. The catch is that it also lowers muscle protein synthesis, raises protein breakdown like a stressor, and reduces long-term muscle growth, especially in fast twitch fibers. So it's counterproductive if you want hypertrophy."
 tags:
   - "recovery"

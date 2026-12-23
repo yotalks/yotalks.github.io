@@ -1,6 +1,7 @@
 ---
 title: "Emergency contraception"
 area: "Ethics & Society"
+subtopic: "Abortion & Reproduction"
 bottomLine: "Emergency contraceptive pills work mainly by delaying ovulation; the evidence argues against them preventing implantation."
 tags:
   - "contraception"

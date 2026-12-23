@@ -1,6 +1,7 @@
 ---
 title: "AAS and inflammation"
 area: "Exercise Science"
+subtopic: "Anabolic Steroids (AAS)"
 bottomLine: "AAS stimulate the production of excessive inflammation that doesn't get picked up by most blood panels and causes negative sides on major organs, like the heart, liver, kidney, and brain. The specific failure is a phase mismatch, because AAS amplify the pro-inflammatory phases without raising the resolution phase that normally shuts inflammation down, so it persists. That is also why most anti-inflammatory drugs don't fit the problem: NSAIDs suppress the effector and resolution phases together, and corticosteroids are catabolic. Omega-3s are the safest option that acts on resolution."
 tags:
   - "supplements"

@@ -1,6 +1,7 @@
 ---
 title: "Slow twitch fiber hypertrophy"
 area: "Exercise Science"
+subtopic: "Hypertrophy & Mechanisms"
 bottomLine: "Motor units are recruited from small and slow twitch to large and fast twitch as effort rises, and fibers grow whenever they're activated under high tension. So slow twitch fibers grow preferentially only when recruitment falls short of maximal, either because effort isn't maximal, as with slow lowering phases, or because of central fatigue, as might happen with light loads or short rests. The second effect seems too small to show up in growth data."
 tags:
   - "exercise"

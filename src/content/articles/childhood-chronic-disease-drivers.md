@@ -1,6 +1,7 @@
 ---
 title: "Childhood chronic disease drivers"
 area: "Ethics & Society"
+subtopic: "Health Policy"
 bottomLine: "The MAHA report blames rising childhood chronic disease on four drivers: ultra-processed food, chemicals, screens and over-medication. Its medication claims don't hold up well. The ADHD trial it leans on showed medication helped for two years. Its own antibiotic source says 29% of childhood prescriptions are unnecessary, not over 35%. And links between early antibiotics and later chronic disease mostly shrink or vanish once you account for the infections being treated."
 tags:
   - "health-policy"

@@ -1,6 +1,7 @@
 ---
 title: "Training Frequency and Hypertrophy"
 area: "Exercise Science"
+subtopic: "Hypertrophy & Mechanisms"
 bottomLine: "Direct study evidence on frequency for hypertrophy is thin: most equal-volume comparisons find no statistically significant difference, with only a weak trend favoring 3× over 1× per week. Mechanistically, spreading sets across multiple sessions reduces per-workout diminishing returns and keeps myofibrillar protein synthesis elevated more of the week, bounded by recovery from muscle damage."
 tags:
   - hypertrophy

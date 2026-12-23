@@ -1,6 +1,7 @@
 ---
 title: "College value-added"
 area: "Ethics & Society"
+subtopic: "Society, Law & Economics"
 bottomLine: "Comparing the earnings of students from different colleges overstates what the college did by about a factor of two. Most of the raw gap is which students enrolled, and that much is settled. The opposite claim, that where you go makes no difference, usually comes from comparing students who held the same admission offers and chose differently. Tested against a causal benchmark, that design understates earnings gains by nearly an order of magnitude, because the students who turn down a more selective offer earn unusually well at the school they pick instead. Crossing a Texas public university's admission cut-off raised annual earnings at ages 28–30 by about $3,600. There is no single method that works for every outcome: typical controls get earnings about right and overstate degree completion, and the strict matched designs get degree completion right and understate earnings."
 tags:
   - "society"

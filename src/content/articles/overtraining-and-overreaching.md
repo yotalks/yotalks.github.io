@@ -1,6 +1,7 @@
 ---
 title: "Overtraining and overreaching"
 area: "Exercise Science"
+subtopic: "Fatigue & Recovery"
 bottomLine: "Overreaching is a training-related drop in performance: functional overreaching rebounds above baseline after recovery, while nonfunctional overreaching takes longer to resolve without that benefit. Overtraining syndrome involves prolonged maladaptation and is a clinical diagnosis made after excluding other causes of underperformance. We distinguish these states by the recovery course, not just how tired a workout makes us."
 tags:
   - "recovery"

@@ -1,6 +1,7 @@
 ---
 title: "Seed oils and obesity"
 area: "Nutrition & Health"
+subtopic: "Seed Oils"
 bottomLine: "Seed oils don't drive obesity. The 2-AG appetite mechanism works in mice but not in humans, appetite trials are a wash, LAVAT subjects' weight didn't change while their tissue linoleic acid tripled, and PUFA raises energy expenditure and fat burning more than saturated fat does."
 tags:
   - "nutrition"

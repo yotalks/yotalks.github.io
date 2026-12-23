@@ -1,6 +1,7 @@
 ---
 title: "Repeated bout effect"
 area: "Exercise Science"
+subtopic: "Fatigue & Recovery"
 bottomLine: "One workout sharply reduces the fatigue and soreness from the next similar workout, by reducing muscle damage and excitation-contraction coupling failure rather than CNS fatigue. After workout two, further reductions are small."
 tags:
   - "fatigue"

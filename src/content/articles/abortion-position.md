@@ -1,6 +1,7 @@
 ---
 title: "Abortion position"
 area: "Ethics & Society"
+subtopic: "Abortion & Reproduction"
 bottomLine: "Consent to the risk of pregnancy, followed by waiting until the fetus is sentient, rules out abortion unless the pregnancy threatens the mother's health. Rape is different, and incest often is too, because consent is missing or undermined. Most abortions happen well before this matters."
 tags:
   - "ethics"

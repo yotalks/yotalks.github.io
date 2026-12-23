@@ -1,6 +1,7 @@
 ---
 title: "Ivermectin for COVID-19"
 area: "Nutrition & Health"
+subtopic: "Medicine, Skin & Vaccines"
 bottomLine: "Early meta-analyses suggested ivermectin cut COVID-19 deaths by more than half, but that result depended on one potentially fraudulent trial (Elgazzar) and on trials at high risk of bias. Removing them, and adding the larger trials that came later, shrinks the effect toward no benefit and makes it no longer statistically significant."
 tags:
   - "health"

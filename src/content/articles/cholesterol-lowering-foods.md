@@ -1,6 +1,7 @@
 ---
 title: "Cholesterol-lowering foods"
 area: "Nutrition & Health"
+subtopic: "Heart Health & Lipids"
 bottomLine: "Tree nuts, avocados, oats, and plant proteins in place of red meat all lower LDL cholesterol in controlled trials. Nuts lower LDL-C by about 5 mg/dL per daily serving, with bigger drops at 60 g a day or more. An avocado a day lowered LDL-C more than a diet with the same fats from oil. The nut and avocado research was partly industry-linked."
 tags:
   - "nutrition"

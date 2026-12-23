@@ -1,6 +1,7 @@
 ---
 title: "Increasing speed"
 area: "Exercise Science"
+subtopic: "Strength & Performance"
 bottomLine: "Strength alone doesn't make you fast. Speed improves through coordination, firing rate, recruitment, less antagonist coactivation and faster fiber shortening, which fall into three groups: movement efficiency (coordination and coactivation), neural drive (recruitment and firing rate) and the fibers' own properties. All of these except recruitment require training at fast speeds, so recruitment is the only way heavy strength training adds to speed."
 tags:
   - "neural"

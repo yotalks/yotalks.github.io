@@ -1,6 +1,7 @@
 ---
 title: "Medicare for All"
 area: "Ethics & Society"
+subtopic: "Health Policy"
 bottomLine: "Medicare for All usually means a single government plan that replaces most private insurance. CBO's modeling of single-payer systems found total health spending could fall or rise, but federal spending would rise by $1.5–3 trillion a year, and demand for care would outgrow supply, causing more delays and forgone care. Countries with single-payer systems have much longer specialist waits than the US. The Yale estimate of $1 trillion saved and 114,000 lives a year rests on contested assumptions. Two-thirds of Americans favor the idea, but support drops to about a quarter when people hear it could delay tests and treatment."
 tags:
   - "health-policy"

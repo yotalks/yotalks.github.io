@@ -1,6 +1,7 @@
 ---
 title: "Fatigue across rep ranges"
 area: "Exercise Science"
+subtopic: "Fatigue & Recovery"
 bottomLine: "Growth is similar across rep ranges when sets go to failure, but fatigue isn't. Lighter loads cause more fatigue per set, and more of it is central and calcium ion-related, while heavy sets cause relatively more metabolite-related fatigue. So lighter loads build less recruitment capacity and cause more post-workout damage for the same growth stimulus, which needs more recovery time. The idea that heavy training needs more recovery comes from strength sports, where light sets stop far from failure."
 tags:
   - "exercise"

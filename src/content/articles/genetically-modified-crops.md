@@ -1,6 +1,7 @@
 ---
 title: "Genetically modified crops"
 area: "Nutrition & Health"
+subtopic: "Food Systems & Organic"
 bottomLine: "GM crops have raised yields and lowered pesticide use on average, and long-term animal feeding studies haven't found health hazards. Ethically, the case against them doesn't compare with organic produce grown with manure, which sends money to animal agriculture every time you buy it. If you have the option, non-GMO conventional avoids both issues."
 tags:
   - "organic"

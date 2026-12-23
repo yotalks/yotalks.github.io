@@ -1,6 +1,7 @@
 ---
 title: "Injectable fat reduction"
 area: "Nutrition & Health"
+subtopic: "Weight Loss & GLP-1s"
 bottomLine: "CBL-514 is an injectable small-molecule drug that kills fat cells by apoptosis (programmed cell death) where it's injected. In company-funded phase 2 trials it removed about 200 mL of abdominal fat on average while body weight stayed stable, with mostly mild to moderate injection site reactions and none of the necrosis or nerve injury seen with Kybella, the only FDA-approved fat-dissolving injection. The trials were small, short and single-blind, and the cellulite and post-GLP-1 rebound results are so far only company press releases."
 tags:
   - "weight-loss"

@@ -1,6 +1,7 @@
 ---
 title: "Low-carb diets"
 area: "Nutrition & Health"
+subtopic: "Weight Loss & GLP-1s"
 bottomLine: "Low-carb diets help with weight and blood sugar in the short term, but the advantage over low-fat diets is modest and mostly fades by a year or two. In adolescents they didn't improve insulin resistance more than low-fat diets, which undercuts the MAHA report's claim that they work by fixing insulin resistance. And very-low-carb diets, especially ones high in saturated fat, raise LDL."
 tags:
   - "nutrition"

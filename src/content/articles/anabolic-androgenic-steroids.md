@@ -1,6 +1,7 @@
 ---
 title: "Anabolic Androgenic Steroids"
 area: "Exercise Science"
+subtopic: "Anabolic Steroids (AAS)"
 bottomLine: "Testosterone increases muscle size with or without resistance training, and training adds to its effects. Trials up to 600 mg a week found greater fat-free mass gains at higher doses. Faster recovery of strength does not by itself show that muscle damage has repaired faster."
 tags:
   - "supplements"

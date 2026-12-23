@@ -1,6 +1,7 @@
 ---
 title: "Mendelian randomization and atherosclerosis"
 area: "Nutrition & Health"
+subtopic: "Heart Health & Lipids"
 bottomLine: "Many things linked to heart disease in observational studies lose that link when genes are used to test for cause. ApoB holds up as the main lipid cause. HDL, ApoA-I, CRP and homocysteine don't hold up. Testosterone and estradiol show no protective effect, though those studies are small and mostly measured risk factors. Higher iron may mean less carotid plaque but more blood clots. CRP not being causal doesn't clear inflammation, since other inflammatory pathways do hold up."
 tags:
   - "nutrition"

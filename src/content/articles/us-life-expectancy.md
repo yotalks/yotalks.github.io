@@ -1,6 +1,7 @@
 ---
 title: "US life expectancy"
 area: "Ethics & Society"
+subtopic: "Health Policy"
 bottomLine: "Americans live about 3.5 years less than people in comparable rich countries. Most of the gap comes from deaths in early and middle adulthood (drug overdoses, firearms, car accidents and homicide) plus circulatory disease and mental/nervous-system diseases, not from cancer care, where the US actually does slightly better."
 tags:
   - "health-policy"

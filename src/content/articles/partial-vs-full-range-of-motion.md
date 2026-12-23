@@ -1,6 +1,7 @@
 ---
 title: "Partial vs full range of motion"
 area: "Exercise Science"
+subtopic: "Hypertrophy & Mechanisms"
 bottomLine: "Full range of motion doesn't always grow more muscle than partials. Two things decide it. First, neuromechanical matching: peak effort at different joint angles favors different muscles or regions, so a partial with its peak effort where the full range peaks grows the same muscles. Second, sarcomerogenesis: stretched-position effort can add growth, but only in muscles that reach the descending limb of their length-tension curve, and mainly in untrained lifters. So a stretched-position partial can match or beat full range, while a contracted-position partial may fall short."
 tags:
   - "exercise"

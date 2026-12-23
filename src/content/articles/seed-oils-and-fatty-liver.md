@@ -1,6 +1,7 @@
 ---
 title: "Seed oils and fatty liver"
 area: "Nutrition & Health"
+subtopic: "Seed Oils"
 bottomLine: "The idea that linoleic acid causes fatty liver rests on oxidized linoleic acid metabolites and on liver damage in tube-fed infants given soybean oil emulsions. That liver damage seems to come from the oil's plant sterols, not linoleic acid. In controlled human trials, swapping saturated fat for omega-6 PUFA lowered liver fat, and when people overate, saturated fat built up far more liver and visceral fat than PUFA did. Total calorie intake looks more important than fat type."
 tags:
   - "nutrition"

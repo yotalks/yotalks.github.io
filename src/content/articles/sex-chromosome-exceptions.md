@@ -1,6 +1,7 @@
 ---
 title: "Sex chromosome exceptions"
 area: "Ethics & Society"
+subtopic: "Sex & Gender"
 bottomLine: "Chromosomes don't always line up with the sex a person develops as. Women with mostly 46,XY cells have menstruated and given birth, a 46,XX man developed a normal male body without an SRY gene, and a hermaphrodite with 96% 46,XY cells carried pregnancies. A chromosomal definition of sex has to say how to classify people like these."
 tags:
   - "society"

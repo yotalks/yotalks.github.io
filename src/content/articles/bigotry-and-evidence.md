@@ -1,6 +1,7 @@
 ---
 title: "Bigotry and evidence"
 area: "Ethics & Society"
+subtopic: "Society, Law & Economics"
 bottomLine: "Whether someone is a bigot is two questions: what bigotry is, and what counts as evidence for it. A definition doesn't set the evidence standard. Almost no single statement proves bigotry by logic alone, but many are strong evidence, so the useful question is which hypothesis best explains everything a person says and does, and whether their standards change with the group. Bigotry also comes in degrees, and it doesn't have to be conscious."
 tags:
   - "society"

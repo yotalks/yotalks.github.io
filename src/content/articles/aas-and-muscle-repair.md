@@ -1,6 +1,7 @@
 ---
 title: "AAS and muscle repair"
 area: "Exercise Science"
+subtopic: "Anabolic Steroids (AAS)"
 bottomLine: "Returning to prior strength and repairing muscle damage are different outcomes. Strength can come back sooner on AAS because muscle is being added in the background, which says nothing about how fast the damage repaired. The effect on repair runs in opposite directions by dose: low doses cut calcium influx and calpain damage and speed regeneration, while high doses actively damage fibers through calcium influx, oxidative stress, inflammation and apoptosis, and at the same time impair repair by blocking satellite cell transit through the basement membrane and suppressing autophagy. The dose where that crossover sits is still an open question. Damage from the drug also breaks the usual reading of liver markers, because the ALT/AST ratio silently normalizes for it."
 tags:
   - "supplements"

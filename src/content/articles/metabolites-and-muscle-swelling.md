@@ -1,6 +1,7 @@
 ---
 title: "Metabolites and muscle swelling"
 area: "Exercise Science"
+subtopic: "Hypertrophy & Mechanisms"
 bottomLine: "The pump comes from venous occlusion trapping blood in the muscle, with metabolites then pulling that water into the fibers by osmosis. Fast twitch fibers produce more metabolites, so muscles and people with more of them swell more. That explains the finding usually offered for the metabolic stress hypothesis, that early swelling predicts later growth, without metabolic stress doing any work: fast twitch fiber content predicts both."
 tags:
   - "hypertrophy"

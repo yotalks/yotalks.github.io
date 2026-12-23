@@ -1,6 +1,7 @@
 ---
 title: "Gender dysphoria in the DSM-5"
 area: "Ethics & Society"
+subtopic: "Sex & Gender"
 bottomLine: "In the DSM-5, gender dysphoria requires both a marked incongruence between experienced and assigned gender and clinically significant distress or impairment. Being transgender isn't itself the diagnosis, and simple gender nonconformity doesn't count. Childhood dysphoria persists in a minority (2–30% of natal boys, 12–50% of natal girls), more often when it's more intense. The diagnosis carries higher suicide risk, which may persist after transition."
 tags:
   - "society"

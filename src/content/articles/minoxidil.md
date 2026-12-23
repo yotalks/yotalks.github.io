@@ -1,6 +1,7 @@
 ---
 title: "Minoxidil"
 area: "Nutrition & Health"
+subtopic: "Medicine, Skin & Vaccines"
 bottomLine: "Minoxidil works as a preventive for pattern hair loss without touching DHT. Instead of blocking DHT or the conversion of testosterone to DHT, it offsets DHT's downstream effects on the follicle, partly by stimulating growth, and the hair is still kept from miniaturizing. Topical minoxidil's benefit peaks around a year and is still above baseline after 5 years, and oral minoxidil works about as well as topical in trials. Low-dose oral minoxidil rarely causes serious side effects, and the pericardial effusions seen at blood-pressure doses mostly happened in people who already had conditions that cause them."
 tags:
   - "health"

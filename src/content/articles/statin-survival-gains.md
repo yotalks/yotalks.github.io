@@ -1,6 +1,7 @@
 ---
 title: "Statin survival gains"
 area: "Nutrition & Health"
+subtopic: "Heart Health & Lipids"
 bottomLine: "Averaged across statin trials, death was postponed by only a few days, or about 1–1.5 days per year on a statin. That figure undersells statins. It only covers the trials' running time, often in comparison with controls who were also treated, and an average hides how the gain is distributed: in a model of a treatment like a statin, most people gain nothing while a minority gain years."
 tags:
   - "nutrition"

@@ -1,6 +1,7 @@
 ---
 title: "Cropland and food supply"
 area: "Nutrition & Health"
+subtopic: "Food Systems & Organic"
 bottomLine: "Feeding crops to animals loses most of their calories. Using all cropland calories for direct human food could raise the food supply by up to about 70%, enough for about 4 billion more people, and plant replacements for US animal foods could feed 350 million more. These are upper bounds that leave out grazing land and assume people change what they eat. They show the land is there, not that hunger would end."
 tags:
   - "nutrition"

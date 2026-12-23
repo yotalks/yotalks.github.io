@@ -1,6 +1,7 @@
 ---
 title: "Anti Natalism"
 area: "Ethics & Society"
+subtopic: "Society, Law & Economics"
 bottomLine: "There's no strong case that coming into existence is always a harm, since the asymmetry assumes what it needs to show. Even on negative utilitarianism, anti-natalism doesn't clearly follow, because humans may prevent more suffering than they cause, by displacing wild animals and by building the technology to end it. That leaves agnosticism at most, and there's a pragmatic case for natalism, especially for vegans."
 tags:
   - "ethics"

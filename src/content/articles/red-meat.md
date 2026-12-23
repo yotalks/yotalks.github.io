@@ -1,6 +1,7 @@
 ---
 title: "Red meat"
 area: "Nutrition & Health"
+subtopic: "Diet & Disease"
 bottomLine: "Processed meat is consistently linked to higher mortality, especially from heart disease and cancer. The evidence for unprocessed red meat is weaker and less consistent: some large cohorts link it to higher mortality, but a meta-analysis and a measurement-error-corrected European cohort didn't. Red meat is also linked to stroke and breast cancer, and replacing it with fish, poultry, nuts, legumes or whole grains is linked to lower risk. Pooled case-control studies also link children's meat intake to slightly higher odds of childhood leukemia. Heme iron is linked to cardiovascular disease in a meta-analysis, though two of its pooled risk ratios were taken from the wrong rows of the original papers. A 2019 guideline that recommended carrying on as before rests on a causal inference that doesn't hold up, and on absolute risks calculated over a lifetime for cancer but only a decade for heart disease."
 tags:
   - "nutrition"

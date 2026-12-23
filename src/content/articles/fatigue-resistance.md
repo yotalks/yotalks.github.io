@@ -1,6 +1,7 @@
 ---
 title: "Fatigue resistance"
 area: "Exercise Science"
+subtopic: "Fatigue & Recovery"
 bottomLine: "Measures that include maximum strength overstate fatigue resistance; relative muscular endurance shows it improves mainly with light-load training. It comes from better tolerance of supraspinal fatigue, the repeated bout effect, and better hydrogen ion buffering, not from more capillaries."
 tags:
   - "fatigue"

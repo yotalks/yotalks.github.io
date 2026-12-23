@@ -1,6 +1,7 @@
 ---
 title: "Medicare and gender reassignment surgery"
 area: "Ethics & Society"
+subtopic: "Health Policy"
 bottomLine: "In 2016 Medicare chose not to set a national policy on gender reassignment surgery because it judged the evidence inconclusive for the Medicare population. That isn't a ban: regional contractors decide coverage case by case. The memo is from 2016, and more robust data has been published since then. → Gender-affirming care outcomes"
 tags:
   - "society"

@@ -1,6 +1,7 @@
 ---
 title: "Seed oils and lipid peroxidation"
 area: "Nutrition & Health"
+subtopic: "Seed Oils"
 bottomLine: "Polyunsaturated fats oxidize easily in isolation, which is the basis for claims that they're toxic. But in diet trials, high-PUFA diets didn't worsen markers of lipid peroxidation or oxidative DNA damage compared with low-PUFA diets, and trends favored them, so the mechanism doesn't pan out in humans."
 tags:
   - "nutrition"

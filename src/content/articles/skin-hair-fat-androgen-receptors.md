@@ -1,6 +1,7 @@
 ---
 title: "Skin, Hair, Fat Androgen Receptors"
 area: "Exercise Science"
+subtopic: "Anabolic Steroids (AAS)"
 bottomLine: "Exogenous AAS stimulate androgen receptor activity to produce unique effects in the skin, hair, and adipose tissue. Androgens exert very strong effects on skin androgen receptors, leading to increased sebum production and other changes that cause blocked hair follicles, which provides the ideal environment for bacterial overgrowth. This then provokes an immune response that includes inflammation, which we see as red, inflamed acne. A physician is the best place to start as there are different diagnoses (acne vulgaris and malassezia folliculitis). After that, there are solutions that can help. Androgens also exert strong effects on hair follicle androgen receptors, causing a reduction in hair size and shortening of hair cycle duration, which looks like hair loss. This can't be completely eliminated and only slowed. Also the exact AAS used affects what can be used as a treatment for slowing hair loss. And exogenous AAS can cause fat loss, but this can affect facial appearance and body shape."
 tags:
   - "supplements"

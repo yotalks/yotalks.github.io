@@ -1,6 +1,7 @@
 ---
 title: "B12 to livestock"
 area: "Nutrition & Health"
+subtopic: "Vegan & Plant-Based Diets"
 bottomLine: "Farm animals get B12 supplements too. About 30% of B12 sales go to animal feed, so needing a B12 supplement isn't unique to vegan diets."
 tags:
   - "nutrition"

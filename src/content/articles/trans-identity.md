@@ -1,6 +1,7 @@
 ---
 title: "Trans Identity"
 area: "Ethics & Society"
+subtopic: "Sex & Gender"
 bottomLine: "Trans debates mostly come down to how we define man and woman. On a definition based on weighted gamete-associated traits, a trans adult with enough of those traits is that gender. And being transgender isn't a mental illness in itself, because it's logically possible for a trans person not to have one."
 tags:
   - "society"

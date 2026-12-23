@@ -1,6 +1,7 @@
 ---
 title: "Billionaires and economic growth"
 area: "Ethics & Society"
+subtopic: "Society, Law & Economics"
 bottomLine: "Countries with more billionaires look better on almost every outcome, but the association disappears once GDP per capita is controlled for, because billionaire counts largely track how rich a country already is. Where billionaire wealth does predict growth, what matters is how it was acquired. Wealth held by politically connected billionaires is linked to slower growth, by about a third of the average growth rate per standard deviation, while politically unconnected wealth, income inequality and poverty show no significant effect. A separate literature finds the same split between inherited and self-made wealth. The direction of causation remains weakly identified throughout."
 tags:
   - "society"

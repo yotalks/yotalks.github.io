@@ -1,6 +1,7 @@
 ---
 title: "Quadriceps training"
 area: "Exercise Science"
+subtopic: "Programming & Muscle Groups"
 bottomLine: "The single-joint vasti are trained by any knee extension movement, like squats, leg extensions and leg presses. The two-joint rectus femoris barely works in squats and leg presses, so it needs its own exercises: leg extensions for its lower region, and hip flexion on a four-way hip machine for its upper region."
 tags:
   - "hypertrophy"

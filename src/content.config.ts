@@ -58,6 +58,7 @@ const articleCollection = defineCollection({
   schema: z.object({
     title: z.string(),
     area: areaSchema,
+    subtopic: z.string().optional(),
     bottomLine: z.string(),
     tags: z.array(z.string()).default([]),
     relatedArticles: z.array(z.string()).default([]),

@@ -1,6 +1,7 @@
 ---
 title: "Who GLP-1 drugs work for"
 area: "Nutrition & Health"
+subtopic: "Weight Loss & GLP-1s"
 bottomLine: "GLP-1 drugs cause weight loss in the groups usually considered hardest to treat: carriers of obesity genes, people with hypothalamic damage, people with schizophrenia on clozapine, women after menopause, older adults, people with PCOS and people on weight-gaining medications. Genes that make weight harder to lose by dieting barely change how much people lose on the drugs. What changes the result most is the drug and dose, time on treatment, sex and diabetes. Rare damaging GLP1R variants blunt the response to semaglutide but not to tirzepatide."
 tags:
   - "weight-loss"

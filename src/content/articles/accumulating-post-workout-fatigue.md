@@ -1,6 +1,7 @@
 ---
 title: "Accumulating post-workout fatigue"
 area: "Exercise Science"
+subtopic: "Fatigue & Recovery"
 bottomLine: "Post-workout fatigue accumulates over conventional strength training programs with too little recovery between workouts, but not over eccentric-only programs. After very damaging eccentric workouts, the inflammatory response causes enough CNS fatigue to block the easily damaged fast twitch fibers from being used again, which protects them. After conventional workouts that CNS fatigue is much smaller, so later workouts can still activate and damage those fibers. Accumulated fatigue then clears like a fatigue debt: whatever isn't recovered before the next workout gets added to the end of the recovery after it."
 tags:
   - "exercise"

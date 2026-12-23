@@ -1,6 +1,7 @@
 ---
 title: "Increasing motor unit recruitment"
 area: "Exercise Science"
+subtopic: "Strength & Performance"
 bottomLine: "Untrained people can't recruit all their high-threshold motor units, especially in large muscles. Recruitment improves once a movement is well coordinated and you can reach very high recruitment, which heavy or explosive efforts do better than light loads to failure."
 tags:
   - "neural"

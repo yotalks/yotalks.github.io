@@ -1,6 +1,7 @@
 ---
 title: "Protein timing"
 area: "Exercise Science"
+subtopic: "Protein & Supplements"
 bottomLine: "Eating protein soon after a workout seems to boost hypertrophy in unadjusted analyses, but that's because the timing groups usually ate more protein. Once total protein is accounted for, the effect disappears, so hitting the daily protein target matters far more than when it's eaten."
 tags:
   - "exercise"

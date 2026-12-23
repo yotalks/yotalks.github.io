@@ -1,6 +1,7 @@
 ---
 title: "Seed oils and cognitive decline"
 area: "Nutrition & Health"
+subtopic: "Seed Oils"
 bottomLine: "Linoleic acid, PUFA and vegetable fat aren't linked to higher risk of Alzheimer's disease, cognitive decline or dementia in prospective cohorts. The one study showing a non-significant rise didn't adjust for diet, and older data may reflect trans fat in seed oil products. Pooled across all outcomes, vegetable fat is linked to lower dementia risk, consistent with earlier meta-analyses."
 tags:
   - "nutrition"

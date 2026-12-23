@@ -1,6 +1,7 @@
 ---
 title: "Sticking points in powerlifting"
 area: "Exercise Science"
+subtopic: "Strength & Performance"
 bottomLine: "A sticking point is where bar force falls below gravity until bar speed hits zero, driven by long external moment arms or shifting internal ones. Fix it with technique practice, angle-specific isometrics, and building the muscles involved. In the squat, sticking points come from weak quads, a weak adductor magnus, or technique that lengthens external moment arms with the thighs parallel to the ground. In the bench press, they come from weak pecs, anterior delts or triceps, or technique that lengthens external moment arms near the chest. In the deadlift, they come from weak hip extensors or erector spinae, or technique that lengthens the hip extension moment arm off the floor."
 tags:
   - "performance"

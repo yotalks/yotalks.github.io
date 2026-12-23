@@ -1,6 +1,7 @@
 ---
 title: "Impaired muscle regrowth"
 area: "Exercise Science"
+subtopic: "Hypertrophy & Mechanisms"
 bottomLine: "Both inactivity and excessive muscle damage can leave extra collagen inside muscle that doesn't fully go away, adding mass without strength. Excess inflammation and oxidative stress, as in overreaching blocks, may drive it."
 tags:
   - "recovery"

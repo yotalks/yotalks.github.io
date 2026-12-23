@@ -1,6 +1,7 @@
 ---
 title: "Saturated Fat"
 area: "Nutrition & Health"
+subtopic: "Heart Health & Lipids"
 bottomLine: "Replacing saturated fat with polyunsaturated fat lowers LDL cholesterol in tightly controlled metabolic-ward experiments and reduces cardiovascular events across both large cohorts and multi-year randomized trials (~14–30% depending on substitution and duration). Replacing saturated fat with refined carbohydrates does not produce the same benefit."
 tags:
   - heart-health

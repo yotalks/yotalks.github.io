@@ -1,6 +1,7 @@
 ---
 title: "Stimulating reps and failure"
 area: "Exercise Science"
+subtopic: "Hypertrophy & Mechanisms"
 bottomLine: "Not every set to failure has the maximum number of stimulating reps. Failure comes when perceived effort hits its tolerable maximum, not when motor unit recruitment does. Breathlessness, burning and inflammation add to perceived effort without adding neural drive, so later sets, high-rep sets, short rests and techniques like drop sets, rest-pause, pre-exhaustion, supersets and giant sets reach failure with lower recruitment and fewer stimulating reps."
 tags:
   - "exercise"

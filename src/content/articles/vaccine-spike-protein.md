@@ -1,6 +1,7 @@
 ---
 title: "Vaccine spike protein"
 area: "Nutrition & Health"
+subtopic: "Medicine, Skin & Vaccines"
 bottomLine: "The spike protein from SARS-CoV-2 can damage blood vessel cells in lab and animal studies, but vaccine-made spike differs in ways that matter. Most COVID-19 vaccines lock it in a shape that binds ACE2 less, it stays anchored to cells near the injection site, and only tiny amounts reach the blood, about 60–70 pg/mL, briefly. Large randomized trials, which capture whatever harm the spike might do, found no excess of serious harm."
 tags:
   - "health"

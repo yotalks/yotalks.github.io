@@ -1,6 +1,7 @@
 ---
 title: "Coordination adaptations and training"
 area: "Exercise Science"
+subtopic: "Programming & Muscle Groups"
 bottomLine: "Coordination improves fast but is highly specific to the movement, velocity and contraction mode practiced, unlike gains in motor unit recruitment, which transfer broadly. Coordination improves most when you practice at task-like loads and speeds, without fatigue, with an external focus of attention, and with some autonomy. An external focus improves performance by raising coordination and lowering antagonist activation, but an internal focus on the muscle seems better for growing it."
 tags:
   - "neural"

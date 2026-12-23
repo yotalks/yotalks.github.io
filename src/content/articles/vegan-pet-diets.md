@@ -1,6 +1,7 @@
 ---
 title: "Vegan pet diets"
 area: "Nutrition & Health"
+subtopic: "Vegan & Plant-Based Diets"
 bottomLine: "Small studies of dogs and cats fed vegan diets for months to years found no clinical problems linked to the diet. Vegan dogs had blood levels of protein, iron and B12 similar to meat-fed dogs, and in one small trial meat-free racing huskies stayed as healthy as meat-fed ones. The main warning sign was low folate in vegan cats. Some commercial vegan foods fell short of recommended levels, so the diets need to be complete and supplemented, and urine acidity should be monitored."
 tags:
   - "nutrition"

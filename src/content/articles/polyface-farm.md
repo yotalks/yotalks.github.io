@@ -1,6 +1,7 @@
 ---
 title: "Polyface Farm"
 area: "Nutrition & Health"
+subtopic: "Food Systems & Organic"
 bottomLine: "Polyface is held up as natural farming, but its pigs eat bought-in corn and soy feed and spend much of their lives in small pens. Salatin himself says he uses a lot of grain."
 tags:
   - "nutrition"

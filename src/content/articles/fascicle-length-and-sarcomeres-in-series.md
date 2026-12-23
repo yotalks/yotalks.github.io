@@ -1,6 +1,7 @@
 ---
 title: "Fascicle length and sarcomeres in series"
 area: "Exercise Science"
+subtopic: "Hypertrophy & Mechanisms"
 bottomLine: "It's popular to argue that there's no strong relationship between number of sarcomeres in a muscle fiber and the length of the muscle fascicle in which the muscle fiber is located, but there is indeed evidence that sarcomeres in series is closely associated to muscle fascicle lengths"
 tags:
   - "hypertrophy"

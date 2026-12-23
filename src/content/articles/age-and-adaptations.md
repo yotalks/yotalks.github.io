@@ -1,6 +1,7 @@
 ---
 title: "Age and adaptations"
 area: "Exercise Science"
+subtopic: "Hypertrophy & Mechanisms"
 bottomLine: "Older adults gain muscle and fascicle length more slowly, most likely because they recover more slowly, but they keep the capacity to adapt and maintain muscle on the same small doses as young people. Tendon stiffness and fiber type changes look similar to young people's."
 tags:
   - "aging"

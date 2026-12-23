@@ -1,6 +1,7 @@
 ---
 title: "Life stress and recovery"
 area: "Exercise Science"
+subtopic: "Fatigue & Recovery"
 bottomLine: "Exercise itself isn't a stressor, but stress from life events still slows recovery from a strength training workout. The likely reason is that stress suppresses the immune system, which runs the inflammatory response that has to finish before muscle damage can be repaired. Wounds heal more slowly in stressed people too. Stress hormones also reduce motivation and coordination, and at drug doses glucocorticoids cut muscle protein synthesis, cause muscle loss and raise appetite."
 tags:
   - "exercise"

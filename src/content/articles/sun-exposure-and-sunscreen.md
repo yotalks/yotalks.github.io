@@ -1,6 +1,7 @@
 ---
 title: "Sun Exposure and Sunscreen"
 area: "Nutrition & Health"
+subtopic: "Medicine, Skin & Vaccines"
 bottomLine: "Daily broad-spectrum sunscreen (SPF 30+) is one of the highest-yield interventions for skin health: in the Nambour randomized trial it cut squamous cell carcinoma tumors by 39%, slowed visible skin aging by 24%, and reduced invasive melanoma—without increasing all-cause mortality over 21 years."
 tags:
   - dermatology

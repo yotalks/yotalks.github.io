@@ -1,6 +1,7 @@
 ---
 title: "Vegan diets and fractures"
 area: "Nutrition & Health"
+subtopic: "Vegan & Plant-Based Diets"
 bottomLine: "In EPIC-Oxford, UK vegans had about 2.3 times the risk of hip fracture of meat eaters and about 43% more fractures overall, after adjusting for BMI. That's about 15 more hip fractures per 1,000 people over 10 years. Fish eaters and vegetarians had a smaller rise in hip fractures only. These vegans ate little calcium and were lean, and the adjustments for both were probably too coarse to remove their effect, so the estimates may overstate what a diet with enough calcium and a healthy BMI would do. A later cohort found no excess risk in vegans who took both calcium and vitamin D. Vegans also have slightly lower bone density, by about the amount their lower body weight predicts, and the meta-analysis most often cited for fracture risk pooled estimates that were not adjusted for calcium."
 tags:
   - "vegan"

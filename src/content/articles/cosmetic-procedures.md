@@ -1,6 +1,7 @@
 ---
 title: "Cosmetic procedures"
 area: "Nutrition & Health"
+subtopic: "Medicine, Skin & Vaccines"
 bottomLine: "Systematic reviews and meta-analyses of pre- and postoperative studies consistently find improvements in quality of life, self-esteem, and body image after cosmetic surgery, though the underlying literature relies heavily on small, unblinded, self-reported pre–post studies (and in the main quality-of-life meta-analysis, 12 of 20 studies were breast reductions). In nationally representative US polling, 24% of adults report having had at least one cosmetic procedure when cosmetic dentistry is included, and 12% report two or more; a clinic-commissioned survey of US women focused on cosmetic dermatology puts prevalence at 21%, led by neuromodulators (Botox), chemical peels, and microneedling."
 tags:
   - "health"

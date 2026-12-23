@@ -1,6 +1,7 @@
 ---
 title: "Gender identity development"
 area: "Ethics & Society"
+subtopic: "Sex & Gender"
 bottomLine: "Children develop a sense of their gender in stages, and most have a stable gender identity by about age 4. The David Reimer case, where a boy raised as a girl never identified as one, is often cited as evidence that gender identity isn't simply taught."
 tags:
   - "society"

@@ -1,6 +1,7 @@
 ---
 title: "Soy"
 area: "Nutrition & Health"
+subtopic: "Vegan & Plant-Based Diets"
 bottomLine: "Soy doesn't change testosterone or estrogen in men: two meta-analyses of clinical trials, the latest covering 41 studies, found no effect at any dose or duration. In premenopausal women it doesn't change estrogen either, and its small effects on FSH, LH and cycle length aren't clinically meaningful. Soy is linked to lower risk of prostate, lung and gastrointestinal cancer, and isn't linked to mortality either way. Several of these meta-analyses have soy industry ties."
 tags:
   - "nutrition"

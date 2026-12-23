@@ -1,6 +1,7 @@
 ---
 title: "Seed oils, arthritis and lupus"
 area: "Nutrition & Health"
+subtopic: "Seed Oils"
 bottomLine: "Seed oils are claimed to cause rheumatoid arthritis (RA) and lupus (SLE), but the evidence doesn't support it. In RA, a high omega-6 to omega-3 ratio is linked to more pain, but that tracks low omega-3, not high omega-6. Trials of oils rich in linoleic acid found no harm and sometimes small benefits. The lupus data are small and mostly cross-sectional, and point to antioxidants and omega-3 more than to linoleic acid. Mendelian randomization links genetically higher linoleic acid to lower risk of both diseases."
 tags:
   - "nutrition"

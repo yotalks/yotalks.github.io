@@ -1,6 +1,7 @@
 ---
 title: "HDL"
 area: "Nutrition & Health"
+subtopic: "Heart Health & Lipids"
 bottomLine: "HDL's link to lower heart disease comes from observational studies like Framingham. In Mendelian randomization the link disappears and risk tracks ApoB instead, so HDL itself likely plays little causal role in causing or preventing heart disease."
 tags:
   - "nutrition"

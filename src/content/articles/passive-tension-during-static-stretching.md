@@ -1,6 +1,7 @@
 ---
 title: "Passive tension during static stretching"
 area: "Exercise Science"
+subtopic: "Hypertrophy & Mechanisms"
 bottomLine: "Passive resistance to stretch doesn't rise evenly across the range of motion. It stays low through the first two-thirds and then climbs sharply near end range, which rules out a single elastic structure. The tension comes from inside the sarcomere rather than the surrounding collagen, and titin's two-part structure explains the shape: the compliant Ig segment takes up the early stretch, then the stiff PEVK segment loads at long lengths."
 tags:
   - "exercise"

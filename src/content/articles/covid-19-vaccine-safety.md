@@ -1,6 +1,7 @@
 ---
 title: "COVID-19 vaccine safety"
 area: "Nutrition & Health"
+subtopic: "Medicine, Skin & Vaccines"
 bottomLine: "Claims that COVID-19 vaccines caused a wave of deaths don't fit the data. US excess deaths were rising for months before vaccination began and fell as it spread, VAERS accepts unverified reports, and apparent spikes in \"ill-defined\" deaths are a reporting lag that happens every year. Vaccines can cause rare myocarditis, but so can COVID-19, and early studies found no effect on ovarian function or IVF outcomes."
 tags:
   - "health"

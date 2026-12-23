@@ -1,6 +1,7 @@
 ---
 title: "Endothelial function"
 area: "Nutrition & Health"
+subtopic: "Heart Health & Lipids"
 bottomLine: "Endothelial function is how well blood vessels widen, usually measured as flow-mediated dilation in the arm. A single high-fat meal lowers it for at least 4 hours, by about 1 percentage point on average. Low values predict heart disease, but several treatments that improve it failed to prevent heart disease in randomized trials, so it can't stand in for hard outcomes. A temporary drop after a meal shows a real change in the vessel, not that the meal causes heart disease."
 tags:
   - "nutrition"

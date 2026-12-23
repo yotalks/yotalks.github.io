@@ -1,6 +1,7 @@
 ---
 title: "Seed oils and macular degeneration"
 area: "Nutrition & Health"
+subtopic: "Seed Oils"
 bottomLine: "The idea that seed oils cause age-related macular degeneration (AMD) rests on ecological data. Prospective cohorts are mixed and mostly null, especially the best-adjusted ones, where linoleic acid looks like a marker of diets low in omega-3 and carotenoids. Mendelian randomization links genetically higher plasma linoleic acid to lower AMD risk."
 tags:
   - "nutrition"

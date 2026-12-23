@@ -1,6 +1,7 @@
 ---
 title: "Auschwitz gas chambers"
 area: "Ethics & Society"
+subtopic: "Society, Law & Economics"
 bottomLine: "Chemical tests of the Auschwitz gas chamber ruins, including tests by people trying to disprove the gassings, find more cyanide there than in comparison rooms. The Kraków forensic institute found cyanide in all five crematoria and none in living quarters. Delousing chambers have far more because killing lice takes much higher concentrations for much longer than killing people. The crematoria alone could have burned roughly 0.9–1.1 million bodies, before counting open-air burning pits, and a body's fat and protein release several times the energy needed to boil off its water."
 tags:
   - "society"

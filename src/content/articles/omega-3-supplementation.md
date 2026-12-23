@@ -1,6 +1,7 @@
 ---
 title: "Omega-3 supplementation"
 area: "Nutrition & Health"
+subtopic: "Heart Health & Lipids"
 bottomLine: "For heart disease, the evidence on omega-3 supplements is mixed. The largest meta-analysis found small reductions of about 3–8% in heart attack, coronary heart disease and cardiovascular death, but most other meta-analyses, including Cochrane's, found little or no effect on mortality or cardiovascular events, and larger, longer trials tend to show smaller benefits. Stroke risk doesn't change. In pregnancy, the largest trial found DHA didn't reduce postpartum depression or improve children's cognition, but it cut early preterm births and low birth weight. Vegans have low blood EPA and DHA, but similar to omnivores who eat little fish, and a small dose of algal oil raises it."
 tags:
   - "nutrition"

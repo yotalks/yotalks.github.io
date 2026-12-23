@@ -1,6 +1,7 @@
 ---
 title: "ATP does not deplete during exercise"
 area: "Exercise Science"
+subtopic: "Fatigue & Recovery"
 bottomLine: "ATP stays stable during aerobic, anaerobic and strength exercise. Fatigue mechanisms slow ATP use before it can run out, so performance drops come from fatigue (largely in the CNS), not from running out of energy."
 tags:
   - "fatigue"

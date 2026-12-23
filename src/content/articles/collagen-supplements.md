@@ -1,6 +1,7 @@
 ---
 title: "Collagen Supplements"
 area: "Nutrition & Health"
+subtopic: "Medicine, Skin & Vaccines"
 bottomLine: "Evidence that oral collagen supplements improve everyday skin aging is very weak: skin trials compare collagen against protein-free placebos (so effects cannot be separated from simply eating more protein), and re-analysis correcting serious errors in the main meta-analyses found no evidence of benefit. Large severe burns are the exception."
 tags:
   - dermatology

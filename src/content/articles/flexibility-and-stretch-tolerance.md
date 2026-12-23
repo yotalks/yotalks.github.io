@@ -1,6 +1,7 @@
 ---
 title: "Flexibility and stretch tolerance"
 area: "Exercise Science"
+subtopic: "Hypertrophy & Mechanisms"
 bottomLine: "Static stretching increases joint range of motion primarily by raising stretch (pain) tolerance rather than changing muscle mechanical extensibility. Passive resistive torque rises at the new end range, pain-inhibiting interventions like cold pressor tests and exercise-induced hypoalgesia raise ROM immediately, regular stretching lowers pain sensitivity, and flexibility gains plateau at small doses (~4 minutes per session and ~10 minutes per week)."
 tags:
   - "exercise"

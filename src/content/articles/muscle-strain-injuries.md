@@ -1,6 +1,7 @@
 ---
 title: "Muscle strain injuries"
 area: "Exercise Science"
+subtopic: "Hypertrophy & Mechanisms"
 bottomLine: "Animal experiments suggest that partial strains lower the length at which muscle tears. The proposed explanation for strains during normal movement is that smaller injuries accumulate without enough recovery. The practical takeaway is to manage stretched-position training volume, with warming up and rest between sets as additional precautions."
 tags:
   - "recovery"

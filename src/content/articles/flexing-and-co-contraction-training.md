@@ -1,6 +1,7 @@
 ---
 title: "Flexing and co-contraction training"
 area: "Exercise Science"
+subtopic: "Hypertrophy & Mechanisms"
 bottomLine: "Flexing is a co-contraction: the muscles on both sides of a joint contract against each other, so both work isometrically. Isometric contractions give activated fibers high mechanical tension, so all flexing needs to build muscle is enough activation. Maximal co-contraction reaches about half to three quarters of maximum activation, more in experienced bodybuilders. In trials, 12 weeks of maximal elbow co-contractions grew the biceps and triceps by about 4%, and maximal contractions with no load grew muscle about as much as lifting with weights. It's a usable option when there's no equipment, such as when travelling."
 tags:
   - "hypertrophy"

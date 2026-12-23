@@ -1,6 +1,7 @@
 ---
 title: "Protein Distribution"
 area: "Exercise Science"
+subtopic: "Protein & Supplements"
 bottomLine: "Spreading protein evenly across meals, around 20–30 g or 0.5 g/kg each, raises muscle protein synthesis more than skewing it toward one large meal, and may slightly improve hypertrophy. But distribution isn't limiting: hitting the daily protein target matters most. About 0.4 g/kg per meal across at least four meals reaches 1.6 g/kg a day."
 tags:
   - "exercise"

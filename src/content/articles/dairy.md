@@ -1,6 +1,7 @@
 ---
 title: "Dairy"
 area: "Nutrition & Health"
+subtopic: "Diet & Disease"
 bottomLine: "In cohort studies, more dairy is linked to slightly higher prostate cancer risk, apparently not because of its calcium or fat, and most meta-analyses of total dairy agree once each publication is counted once. Dairy looks mildly anti-inflammatory in trials, so inflammation probably isn't the reason. In young children, drinking a lot of cow's milk is linked to iron deficiency, and infants given cow's milk instead of follow-on formula had nearly 4 times the risk of iron deficiency anemia. Genetic data show milk doesn't lower the risk of diabetes or obesity. Cheese made with vegetable oil instead of milk fat lowers LDL cholesterol. Cohort studies find no link between full-fat dairy and heart disease, but they don't control what the dairy replaces; the few trials that do show whole milk raising LDL against skim. An ethics analysis argues milk causes more animal suffering and more cattle deaths per calorie than beef."
 tags:
   - "nutrition"

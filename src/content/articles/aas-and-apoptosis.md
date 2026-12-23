@@ -1,6 +1,7 @@
 ---
 title: "AAS and apoptosis"
 area: "Exercise Science"
+subtopic: "Anabolic Steroids (AAS)"
 bottomLine: "AAS cause apoptosis (and other cell death mechanisms). This is important because cell death presents a risk of permanently losing organ tissue, especially when the cells of that organ are permanently differentiated and can't be regenerated (For the heart, brain, and part of the kidney). Signs of apoptosis are also not found in most blood panels."
 tags:
   - "supplements"

@@ -1,6 +1,7 @@
 ---
 title: "Calcium ion-related fatigue"
 area: "Exercise Science"
+subtopic: "Fatigue & Recovery"
 bottomLine: "Peripheral fatigue caused by calcium ions accumulating inside muscle fibers. It covers excitation-contraction coupling failure (ECCF), reduced myofibrillar calcium sensitivity, and muscle damage. In these notes it underlies post-workout fatigue, the repeated b"
 tags:
   - "fatigue"

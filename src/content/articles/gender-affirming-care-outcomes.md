@@ -1,6 +1,7 @@
 ---
 title: "Gender-affirming care outcomes"
 area: "Ethics & Society"
+subtopic: "Sex & Gender"
 bottomLine: "Newer and larger studies than the 2016 Medicare memo link gender-affirming surgery to less psychological distress and suicidal ideation, but they're observational, and the main Swedish registry study had to walk back its surgery claim after reanalysis. Quality-of-life meta-analyses are weak partly because they pool outcomes surgery isn't meant to change. For puberty blockers, high persistence rates may reflect who gets blockers (the most severe cases) rather than the blockers themselves, and the animal data on memory comes from sheep."
 tags:
   - "society"

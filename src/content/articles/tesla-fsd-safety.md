@@ -1,6 +1,7 @@
 ---
 title: "Tesla FSD safety"
 area: "Ethics & Society"
+subtopic: "Society, Law & Economics"
 bottomLine: "By Tesla's own figures, cars on FSD (Supervised) have about one major collision per 6 million miles, against about 660,000 miles for the US average and 2 million for Teslas driven manually with active safety features. Independent tallies have confirmed only a handful of deaths during FSD use over more than 10 billion miles, far below the US rate of about 11 deaths per billion miles. Those comparisons are disputed, because the data are self-reported, count only airbag-level crashes, and FSD tends to be used on easier miles. Even so, a commuter choosing between the subway and an FSD car should compare the total risk of each option, not crime on one side against all crashes on the other."
 tags:
   - "society"

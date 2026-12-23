@@ -1,6 +1,7 @@
 ---
 title: "Seed oils and cancer"
 area: "Nutrition & Health"
+subtopic: "Seed Oils"
 bottomLine: "The cancer concern comes from a post-hoc analysis of one trial (LAVAT), where the excess disappears among people who stuck to the diet and tracks smoking. Across trials the effect is null, and tissue linoleic acid and Mendelian randomization point to lower cancer and skin cancer risk."
 tags:
   - "nutrition"

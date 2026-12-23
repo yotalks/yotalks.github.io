@@ -1,6 +1,7 @@
 ---
 title: "COVID-19 early treatments"
 area: "Nutrition & Health"
+subtopic: "Medicine, Skin & Vaccines"
 bottomLine: "Pooled \"early treatment\" analyses from sites like c19early.com combine trials with observational studies and different outcomes, so their large effects can't be taken at face value. Fluvoxamine had the most promising evidence: a small trial was positive, the large TOGETHER trial found fewer emergency visits and hospitalizations, but the COVID-OUT trial found no benefit. The proxalutamide trials had serious problems with blinding, outcomes and unpublished data. Hydroxychloroquine didn't lower deaths in hospitalized patients in the large RECOVERY trial."
 tags:
   - "health"

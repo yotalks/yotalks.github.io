@@ -1,6 +1,7 @@
 ---
 title: "COVID-19 lockdowns"
 area: "Nutrition & Health"
+subtopic: "Medicine, Skin & Vaccines"
 bottomLine: "Early COVID-19 lockdowns weren't meant to eliminate the virus. They were meant to slow its spread so hospitals didn't run out of capacity, buying time until immunity, treatments or vaccines arrived. During the Great Depression, US mortality fell rather than rose. Official COVID-19 death counts in spring 2020 undercounted deaths, so incomplete testing didn't only inflate the fatality rate."
 tags:
   - "health"

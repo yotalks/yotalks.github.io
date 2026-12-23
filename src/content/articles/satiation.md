@@ -1,6 +1,7 @@
 ---
 title: "Satiation"
 area: "Nutrition & Health"
+subtopic: "Weight Loss & GLP-1s"
 bottomLine: "Fullness depends on stomach distention and slow gastric emptying: whole, moisture-rich, fibrous, viscous and high-protein foods beat liquids and dried foods."
 tags:
   - "nutrition"

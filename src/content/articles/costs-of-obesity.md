@@ -1,6 +1,7 @@
 ---
 title: "Costs of obesity"
 area: "Ethics & Society"
+subtopic: "Health Policy"
 bottomLine: "Obesity is expensive, and not only in medical bills. Among US employees, those with class III obesity cost about $17,000 more a year than the comparison group once absence, disability and reduced productivity are counted. National estimates run from about $170–260 billion a year in medical costs to $1.7 trillion when overweight and lost productivity are included. High costs don't mean treatment pays for itself, though: at the net prices studied, GLP-1 drugs cost far more than they save. They can still be worth buying for the health they produce."
 tags:
   - "health-policy"

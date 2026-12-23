@@ -1,6 +1,7 @@
 ---
 title: "Fiber type shifts"
 area: "Exercise Science"
+subtopic: "Strength & Performance"
 bottomLine: "Fiber type shifts are driven by how long calcium ions stay inside a fiber. Long, sustained activation, as in aerobic exercise, shifts fibers toward slower, more oxidative types such as IIX to IIA, and they shift back when that exercise stops. Strength training mainly causes shifts when sets go to or near failure, which is why athletes who need fast fibers often stop sets short."
 tags:
   - "exercise"

@@ -1,6 +1,7 @@
 ---
 title: "Hunter-gatherer diets"
 area: "Nutrition & Health"
+subtopic: "Diet & Disease"
 bottomLine: "Hunter-gatherers don't show that an ancestral diet is best. The Hadza weren't mostly meat eaters, and elderly survivors look healthy partly because close to half of children never reached adulthood. Having evolved eating a food also doesn't mean it can't harm long-term health. People who survived childhood could reach about 72, but Americans die later on the same measure."
 tags:
   - "nutrition"

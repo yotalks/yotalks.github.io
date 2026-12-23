@@ -1,6 +1,7 @@
 ---
 title: "Hair loss"
 area: "Nutrition & Health"
+subtopic: "Medicine, Skin & Vaccines"
 bottomLine: "Finasteride slows male pattern hair loss and regrows some hair, and its sexual side effects affected under 4% of men in trials, versus 2% on placebo, mostly resolving. Oral 5-alpha reductase inhibitors work better than oral minoxidil, which has fewer side effects. On steroids, 5-alpha reductase inhibitors only matter for steroids that convert to something stronger, and with nandrolone they could make things worse. Creatine doesn't seem to cause hair loss."
 tags:
   - "health"

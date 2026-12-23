@@ -1,6 +1,7 @@
 ---
 title: "Fiber-specific muscle growth"
 area: "Exercise Science"
+subtopic: "Hypertrophy & Mechanisms"
 bottomLine: "Muscles grow by individual fibers getting thicker (hypertrophy) and longer (sarcomerogenesis), and each fiber responds only to the stimulus it senses itself. Fibers that are activated and produce high active tension thicken, and fibers whose sarcomeres are stretched far enough lengthen. So growth is fiber-specific, which is why it's uneven across a muscle's regions."
 tags:
   - "exercise"

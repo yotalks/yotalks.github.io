@@ -1,6 +1,7 @@
 ---
 title: "Static stretching and muscle growth"
 area: "Exercise Science"
+subtopic: "Hypertrophy & Mechanisms"
 bottomLine: "Static stretching is known to cause muscle growth in animal models for a very long time and more recently we have found it to be the case in humans too."
 tags:
   - "hypertrophy"

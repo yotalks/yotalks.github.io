@@ -1,6 +1,7 @@
 ---
 title: "Sprint speed"
 area: "Exercise Science"
+subtopic: "Strength & Performance"
 bottomLine: "Sprint speed depends on repeatedly producing horizontal impulse during ground contact. This note explains the hip-led sequences for propulsion and leg repositioning, then argues for combining hip strength work, eccentric knee-muscle training, calf plyometrics and sprinting."
 tags:
   - "performance"

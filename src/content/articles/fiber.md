@@ -1,6 +1,7 @@
 ---
 title: "Fiber"
 area: "Nutrition & Health"
+subtopic: "Weight Loss & GLP-1s"
 bottomLine: "More fiber means lower heart disease risk, with benefits continuing past 60 g/day. Fiber improves constipation and stool frequency, lowers LDL-C and ApoB (more so for viscous fibers like oat β-glucan), improves blood sugar control, and slows stomach emptying, which keeps you full, may modestly aid weight loss; gut bacteria also turn it into short-chain fatty acids that may reduce inflammation. The study claiming zero fiber cures constipation used a narrow population and didn't measure intake."
 tags:
   - "nutrition"

@@ -1,6 +1,7 @@
 ---
 title: "Evolution"
 area: "Nutrition & Health"
+subtopic: "Diet & Disease"
 bottomLine: "Evolution optimizes reproduction, not long-term health, and antagonistic pleiotropy means ancestral adaptations can harm us later in life. So when novel and ancestral foods perform equally in the short term, the novel food is the better long-term bet."
 tags:
   - "nutrition"

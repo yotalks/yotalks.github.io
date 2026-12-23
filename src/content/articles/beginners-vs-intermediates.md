@@ -1,6 +1,7 @@
 ---
 title: "Beginners vs intermediates"
 area: "Exercise Science"
+subtopic: "Programming & Muscle Groups"
 bottomLine: "Beginners (under 6 months of training) get lots of stretch-mediated hypertrophy, can grow while training further from failure and with more fatigue, rarely plateau, and suffer less damage from the same workout. Intermediates (6 months to 2 years) get little stretch-mediated growth, need to train closer to failure while avoiding unnecessary fatigue, need a sound progression model, and recruit more fast fibers, so they're more prone to damage. As beginners become intermediates, they should do fewer stretched-position exercises, train closer to failure, progress gradually and use somewhat less volume with heavier loads."
 tags:
   - "exercise"

@@ -1,6 +1,7 @@
 ---
 title: "Protein and testosterone"
 area: "Exercise Science"
+subtopic: "Protein & Supplements"
 bottomLine: "Protein intakes people normally eat, up to about 3.4 g/kg/day, don't consistently lower testosterone. Very high intakes above that do lower total testosterone, but binding proteins fall too, so free testosterone may change less. Energy balance matters more: a large calorie deficit lowers testosterone whether protein is high or not, and extreme weight cutting can push it below the normal range."
 tags:
   - "exercise"

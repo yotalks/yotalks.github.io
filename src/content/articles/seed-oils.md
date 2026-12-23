@@ -1,6 +1,7 @@
 ---
 title: "Seed Oils"
 area: "Nutrition & Health"
+subtopic: "Seed Oils"
 bottomLine: "Human outcome evidence does not support claims that seed oils cause chronic disease. Replacing saturated fat with polyunsaturated seed oils lowers heart disease risk, and evidence across diabetes, fatty liver, cancer, inflammation, and cognitive decline ranges from neutral to protective."
 tags:
   - heart-health

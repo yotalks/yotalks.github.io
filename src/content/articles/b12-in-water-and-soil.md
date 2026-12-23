@@ -1,6 +1,7 @@
 ---
 title: "B12 in water and soil"
 area: "Nutrition & Health"
+subtopic: "Vegan & Plant-Based Diets"
 bottomLine: "Natural water and soil aren't realistic sources of B12. Lakes and seas mostly have a few nanograms per liter, so meeting the 2.4 µg RDA would take hundreds of liters a day. The only water close to drinkable amounts was a managed New York pond during its annual Euglena bloom, and most of its readings were still far too low, with every reading after January at a quarter of the peak or less. Soil has far more B12 by weight, but you'd need to eat tens of grams a day at the very least. B12 rises in water around algal blooms, which is the water you'd least want to drink, and B12 in blue-green algae and marine mud is often an inactive form."
 tags:
   - "nutrition"

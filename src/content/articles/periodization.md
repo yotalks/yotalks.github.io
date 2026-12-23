@@ -1,6 +1,7 @@
 ---
 title: "Periodization"
 area: "Exercise Science"
+subtopic: "Programming & Muscle Groups"
 bottomLine: "There's little rationale for overhauling a training program every few weeks. Most training variables don't change where muscle grows, swapping exercises risks losing size in regions the new exercises don't cover, and changing a workout only changes how much fatigue it causes, not what kind. Periodization is useful for rotating biomechanically similar exercises to spare the joints, and for novelty that keeps motivation, and so effort, high."
 tags:
   - "exercise"

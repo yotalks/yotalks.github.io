@@ -1,6 +1,7 @@
 ---
 title: "Fish and health"
 area: "Nutrition & Health"
+subtopic: "Vegan & Plant-Based Diets"
 bottomLine: "Eating fish looks healthy, but how healthy may depend on how contaminated it is. Older cohorts found neutral or mixed results for fish, while newer ones mostly find benefits, as levels of mercury and dioxins in fish have fallen. Pesco-vegetarians had the lowest mortality in the Adventist Health Study 2, and that gap with vegans isn't explained by B12, omega-3s or vitamin D, since trials of those don't lower heart disease."
 tags:
   - "nutrition"

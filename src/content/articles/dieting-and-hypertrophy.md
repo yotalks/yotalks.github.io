@@ -1,6 +1,7 @@
 ---
 title: "Dieting and hypertrophy"
 area: "Exercise Science"
+subtopic: "Hypertrophy & Mechanisms"
 bottomLine: "Dieting lowers background muscle protein synthesis and muscle glycogen. Larger and longer deficits are more likely to be treated as a stressor, which also raises protein breakdown and makes dietary protein less effective. Together these speed atrophy between workouts, slow recovery and weaken each workout's stimulus. In a meta-analysis, a deficit of about 500 kcal a day was enough to prevent lean mass gains, though strength gains were unaffected."
 tags:
   - "exercise"

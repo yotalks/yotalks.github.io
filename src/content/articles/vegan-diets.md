@@ -1,6 +1,7 @@
 ---
 title: "Vegan Diets"
 area: "Nutrition & Health"
+subtopic: "Vegan & Plant-Based Diets"
 bottomLine: "Well-planned vegan diets cover nutrient requirements cleanly: B12, iodine, calcium, and vitamin D via supplementation or fortified foods, vitamin A easily from dietary beta-carotene, and protein at levels matching omnivores for hypertrophy. Claims that '84% quit' or '92% are B12 deficient' misread the underlying studies."
 tags:
   - veganism

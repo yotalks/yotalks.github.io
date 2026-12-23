@@ -1,6 +1,7 @@
 ---
 title: "ICE and immigration enforcement"
 area: "Ethics & Society"
+subtopic: "Society, Law & Economics"
 bottomLine: "Abolishing ICE is a position held on the progressive wing of the Democratic Party, not the center. About 14 million unauthorized immigrants lived in the US in 2023. In January 2026 an ICE officer shot and killed a driver in Minneapolis, and DHS's account conflicts with bystander video. A July 2026 lawsuit alleges ICE shared Iranian asylum seekers' confidential information with Iran while deporting them, which DHS denies. Federal Medicaid only pays for emergency care for undocumented immigrants, and California had to refund $52.7 million it claimed improperly."
 tags:
   - "society"

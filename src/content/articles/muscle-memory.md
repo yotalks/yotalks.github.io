@@ -1,6 +1,7 @@
 ---
 title: "Muscle memory"
 area: "Exercise Science"
+subtopic: "Hypertrophy & Mechanisms"
 bottomLine: "Regaining lost muscle is faster than building it the first time. Two mechanisms are proposed: the ability to recruit high-threshold motor units, which isn't lost during detraining, and retained myonuclei. A third, epigenetic changes, is still being studied. Muscle growth may be about twice as fast the second time, more than better recruitment alone could explain, but a human trial found a previously trained leg didn't regrow faster than an untrained one."
 tags:
   - "exercise"

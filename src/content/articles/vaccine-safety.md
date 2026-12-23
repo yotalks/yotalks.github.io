@@ -1,6 +1,7 @@
 ---
 title: "Vaccine safety"
 area: "Nutrition & Health"
+subtopic: "Medicine, Skin & Vaccines"
 bottomLine: "The common vaccine safety fears don't hold up. Infants get far more aluminum from breast milk or formula than from vaccines, and thimerosal (ethylmercury) clears quickly. Today's whole childhood schedule has fewer immune components than the single smallpox vaccine did, and more vaccines aren't linked to more infections. Large studies find no link to autism, type 1 diabetes, multiple sclerosis or autoimmune disease. The real but rare risks include anaphylaxis (about 1 per million doses) and a possible small rise in Guillain-Barré syndrome after flu vaccines, which is smaller than the risk from flu itself."
 tags:
   - "health"

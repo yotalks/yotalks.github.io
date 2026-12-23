@@ -1,6 +1,7 @@
 ---
 title: "Detraining sarcomerogenesis"
 area: "Exercise Science"
+subtopic: "Hypertrophy & Mechanisms"
 bottomLine: "Sarcomeres are added when stretched fibers feel passive tension and are lost when that stretch stops, about twice as fast as hypertrophy is lost. In humans, shifts in the angle of peak torque show the same pattern: short-length isometric or partial-range training moves peak torque to shorter muscle lengths, consistent with losing sarcomeres."
 tags:
   - "detraining"

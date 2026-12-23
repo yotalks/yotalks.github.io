@@ -1,6 +1,7 @@
 ---
 title: "Recovery between workouts"
 area: "Exercise Science"
+subtopic: "Fatigue & Recovery"
 bottomLine: "Recovery depends on the workout, the lifter and the performance we're trying to recover. Sets taken to failure and lighter-load, higher-repetition work can take longer to recover from than heavier work stopped short of failure. Maximal force, repeated-work capacity and jump performance can return at different times, so we need to match workout spacing to the demands of the next session."
 tags:
   - "recovery"

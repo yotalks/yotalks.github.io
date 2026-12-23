@@ -1,6 +1,7 @@
 ---
 title: "Sarcomerogenesis"
 area: "Exercise Science"
+subtopic: "Hypertrophy & Mechanisms"
 bottomLine: "Sarcomerogenesis is the addition of sarcomeres in series, which lengthens muscle fibers. It's driven by passive tension from stretched sarcomeres (sarcomere length, not muscle length), can happen within days in animals, and also occurs in humans with eccentric training. It's separate from hypertrophy: it needs its own protein synthesis and satellite cells, can happen while fibers atrophy, and is lost within about two weeks once the stimulus stops."
 tags:
   - "hypertrophy"

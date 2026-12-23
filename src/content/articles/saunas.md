@@ -1,6 +1,7 @@
 ---
 title: "Saunas"
 area: "Nutrition & Health"
+subtopic: "Medicine, Skin & Vaccines"
 bottomLine: "Regular Finnish sauna use over 3 months impaired sperm count, motility, DNA packaging, and mitochondrial function in healthy men without changing sex hormones, with full recovery 6 months after stopping."
 tags:
   - "health"

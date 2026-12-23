@@ -1,6 +1,7 @@
 ---
 title: "Pectoralis major training"
 area: "Exercise Science"
+subtopic: "Programming & Muscle Groups"
 bottomLine: "The pecs have three regions with different leverage. The upper (clavicular) region is best trained with narrow-grip presses on a slight incline, up to 30°. The middle (sternal) and lower (costal) regions are best trained with wide-grip presses, flys or pec decks."
 tags:
   - "hypertrophy"

@@ -1,6 +1,7 @@
 ---
 title: "Intermittent fasting"
 area: "Nutrition & Health"
+subtopic: "Weight Loss & GLP-1s"
 bottomLine: "Intermittent fasting doesn't beat ordinary dieting for weight loss, and it may cost more lean mass."
 tags:
   - "nutrition"

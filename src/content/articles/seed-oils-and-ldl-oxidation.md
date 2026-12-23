@@ -1,6 +1,7 @@
 ---
 title: "Seed oils and LDL oxidation"
 area: "Nutrition & Health"
+subtopic: "Seed Oils"
 bottomLine: "Linoleic acid makes LDL slightly easier to oxidize in lab tests, but antioxidants and overall diet matter far more, and lab lag-time tests may not reflect the body. Oxidized LDL doesn't predict heart disease once ApoB is accounted for, and higher tissue linoleic acid is linked to less heart disease, not more."
 tags:
   - "nutrition"

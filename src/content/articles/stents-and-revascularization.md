@@ -1,6 +1,7 @@
 ---
 title: "Stents and revascularization"
 area: "Nutrition & Health"
+subtopic: "Heart Health & Lipids"
 bottomLine: "In stable heart disease, routine revascularization doesn't lower deaths, but it does reduce spontaneous heart attacks and angina, at the cost of more heart attacks during the procedure. In trials from the stent era, total heart attacks were slightly lower (RR 0.89). Saying stents don't work also misses where most of them go: about 80% of PCIs in the US are for acute coronary syndromes, and in acute coronary syndromes invasive treatment does lower deaths."
 tags:
   - "heart-health"

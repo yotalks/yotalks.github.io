@@ -1,6 +1,7 @@
 ---
 title: "Definitions of Life"
 area: "Ethics & Society"
+subtopic: "Abortion & Reproduction"
 bottomLine: "There's no agreed definition of life. Proposals like 'self-reproduction with variations' work as research tools rather than firm boundaries."
 tags:
   - "ethics"

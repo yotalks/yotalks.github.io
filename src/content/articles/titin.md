@@ -1,6 +1,7 @@
 ---
 title: "Titin"
 area: "Exercise Science"
+subtopic: "Hypertrophy & Mechanisms"
 bottomLine: "Titin is a molecule that runs longitudinally down the length of individual muscle fibers. Titin produces passive MT when muscle fibers are stretched. Understanding how titin acts in different situations is needed to know how sarcomerogenesis works and understanding SMH."
 tags:
   - "hypertrophy"

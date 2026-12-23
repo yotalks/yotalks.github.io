@@ -1,6 +1,7 @@
 ---
 title: "Plant vs animal protein"
 area: "Exercise Science"
+subtopic: "Protein & Supplements"
 bottomLine: "Animal protein can raise muscle protein synthesis more than plant protein at a single moderate meal, but that's a short-term marker. When total protein is high, around 1.6 g/kg a day, vegans and omnivores gain the same muscle and strength, and soy builds muscle as well as whey. Plant proteins are only a few percent less digestible than animal proteins, and some, like corn, have more leucine than whey."
 tags:
   - "exercise"

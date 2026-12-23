@@ -1,6 +1,7 @@
 ---
 title: "Endocrine dysfunction"
 area: "Exercise Science"
+subtopic: "Anabolic Steroids (AAS)"
 bottomLine: "Exogenous AAS elevate free testosterone relative to existing endogenous baseline levels. The hypothalamus and anterior pituitary gland read the elevation as excess above their set-point and decrease production of LH to reduce the output of endogenous testosterone in the testes. This reduces testicular volume and sperm count. The hypothalamus and anterior pituitary gland can only reduce LH to zero, it can't go negative. Since maintenance of the prior set-point is the objective, LH is reduced to near zero whenever the amount of androgens arriving exogenously matches the rate that the testes previously produced it. So, even at TRT doses of AAS, it suppresses LH to minimal levels and subsequently reduces testicular volume and sperm count to the same extent as higher doses of AAS."
 tags:
   - "supplements"

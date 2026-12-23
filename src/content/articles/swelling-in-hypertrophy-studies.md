@@ -1,6 +1,7 @@
 ---
 title: "Swelling in Hypertrophy Studies"
 area: "Exercise Science"
+subtopic: "Hypertrophy & Mechanisms"
 bottomLine: "Muscle-damaging workouts cause delayed fluid swelling lasting days, and standard imaging (ultrasound and MRI) cannot distinguish that swelling from true muscle growth. One strenuous leg session raised quadriceps CSA by 16% two days later—larger than most 6–8 week training studies record—so measuring size soon after the last workout can bias comparisons in favor of more damaging protocols."
 tags:
   - hypertrophy

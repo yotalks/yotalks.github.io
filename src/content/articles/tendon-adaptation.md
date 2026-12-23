@@ -1,6 +1,7 @@
 ---
 title: "Tendon adaptation"
 area: "Exercise Science"
+subtopic: "Strength & Performance"
 bottomLine: "Tendons and ligaments respond to strength training mainly by getting stiffer, with only small size changes. Stiffness rises quickly over the first weeks and months, then plateaus. It depends on load, not contraction type: heavy (1–5RM) or moderately heavy (6–10RM) loads stiffen tendons, while loads lighter than about 12–15RM don't. Exactly which changes inside the tendon cause this is still unclear."
 tags:
   - "connective-tissue"

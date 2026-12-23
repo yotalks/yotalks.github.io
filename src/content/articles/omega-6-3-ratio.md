@@ -1,6 +1,7 @@
 ---
 title: "Omega 6 3 ratio"
 area: "Nutrition & Health"
+subtopic: "Seed Oils"
 bottomLine: "The optimal omega-6/omega-3 ratio is unknown; the Cochrane review found no statistically significant cardiovascular benefit from omega-3 supplementation in primary prevention, even in high-ratio US populations, with benefit limited to secondary prevention."
 tags:
   - "nutrition"

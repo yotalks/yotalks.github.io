@@ -1,6 +1,7 @@
 ---
 title: "Sodium"
 area: "Nutrition & Health"
+subtopic: "Heart Health & Lipids"
 bottomLine: "For healthy people without conditions like hypertension or kidney disease, usual salt intake is fine: mortality follows a U-shaped curve, lowest at usual intakes."
 tags:
   - "nutrition"

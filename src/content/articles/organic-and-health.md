@@ -1,6 +1,7 @@
 ---
 title: "Organic and Health"
 area: "Nutrition & Health"
+subtopic: "Food Systems & Organic"
 bottomLine: "Organic food shows no nutritional or health advantage, may carry more pathogens and antibiotic-resistance genes, and pooling the two major cohorts shows no clear difference in total cancer."
 tags:
   - "organic"

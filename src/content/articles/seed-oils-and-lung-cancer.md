@@ -1,6 +1,7 @@
 ---
 title: "Seed oils and lung cancer"
 area: "Nutrition & Health"
+subtopic: "Seed Oils"
 bottomLine: "The lung cancer concern rests on an IARC review of case-control studies of cooking fumes, many in Chinese women, which didn't adjust for cooking fuel like wood and coal stoves, and in the best-adjusted study the risk only showed up in smokers. Pooling the studies that looked at the type of cooking oil gives a non-significant lower risk with higher PUFA oils, and prospective cohorts show no link between PUFA intake and lung cancer."
 tags:
   - "nutrition"

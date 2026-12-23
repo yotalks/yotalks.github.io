@@ -1,6 +1,7 @@
 ---
 title: "Reparations"
 area: "Ethics & Society"
+subtopic: "Society, Law & Economics"
 bottomLine: "The strongest case for reparations isn't about skin color. It's that someone unjustly interrupted what would have been passed down, so the descendants are owed what they would otherwise have had. There are three main ways to reject this: inheritance gives no real claim, being brought to the US offset the harm, or the claim expired. The first and last come down to values. The second is partly empirical, and comparing Black American income with African GDP doesn't settle it."
 tags:
   - "society"

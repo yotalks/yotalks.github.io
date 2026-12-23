@@ -1,6 +1,7 @@
 ---
 title: "Seed oils and inflammation"
 area: "Nutrition & Health"
+subtopic: "Seed Oils"
 bottomLine: "In diet trials, high linoleic acid intakes, averaging 27 g a day more than low ones, didn't significantly raise CRP, and low linoleic acid diets didn't lower it. Neither high nor low linoleic acid diets seem to have a major effect on inflammation, so avoiding seed oils because of inflammation is misguided."
 tags:
   - "nutrition"

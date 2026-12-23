@@ -1,6 +1,7 @@
 ---
 title: "Androgen Receptor Over-activation"
 area: "Exercise Science"
+subtopic: "Anabolic Steroids (AAS)"
 bottomLine: "Exogenous AAS cause parts of the heart and kidney to grow and cause functional impairment. This growth seems to be largely reversible, but the impairment isn't unless the AAS use was relatively short. The growth (and associated damage) converts to greater risk of cardiovascular morbidity and mortality that is dose-responsive with AAS usage. Research shows that a large portion of AAS users face some degree of pathological cardiac hypertrophy and associated impairment at some point in their careers, and risk only increases with dose and duration. AAS users should invest in a yearly echocardiogram to track the changes in cardiac hypertrophy and function. Greater care over kidney function monitoring is also recommended with a simple blood pressure test and urine ACR or urine PCR being cheap and effective options."
 tags:
   - "supplements"

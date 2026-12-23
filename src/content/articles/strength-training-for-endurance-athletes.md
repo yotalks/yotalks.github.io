@@ -1,6 +1,7 @@
 ---
 title: "Strength training for endurance athletes"
 area: "Exercise Science"
+subtopic: "Strength & Performance"
 bottomLine: "For endurance athletes, strength training shouldn't leave fatigue that interferes with endurance sessions, so keep it heavy, low volume, with reps in reserve, concentric-only and about twice a week. Heavy and moderate loads stiffen tendons, which may reduce the elastic energy they store in the stretch-shortening cycle but also likely protects them from injury. The program should match the sport's needs, often favoring strength over size since extra bodyweight costs efficiency. Strength training can improve running economy by raising vertical stiffness through eccentric strength, and through hypertrophy lengthening internal moment arms so less activation is needed."
 tags:
   - "exercise"

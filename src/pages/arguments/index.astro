@@ -5,7 +5,15 @@ import { getCollection } from 'astro:content';
 
 const args = await getCollection('arguments');
 
-const areas = [...new Set(args.map((a) => a.data.area))].sort();
+const AREA_ORDER = [
+  'Exercise Science',
+  'Nutrition & Health',
+  'Animal Ethics',
+  'Ethics & Society',
+  'Philosophy & Science',
+  'Research Methods',
+];
+
 const items = args
   .map((a) => ({
     id: a.id,
@@ -25,7 +33,18 @@ const items = args
       .join(' ')
       .toLowerCase(),
   }))
-  .sort((a, b) => b.confidence - a.confidence);
+  .sort((a, b) => {
+    const ai = AREA_ORDER.indexOf(a.area);
+    const bi = AREA_ORDER.indexOf(b.area);
+    if (ai !== bi) return ai - bi;
+    return b.confidence - a.confidence || a.title.localeCompare(b.title);
+  });
+
+const areas = AREA_ORDER.filter((a) => items.some((i) => i.area === a));
+const countByArea = new Map<string, number>();
+for (const item of items) {
+  countByArea.set(item.area, (countByArea.get(item.area) ?? 0) + 1);
+}
 ---
 
 <BaseLayout title={`${site.argumentsTitle} — ${site.siteName}`} description={site.argumentsSubtitle}>
@@ -54,6 +73,7 @@ const items = args
       <label class="sort-wrap">
         <span>Sort</span>
         <select id="arg-sort">
+          <option value="area">By Area</option>
           <option value="confidence">Confidence</option>
           <option value="alpha">Alphabetical</option>
           <option value="premises">Premises</option>
@@ -62,11 +82,13 @@ const items = args
     </div>
 
     <div class="area-pills" role="tablist" aria-label="Filter by topic area">
-      <button type="button" class="filter-pill active" data-area="all">All</button>
+      <button type="button" class="filter-pill active" data-area="all">
+        All <span class="pill-count">{items.length}</span>
+      </button>
       {
         areas.map((area) => (
           <button type="button" class="filter-pill" data-area={area}>
-            {area}
+            {area} <span class="pill-count">{countByArea.get(area)}</span>
           </button>
         ))
       }
@@ -79,6 +101,7 @@ const items = args
             href={`/arguments/${item.id}`}
             class="arg-card"
             data-area={item.area}
+            data-area-idx={AREA_ORDER.indexOf(item.area)}
             data-title={item.title.toLowerCase()}
             data-confidence={item.confidence}
             data-premises={item.premiseCount}
@@ -131,7 +154,6 @@ const items = args
 
     let selectedArea = 'all';
 
-    // Support URL ?area=
     const params = new URLSearchParams(window.location.search);
     const initialArea = params.get('area');
     if (initialArea) {
@@ -148,25 +170,40 @@ const items = args
 
       const mode = sortSelect.value;
       const sorted = [...cards].sort((a, b) => {
+        if (mode === 'area') {
+          const diff = Number(a.dataset.areaIdx) - Number(b.dataset.areaIdx);
+          if (diff !== 0) return diff;
+          return Number(b.dataset.confidence) - Number(a.dataset.confidence) || a.dataset.title.localeCompare(b.dataset.title);
+        }
         if (mode === 'alpha') {
           return a.dataset.title.localeCompare(b.dataset.title);
         }
         if (mode === 'premises') {
           return Number(b.dataset.premises) - Number(a.dataset.premises);
         }
-        if (mode === 'links') {
-          return Number(b.dataset.links) - Number(a.dataset.links);
-        }
         return Number(b.dataset.confidence) - Number(a.dataset.confidence);
       });
 
+      // Clear any previous area headers
+      list.querySelectorAll('.arg-area-divider').forEach((el) => el.remove());
+
       let visible = 0;
+      let lastArea = '';
       for (const card of sorted) {
         const areaOk = selectedArea === 'all' || card.dataset.area === selectedArea;
         const queryOk = !q || card.dataset.search.includes(q);
         const show = areaOk && queryOk;
         card.hidden = !show;
-        if (show) visible += 1;
+        if (show) {
+          if (mode === 'area' && selectedArea === 'all' && card.dataset.area !== lastArea) {
+            const hdr = document.createElement('div');
+            hdr.className = 'arg-area-divider';
+            hdr.textContent = card.dataset.area;
+            list.appendChild(hdr);
+            lastArea = card.dataset.area;
+          }
+          visible += 1;
+        }
         list.appendChild(card);
       }
 
@@ -300,6 +337,9 @@ const items = args
   }
 
   .filter-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
     padding: 0.32rem 0.72rem;
     border-radius: 999px;
     border: 1px solid var(--border);
@@ -321,15 +361,36 @@ const items = args
     color: var(--accent);
   }
 
+  .pill-count {
+    font-family: var(--font-mono);
+    font-size: 0.7rem;
+    opacity: 0.75;
+  }
+
   .args-list {
     display: flex;
     flex-direction: column;
-    gap: 0.9rem;
+    gap: 0.85rem;
+  }
+
+  .args-list :global(.arg-area-divider) {
+    margin: 1.1rem 0 0.1rem;
+    padding-bottom: 0.35rem;
+    border-bottom: 1px solid var(--border);
+    font-family: var(--font-mono);
+    font-size: 0.74rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--text-muted);
+  }
+
+  .args-list :global(.arg-area-divider:first-child) {
+    margin-top: 0;
   }
 
   .arg-card {
     display: block;
-    padding: 1.35rem 1.45rem;
+    padding: 1.3rem 1.4rem;
     border-radius: var(--radius);
     border: 1px solid var(--border);
     background: var(--bg-elevated);
@@ -347,22 +408,22 @@ const items = args
     align-items: center;
     justify-content: space-between;
     gap: 0.75rem;
-    margin-bottom: 0.8rem;
+    margin-bottom: 0.75rem;
     flex-wrap: wrap;
   }
 
   .arg-card h2 {
-    margin: 0 0 0.5rem;
-    font-size: 1.18rem;
+    margin: 0 0 0.45rem;
+    font-size: 1.15rem;
     font-weight: 600;
     letter-spacing: -0.02em;
     color: var(--text);
   }
 
   .arg-summary {
-    margin: 0 0 1rem;
+    margin: 0 0 0.9rem;
     color: var(--text-muted);
-    font-size: 0.93rem;
+    font-size: 0.92rem;
     line-height: 1.62;
   }
 

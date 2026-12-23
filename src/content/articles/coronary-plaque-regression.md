@@ -1,6 +1,7 @@
 ---
 title: "Coronary plaque regression"
 area: "Nutrition & Health"
+subtopic: "Heart Health & Lipids"
 bottomLine: "Very low LDL can shrink coronary plaque a little: in the ASTEROID trial, high-dose rosuvastatin cut average narrowing from 37.3% to 36.0% over 2 years. But most of that is small. Using prespecified thresholds for a clinically relevant change (at least 10% in diameter stenosis or 0.2 mm in lumen diameter), most patients stayed stable, and only about 8–12% regressed. Angiography also understates plaque size, because the plaques that rupture and cause heart attacks tend to be large even when they don't narrow the artery much."
 tags:
   - "nutrition"

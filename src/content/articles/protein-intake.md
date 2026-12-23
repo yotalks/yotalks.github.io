@@ -1,6 +1,7 @@
 ---
 title: "Protein Intake"
 area: "Exercise Science"
+subtopic: "Protein & Supplements"
 bottomLine: "Lean mass gains rise steeply with protein intake up to roughly 1.2–1.6 g/kg/day and flatten sharply beyond that. Around 1.4–1.6 g/kg/day covers most lifters well (with tracer studies placing upper-bound bodybuilder requirements around 1.7–2.2 g/kg/day), and going far above ~3 g/kg/day does not add muscle."
 tags:
   - protein

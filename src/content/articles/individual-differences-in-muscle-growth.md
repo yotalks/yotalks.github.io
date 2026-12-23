@@ -1,6 +1,7 @@
 ---
 title: "Individual differences in muscle growth"
 area: "Exercise Science"
+subtopic: "Hypertrophy & Mechanisms"
 bottomLine: "Two untrained lifters can grow at very different rates for two obvious reasons. One may already have well-developed muscle from manual labor or sports, leaving less room to grow. The other may have more slow twitch fibers, which grow more slowly and top out smaller because their size is capped by oxidative capacity."
 tags:
   - "hypertrophy"

@@ -1,6 +1,7 @@
 ---
 title: "Vegetarian diets and mortality"
 area: "Nutrition & Health"
+subtopic: "Vegan & Plant-Based Diets"
 bottomLine: "Vegetarians have about 25% less ischemic heart disease and slightly less cancer. Their lower all-cause mortality is less consistent: it shows up in Adventists, especially men, and in UK vegetarians who stuck to their diet, but not in a meta-analysis of cohorts or in UK vegetarians overall. Where it does show up, it is in long-term adherents rather than early on, which is the opposite of a short-lived effect. More plant protein in place of animal protein, especially processed meat, is linked to lower mortality. Major dietetics bodies consider well-planned vegan diets healthy at every life stage, with a reliable B12 source."
 tags:
   - "nutrition"

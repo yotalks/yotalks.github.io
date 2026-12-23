@@ -1,6 +1,7 @@
 ---
 title: "Very light loads and BFR"
 area: "Exercise Science"
+subtopic: "Hypertrophy & Mechanisms"
 bottomLine: "Sets to failure grow muscle about equally across a wide range of loads, but very light loads (below about 25–30% of 1RM) grow less unless blood flow restriction is added. Below about 25% of maximum force the muscle doesn't squeeze its blood vessels shut, so metabolites wash out and fatigue comes mainly from calcium ions, which lowers fiber tension. BFR traps the metabolites, and metabolite-related fatigue keeps fiber tension high. Metabolites alone, without contraction, don't stimulate growth."
 tags:
   - "exercise"

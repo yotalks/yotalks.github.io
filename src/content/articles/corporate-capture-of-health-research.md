@@ -1,6 +1,7 @@
 ---
 title: "Corporate capture of health research"
 area: "Ethics & Society"
+subtopic: "Health Policy"
 bottomLine: "The MAHA report argues that the food, chemical and pharmaceutical industries have captured health research and regulation through funding, lobbying and a revolving door. Industry influence is real, but it also points somewhere RFK Jr. is unlikely to welcome: in red meat trials, every study favorable to red meat was industry-linked, while every independent study found red meat neutral or harmful for heart health. More broadly, industry-funded nutrition studies are several times more likely than independent ones to reach conclusions favorable to the sponsor."
 tags:
   - "health-policy"

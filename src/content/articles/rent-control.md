@@ -1,6 +1,7 @@
 ---
 title: "Rent control"
 area: "Ethics & Society"
+subtopic: "Society, Law & Economics"
 bottomLine: "Rent control works at its stated goal: 25 of 31 studies find it significantly lowers rents on the units it covers. The disagreement is about everything else. Housing quality deteriorates in every study but one, mobility falls almost universally, and uncontrolled rents rise. Effects on new construction are the most ambiguous of all — more than half of studies find a decline, several find nothing. The largest review concludes that the net effect on social welfare \"is not clear,\" because the unintended effects counteract the intended one rather than obviously outweighing it."
 tags:
   - "society"

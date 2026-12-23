@@ -1,6 +1,7 @@
 ---
 title: "Menstrual cycle"
 area: "Ethics & Society"
+subtopic: "Abortion & Reproduction"
 bottomLine: "LH, FSH, estrogen and progesterone coordinate ovulation and prepare the uterine lining; implantation only succeeds during a narrow window of receptivity."
 tags:
   - "reproduction"

@@ -1,6 +1,7 @@
 ---
 title: "Contraction types and muscle growth"
 area: "Exercise Science"
+subtopic: "Hypertrophy & Mechanisms"
 bottomLine: "Fibers grow in cross-section from high active tension and in length from passive tension, and contraction types differ in which they provide. Fast concentrics provide neither. Slow concentrics and isometrics at short lengths give similar fiber hypertrophy and no sarcomerogenesis. Slow eccentrics and isometrics at long lengths add passive tension, and eccentrics add more. Not every eccentric lengthens fascicles though, and joint speed doesn't show what the fibers are doing."
 tags:
   - "exercise"

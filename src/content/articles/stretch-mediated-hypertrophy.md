@@ -1,6 +1,7 @@
 ---
 title: "Stretch-mediated hypertrophy"
 area: "Exercise Science"
+subtopic: "Hypertrophy & Mechanisms"
 bottomLine: "Not every muscle grows better when trained at long lengths. A muscle needs two things for stretch-mediated hypertrophy: good enough leverage at long lengths to be activated there, and fibers with few enough sarcomeres in series that stretching them strains titin and makes passive tension. The quads, hamstrings, glutes and pecs meet both, while muscles like the brachioradialis, anterior delts, lats and soleus are hard to activate when stretched. The biceps, triceps and traps are thought to have too many sarcomeres in series."
 tags:
   - "exercise"

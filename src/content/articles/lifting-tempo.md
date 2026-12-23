@@ -1,6 +1,7 @@
 ---
 title: "Lifting tempo"
 area: "Exercise Science"
+subtopic: "Hypertrophy & Mechanisms"
 bottomLine: "Slowing the lifting (concentric) phase makes a set take longer to reach failure, but it doesn't increase the hypertrophy stimulus. Lifting more slowly than you can means using less force, which means activating fewer fibers. The stimulating reps at the end of a set already need maximal effort, so they can't be slowed deliberately, and only the non-stimulating early reps can. Trials find similar growth with rep durations from 0.5 to 8 seconds."
 tags:
   - "exercise"

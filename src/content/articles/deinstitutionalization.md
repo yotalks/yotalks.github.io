@@ -1,6 +1,7 @@
 ---
 title: "Deinstitutionalization"
 area: "Ethics & Society"
+subtopic: "Health Policy"
 bottomLine: "The US closed most of its state psychiatric hospitals after the 1950s, and public beds fell about 97% per person. Both parties helped, and the community care meant to replace them was never fully built. Many people with serious mental illness ended up in nursing homes, jails or on the street, though this explains only a small part of mass incarceration. People with psychosis make up a small share of violent crime, but their risk of homicide is much higher, mostly alongside substance abuse. Whether to rebuild long-stay hospitals depends on who they're for and whether they work, and the best causal evidence so far is on short holds, where it looks bad for judgment-call cases."
 tags:
   - "health-policy"

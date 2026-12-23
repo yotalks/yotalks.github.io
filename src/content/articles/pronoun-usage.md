@@ -1,6 +1,7 @@
 ---
 title: "Pronoun usage"
 area: "Ethics & Society"
+subtopic: "Sex & Gender"
 bottomLine: "In English-speaking countries, about 2 in 5 people say they'd use the pronoun that matches a trans person's lived gender, about 1 in 5 would use \"they\", and about a quarter don't know. Only 12–22% would use the pronoun of the person's birth sex, and Americans were the most likely to."
 tags:
   - "society"

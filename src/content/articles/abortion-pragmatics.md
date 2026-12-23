@@ -1,6 +1,7 @@
 ---
 title: "Abortion Pragmatics"
 area: "Ethics & Society"
+subtopic: "Abortion & Reproduction"
 bottomLine: "Restrictions do reduce abortions and can increase births (about 3% more births after Texas SB8), but the size of the effect depends on how restrictive they are."
 tags:
   - "policy"

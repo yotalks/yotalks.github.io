@@ -1,6 +1,7 @@
 ---
 title: "Lab-grown meat"
 area: "Nutrition & Health"
+subtopic: "Food Systems & Organic"
 bottomLine: "Lab-grown meat is real animal meat grown from animal cells in bioreactors instead of from a slaughtered animal. It's probably the most effective way to end factory farming, because it can make animal agriculture obsolete rather than relying on persuading billions of people to give up meat. Made without fetal bovine serum, it requires no animal agriculture and is compatible with veganism. It's already been approved for sale in Singapore and the US, but it's still expensive and small-scale, and some places have banned it. The common objections, like cancer, contamination and environmental impact, don't favor farmed meat, which also drives pandemic risk and antibiotic resistance."
 tags:
   - "nutrition"

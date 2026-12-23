@@ -1,6 +1,7 @@
 ---
 title: "Intersex prevalence"
 area: "Ethics & Society"
+subtopic: "Sex & Gender"
 bottomLine: "How common intersex conditions are depends on which conditions count. The often-quoted 1.7% includes late-onset congenital adrenal hyperplasia, which alone is about 1.5%. Without it, the total is about 0.2%, and a narrower definition limited to sex chromosomes that don't match the body, or bodies that can't be classed as male or female, gives about 0.018%. Even at the low end, rarity doesn't stop something from being a real category. Red hair in Germany is about as rare as the 0.2% figure, and heterochromia is rare too, yet ID forms list both."
 tags:
   - "society"

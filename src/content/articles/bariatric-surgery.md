@@ -1,6 +1,7 @@
 ---
 title: "Bariatric surgery"
 area: "Nutrition & Health"
+subtopic: "Weight Loss & GLP-1s"
 bottomLine: "Bariatric surgery produces much larger and more durable weight loss than dieting, with about half of excess weight still gone 10 or more years later. In people with type 2 diabetes it's linked to much lower mortality, though most of that evidence isn't randomized. Diets do work to a degree, but average maintained losses are only a few kilograms after 5 years."
 tags:
   - "nutrition"

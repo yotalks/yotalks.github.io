@@ -1,6 +1,7 @@
 ---
 title: "Crime concentration"
 area: "Ethics & Society"
+subtopic: "Society, Law & Economics"
 bottomLine: "Crime is committed by very few people. In birth cohorts across several countries, 1–2% of people account for a third to over half of recorded offenses, and a fifth of one cohort accounted for 97% of its convictions. People in prison earned far less before arrest than others their age, but family income barely predicts self-reported delinquency, so poverty on its own doesn't explain why so few people commit so much crime. Because offending is this concentrated, removing a small number of prolific offenders can cut local crime sharply. Halting every violent career after a third conviction would have prevented about a third of Sweden's violent convictions, not the half usually quoted from that study, and would have meant holding 1% of the cohort."
 tags:
   - "society"

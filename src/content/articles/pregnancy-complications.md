@@ -1,6 +1,7 @@
 ---
 title: "Pregnancy complications"
 area: "Ethics & Society"
+subtopic: "Abortion & Reproduction"
 bottomLine: "Cesareans can save lives but raise readmission and future placental risks. Preeclampsia and ectopic pregnancy can require early delivery or surgery, though some stable cases can be managed with monitoring or medication."
 tags:
   - "pregnancy"

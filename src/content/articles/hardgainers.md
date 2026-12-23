@@ -1,6 +1,7 @@
 ---
 title: "Hardgainers"
 area: "Exercise Science"
+subtopic: "Hypertrophy & Mechanisms"
 bottomLine: "Hardgainers are beginners who gain very little muscle from strength training, but a badly built program can look the same. A program works only if it has enough workout stimulus (sets close to failure), enough frequency (each muscle at least twice a week) and enough recovery (not too much volume). To test whether you're a hardgainer, do one set to failure per muscle twice a week. If that doesn't build muscle after about three months, the problem is you rather than the program. Real hardgainers likely recruit fewer high-threshold motor units or have more slow twitch fibers, and the fix for both is training to maximize recruitment rather than adding volume."
 tags:
   - "exercise"

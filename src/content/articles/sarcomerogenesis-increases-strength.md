@@ -1,6 +1,7 @@
 ---
 title: "Sarcomerogenesis increases strength"
 area: "Exercise Science"
+subtopic: "Hypertrophy & Mechanisms"
 bottomLine: "Increases in muscle volume count both fiber hypertrophy and added sarcomeres, and they track strength gains very closely. Sarcomeres in series may add force like myofibrils in parallel because force travels sideways through costameres into the endomysium, not just along the fiber. That they act in parallel rather than in series follows from the forces themselves: a whole fiber produces far more force than a single sarcomere, which couldn't happen if each sarcomere merely passed its force to the next. But in old rats, eccentric training that added sarcomeres without parallel growth raised peak power, not maximum isometric torque."
 tags:
   - "exercise"

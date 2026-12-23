@@ -1,6 +1,7 @@
 ---
 title: "Throwing speed"
 area: "Exercise Science"
+subtopic: "Strength & Performance"
 bottomLine: "Throwing speed depends on the impulse you can put into the object, which depends on both maximum strength and maximum speed. How much each matters changes down the proximal-to-distal chain: strength matters most for the hips and knees, both matter equally for the torso rotators, and speed matters most for the shoulder and elbow. So train the legs heavy, the torso both heavy and fast, and the arm by throwing."
 tags:
   - "performance"

@@ -1,6 +1,7 @@
 ---
 title: "Livestock and climate change"
 area: "Nutrition & Health"
+subtopic: "Food Systems & Organic"
 bottomLine: "Livestock caused about a fifth of global warming up to 2010, and dominate agriculture's environmental impacts in Europe. Vegans' diets produce about 40% of the emissions of heavy meat eaters', and across 63 studies, diets that cut more animal foods cut more emissions and land use. Grass-fed beef doesn't help: it has a larger carbon footprint than conventional beef. But following the US dietary guidelines would slightly raise emissions, because they recommend more of some resource-heavy foods."
 tags:
   - "nutrition"

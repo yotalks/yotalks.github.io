@@ -1,6 +1,7 @@
 ---
 title: "Insufficient Sleep"
 area: "Exercise Science"
+subtopic: "Fatigue & Recovery"
 bottomLine: "Sleep loss lowers strength, endurance, recruitment and coordination, and through glucocorticoids it reduces protein synthesis, raises breakdown and atrophies fast-twitch fibers. When sleep is short: train more often, with lower volume, heavier loads and a rep in reserve."
 tags:
   - "recovery"

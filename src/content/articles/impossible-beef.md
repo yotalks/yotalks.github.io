@@ -1,6 +1,7 @@
 ---
 title: "Impossible Beef"
 area: "Nutrition & Health"
+subtopic: "Vegan & Plant-Based Diets"
 bottomLine: "Criticisms of the Impossible Burger mostly appeal to nature or whole-food purity. It's mainly soy protein and oils, and compared with beef it has a better polyunsaturated-to-saturated fat ratio, fiber, no cholesterol, and more vitamins and minerals per calorie. It's likely better for health than beef, though its saturated fat from coconut oil keeps it from being ideal."
 tags:
   - "nutrition"

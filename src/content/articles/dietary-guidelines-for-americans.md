@@ -1,6 +1,7 @@
 ---
 title: "Dietary Guidelines for Americans"
 area: "Nutrition & Health"
+subtopic: "Diet & Disease"
 bottomLine: "The MAHA report says the Dietary Guidelines are reductionist and industry-influenced, and should focus on minimizing ultra-processed foods instead of limiting nutrients like saturated fat and sodium. But \"ultra-processed\" doesn't map onto healthiness: a menu following the guidelines got 91% of its calories from ultra-processed foods and still scored 86 out of 100 for diet quality."
 tags:
   - "nutrition"

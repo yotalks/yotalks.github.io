@@ -1,6 +1,7 @@
 ---
 title: "Deltoid training"
 area: "Exercise Science"
+subtopic: "Programming & Muscle Groups"
 bottomLine: "The delts have three regions with different leverage. The front delt works best with the arm overhead, so overhead presses that are hardest at the top train it best. The side delt works best below shoulder height, so lateral raises and wide-grip presses that are hardest before the arm is horizontal train it best. The rear delt can be trained with rear delt flys, narrow-grip rows or narrow-grip pulldowns."
 tags:
   - "hypertrophy"

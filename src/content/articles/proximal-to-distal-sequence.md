@@ -1,6 +1,7 @@
 ---
 title: "Proximal-to-distal sequence"
 area: "Exercise Science"
+subtopic: "Hypertrophy & Mechanisms"
 bottomLine: "A movement pattern common in sport where the most proximal joint reaches its peak angular velocity first, then the middle joint, then the most distal joint, like hip, then knee, then ankle in a jump. This lets kinetic energy flow down the chain, so the distal "
 tags:
   - "performance"

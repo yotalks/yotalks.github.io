@@ -1,6 +1,7 @@
 ---
 title: "Neuromechanical matching"
 area: "Exercise Science"
+subtopic: "Hypertrophy & Mechanisms"
 bottomLine: "Neural drive favors the motor units with the best leverage for the intended movement, so the joint angles where a muscle region's internal moment arm is longest point to its best exercise. Leverage turns muscle force into joint torque without costing energy, which is the argument for leverage mattering more than the plateau of the length-tension relationship. Training at long or short muscle lengths adds or removes sarcomeres, which moves the plateau toward the joint angles where a muscle has its best leverage. The elbow flexors fit this pattern. Muscle regions can have antagonistic, different or overlapping functions, and the more opposed they are, the more pronounced regional growth can be. Lagging regions come from this and from two-joint muscles shutting off in multi-joint exercises, so they're fixed with biomechanically different exercises."
 tags:
   - "hypertrophy"

@@ -1,6 +1,7 @@
 ---
 title: "Paycheck to paycheck"
 area: "Ethics & Society"
+subtopic: "Society, Law & Economics"
 bottomLine: "How many Americans live \"paycheck to paycheck\" depends almost entirely on the definition. Self-report surveys that let people pick their own meaning put it near half or more. The Fed's $400 question finds 37% wouldn't cover the expense with cash, but only 13% couldn't pay at all. Economists' hand-to-mouth measure, based on liquid assets relative to pay, fell from about 31% of households in 2010 to about 19% in 2022, and most hand-to-mouth households own illiquid wealth such as a home or retirement account. Food insufficiency affects about 8% of adults, and in rich countries food insecurity goes with slightly higher, not lower, obesity. Recorded malnutrition deaths among older adults rose after 2013, while payment and coding rules gave hospitals and hospices more reason to diagnose and record malnutrition."
 tags:
   - "economics"

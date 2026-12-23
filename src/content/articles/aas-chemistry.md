@@ -1,6 +1,7 @@
 ---
 title: "AAS chemistry"
 area: "Exercise Science"
+subtopic: "Anabolic Steroids (AAS)"
 bottomLine: "AAS sort into six groups by C17 alkylation and base skeleton. Estrogenic side effects follow from the skeleton, since testosterone-based compounds almost always aromatize, DHT-based ones don't, and estrane-based ones sit in between. Androgenic side effects don't follow from the skeleton at all, but from the modifications that change androgen receptor affinity, which is why Oxandrolone and Oxymetholone behave so differently despite sharing one. How much a given dose aromatizes also depends on the person's fat mass, not just the compound."
 tags:
   - "supplements"

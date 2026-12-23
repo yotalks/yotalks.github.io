@@ -1,6 +1,7 @@
 ---
 title: "Slurs"
 area: "Ethics & Society"
+subtopic: "Society, Law & Economics"
 bottomLine: "Historically, slurs lose their harm primarily when usage shifts to non-bigoted meanings, and terms rarely directed at the historically targeted group differ from slurs routinely aimed at a minority."
 tags:
   - "society"

@@ -1,6 +1,7 @@
 ---
 title: "Strength training for team sports"
 area: "Exercise Science"
+subtopic: "Strength & Performance"
 bottomLine: "For team sports athletes, strength training should never leave fatigue that interferes with skill sessions, so keep it heavy, low volume, with reps in reserve and about twice a week. It should build the qualities that win matches, found through a needs analysis, like short sprints in soccer. It can also cut strain and tendon injuries, though maximal eccentrics cause a lot of fatigue and heavy training stiffens tendons, which may trade off against stretch-shortening performance."
 tags:
   - "exercise"

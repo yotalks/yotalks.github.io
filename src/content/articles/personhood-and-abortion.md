@@ -1,6 +1,7 @@
 ---
 title: "Personhood and abortion"
 area: "Ethics & Society"
+subtopic: "Abortion & Reproduction"
 bottomLine: "If only beings with psychological continuity are persons, abortion is permissible, but so is painlessly killing infants and severely disabled people who were never persons. Widening the definition to escape that runs into sperm rights, and narrowing it runs into killing people in dreamless sleep. Both sides face a reductio, so the debate comes down to which conclusion is harder to accept."
 tags:
   - "ethics"

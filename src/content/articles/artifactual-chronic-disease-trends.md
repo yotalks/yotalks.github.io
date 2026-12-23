@@ -1,6 +1,7 @@
 ---
 title: "Artifactual chronic disease trends"
 area: "Ethics & Society"
+subtopic: "Health Policy"
 bottomLine: "Several childhood conditions the MAHA report presents as surging have risen mostly on paper. Autism symptoms in the population have stayed flat while diagnoses climbed, as criteria broadened and milder cases were diagnosed; ADHD criteria were loosened in DSM-5; and antibody testing tripled recorded celiac disease without changing the rate of classic cases. Childhood cancer incidence rose modestly, partly from better detection, while cancer deaths fell by more than half."
 tags:
   - "health-policy"

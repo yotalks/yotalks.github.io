@@ -1,6 +1,7 @@
 ---
 title: "Advanced lifters"
 area: "Exercise Science"
+subtopic: "Programming & Muscle Groups"
 bottomLine: "Advanced lifters (over 2 years of training) likely only grow the fibers of their highest-threshold motor units, so they won't grow from a workout unless motor unit recruitment is extremely high. That makes maximizing recruitment their main focus: stable, easy-to-coordinate, single-joint and single-limb exercises, avoiding methods that cause breathlessness or burning, and a motivating environment with training partners, music and logbook targets. Multi-joint exercises are efficient and progress for a long time, but they limit recruitment, cause more CNS fatigue and mostly grow only the limiting muscle, which matters most for advanced lifters."
 tags:
   - "exercise"

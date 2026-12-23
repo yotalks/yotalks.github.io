@@ -1,6 +1,7 @@
 ---
 title: "Cardio and hypertrophy"
 area: "Exercise Science"
+subtopic: "Hypertrophy & Mechanisms"
 bottomLine: "Aerobic exercise can interfere with muscle growth because it causes the same fatigue as strength training, which lowers fiber tension and motor unit recruitment. The interference is bigger when aerobic exercise comes right before lifting, and when it's more muscle-damaging: more activation, more volume and eccentric contractions, as in running. Short, low-intensity, concentric-only cardio using lots of muscle mass, like cycling or an elliptical with arms and legs, interferes least. The overall effect on fiber growth is small."
 tags:
   - "exercise"

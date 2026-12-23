@@ -1,6 +1,7 @@
 ---
 title: "Testosterone and aggression"
 area: "Exercise Science"
+subtopic: "Anabolic Steroids (AAS)"
 bottomLine: "Baseline testosterone correlates with aggression at about r = 0.05 in men, and pooling the experiments that actually raised it gives no significant effect. The best controlled trial, at 600 mg a week, did raise manic and aggression scores on average, but the response was very uneven: 84% of men showed minimal psychiatric effects while 4% became markedly hypomanic. Genetic evidence in 306,248 people finds little effect on risk-taking."
 tags:
   - "supplements"

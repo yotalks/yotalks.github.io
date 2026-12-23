@@ -1,6 +1,7 @@
 ---
 title: "Muscle size and leverage"
 area: "Exercise Science"
+subtopic: "Strength & Performance"
 bottomLine: "A wider muscle bulges further from the bone, which lengthens its internal moment arm and lets the same force produce more joint torque. Hypertrophy does this. So can anything else that makes a muscle bigger: swelling during a workout and in the days after, creatine, and glycogen from high carbohydrate intake. In a model, doubling the biceps' cross-sectional area lengthened its moment arm by 27%. Swelling, creatine and glycogen do enlarge muscles."
 tags:
   - "performance"

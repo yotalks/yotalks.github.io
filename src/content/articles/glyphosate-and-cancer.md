@@ -1,6 +1,7 @@
 ---
 title: "Glyphosate and cancer"
 area: "Nutrition & Health"
+subtopic: "Food Systems & Organic"
 bottomLine: "The Agricultural Health Study, the first major prospective cohort on glyphosate, followed more than 54,000 pesticide applicators and found no consistent link between glyphosate and cancer, including non-Hodgkin lymphoma. The case-control studies that suggested a link sit lower on the evidence hierarchy and are prone to recall bias. The cohort's isolated positive findings, for multiple myeloma early on and AML later, came from few cases and didn't hold up or haven't been confirmed."
 tags:
   - "nutrition"

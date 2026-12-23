@@ -1,6 +1,7 @@
 ---
 title: "Overuse injuries"
 area: "Exercise Science"
+subtopic: "Hypertrophy & Mechanisms"
 bottomLine: "Overuse injuries are often modeled as mechanical fatigue: damage that builds up from repeated loading until a tissue fails under a normal load. That fits muscle strains and bone damage well, where heavier loads matter most. Tendons need a correction, since light loads stretch them more and so do more damage per rep than expected. And muscle fibrosis doesn't fit at all: it comes from incomplete recovery and inflammation, not mechanical fatigue."
 tags:
   - "recovery"

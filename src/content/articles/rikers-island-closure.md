@@ -1,6 +1,7 @@
 ---
 title: "Rikers Island closure"
 area: "Ethics & Society"
+subtopic: "Society, Law & Economics"
 bottomLine: "New York City law requires Rikers Island to close by August 31, 2027, but the four borough jails replacing it won't all open until 2032 and hold about 4,100 people, against about 6,600 detained now. Mayor Mamdani's November 2026 plan pushes the deadline to the end of 2032 and closes the gap by cutting the population by about 2,500. About 1,200 of those beds would come from releasing people held pretrial into diversion, supervised release and alternative-to-incarceration programs, including about 685 lower-risk people charged with class B felonies like attempted murder and first-degree robbery, rape, burglary and assault. Bail reform in New York lowered re-arrest for misdemeanor and nonviolent felony charges, but over 2 years 44% were still re-arrested."
 tags:
   - "society"

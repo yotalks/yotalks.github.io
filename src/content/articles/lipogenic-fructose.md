@@ -1,6 +1,7 @@
 ---
 title: "Lipogenic Fructose"
 area: "Nutrition & Health"
+subtopic: "Diet & Disease"
 bottomLine: "Overfeeding fructose raises liver fat more than glucose does, but on a weight-maintaining diet the rise is temporary. The main driver of NAFLD is excess weight from a calorie surplus, and losing weight improves it whatever the carb intake."
 tags:
   - "nutrition"

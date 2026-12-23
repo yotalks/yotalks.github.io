@@ -1,6 +1,7 @@
 ---
 title: "Seed oils and diabetes"
 area: "Nutrition & Health"
+subtopic: "Seed Oils"
 bottomLine: "Higher linoleic acid is linked to better insulin sensitivity and lower type 2 diabetes risk in cohorts and pooled analyses, trials show no harm to blood sugar, and genetic data point to the conversion of linoleic acid to arachidonic acid, not linoleic acid itself."
 tags:
   - "nutrition"

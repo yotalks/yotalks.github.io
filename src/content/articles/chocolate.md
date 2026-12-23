@@ -1,6 +1,7 @@
 ---
 title: "Chocolate"
 area: "Nutrition & Health"
+subtopic: "Heart Health & Lipids"
 bottomLine: "Chocolate doesn't raise LDL despite its saturated fat, and may lower it: cocoa solids lower LDL through polyphenols and fiber, and cocoa butter's main fat, stearic acid, mostly converts to LDL-lowering monounsaturated fats."
 tags:
   - "nutrition"

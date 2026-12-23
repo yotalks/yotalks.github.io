@@ -1,6 +1,7 @@
 ---
 title: "Vertical jump height"
 area: "Exercise Science"
+subtopic: "Strength & Performance"
 bottomLine: "Jump height is set by the vertical impulse you produce relative to body weight. That depends on both maximum strength and maximum speed, and their importance shifts down the hip-knee-ankle chain: strength matters most at the hip, both matter at the knee, and speed matters most at the ankle. So train the hip extensors heavy, the knee extensors with both squats and assisted jumps, and the ankles with assisted jumps."
 tags:
   - "performance"

@@ -1,6 +1,7 @@
 ---
 title: "Fetal sentience"
 area: "Ethics & Society"
+subtopic: "Abortion & Reproduction"
 bottomLine: "Electrical brain activity has been recorded in early fetuses, and some researchers think pain before 24 weeks can't be ruled out, which may justify proportionate precautions under uncertainty."
 tags:
   - "sentience"

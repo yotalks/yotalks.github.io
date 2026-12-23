@@ -1,6 +1,7 @@
 ---
 title: "US healthcare spending"
 area: "Ethics & Society"
+subtopic: "Health Policy"
 bottomLine: "The US spends more on healthcare mainly because it's richer: richer countries consume more care, at higher intensity and with more technology. On this view, high US spending isn't mainly driven by wages, profits, administration or the number of doctor visits."
 tags:
   - "health-policy"

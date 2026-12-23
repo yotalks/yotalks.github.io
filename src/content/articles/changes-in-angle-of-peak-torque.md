@@ -1,6 +1,7 @@
 ---
 title: "Changes in angle of peak torque"
 area: "Exercise Science"
+subtopic: "Strength & Performance"
 bottomLine: "Isometric strength can be measured at a spectrum of angles in our joint angle ROM. Measuring isometric strength at multiple angles allows us to calculate the joint angle where we are strongest. This is the angle of peak torque in the torque-angle curve. Various factors contribute to strength being different at each joint angle including differences in achievable MUR, differences in IMAL of the muscle, and the LTR of the muscle fibers. Strength training can change the angle of peak torque, but the kind of changes depend on the kind of training done."
 tags:
   - "strength"

@@ -1,6 +1,7 @@
 ---
 title: "Positive and negative rights"
 area: "Ethics & Society"
+subtopic: "Society, Law & Economics"
 bottomLine: "Negative rights alone mean there's no obligation to save infinite drowning children even at no cost. Positive rights with no limit reduce everyone to slavery. The position that gets around both is a ratio: how much someone else's suffering falls compared with how much yours rises, with higher ratios moving helping from virtuous to obligatory, and extra weight on the people you're closest to. Veganism doesn't depend on any of this, since it follows from negative rights alone."
 tags:
   - "ethics"

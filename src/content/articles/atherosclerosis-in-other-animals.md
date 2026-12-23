@@ -1,6 +1,7 @@
 ---
 title: "Atherosclerosis in other animals"
 area: "Nutrition & Health"
+subtopic: "Heart Health & Lipids"
 bottomLine: "Atherosclerosis isn't limited to herbivores. It has been induced in normal cats and dogs and described in other carnivores, so an animal's natural diet doesn't make it immune."
 tags:
   - "nutrition"

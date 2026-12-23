@@ -1,6 +1,7 @@
 ---
 title: "Holocaust death toll"
 area: "Ethics & Society"
+subtopic: "Society, Law & Economics"
 bottomLine: "About six million Jews were murdered in the Holocaust. Serious estimates run from about 5.1 million to just over 6 million, built from Nazi records, prewar and postwar censuses, and Jewish records, which agree with each other. Figures in the hundreds of thousands come from Holocaust deniers, not peer-reviewed work. Finding far fewer bodies than deaths doesn't count against a death toll. That happens after battles and famines too, and the Nazis dug up and burned many of the Holocaust graves to hide them."
 tags:
   - "society"

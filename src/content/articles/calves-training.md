@@ -1,6 +1,7 @@
 ---
 title: "Calves training"
 area: "Exercise Science"
+subtopic: "Programming & Muscle Groups"
 bottomLine: "Straight-knee calf raises train both gastrocnemius heads, with toes turned in favoring the lateral head and toes turned out favoring the medial head. Seated calf raises reduce the gastrocnemius contribution and emphasize the soleus. Standing calf raises or straight-knee toe presses are therefore the main options for the gastrocnemius, with seated raises as a soleus-focused option."
 tags:
   - "hypertrophy"

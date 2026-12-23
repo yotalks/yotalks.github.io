@@ -1,6 +1,7 @@
 ---
 title: "Height and lifespan"
 area: "Nutrition & Health"
+subtopic: "Medicine, Skin & Vaccines"
 bottomLine: "Being taller raises cancer risk by about 10% per 9–10 cm, which fits taller people having more cells, and raises atrial fibrillation risk, but it lowers coronary artery disease risk. Growth hormone treatment in children adds height roughly in proportion. In children treated for isolated growth hormone deficiency or idiopathic short stature, long-term mortality wasn't higher than in the general population. Acromegaly, where growth hormone is pathologically high, raises cancer risk only slightly overall."
 tags:
   - "health"

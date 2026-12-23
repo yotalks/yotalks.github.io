@@ -1,6 +1,7 @@
 ---
 title: "GLP-1 drugs in children"
 area: "Nutrition & Health"
+subtopic: "Weight Loss & GLP-1s"
 bottomLine: "So the slower growth seen with semaglutide fits obesity treatment pulling childhood growth back toward normal. Final height would only end up lower if GLP-1 drugs had a direct effect on growth, or if children regained the weight and then had the smaller pubertal growth spurt on top of the slower early growth. Neither has been ruled out, so follow-up into adulthood is still needed."
 tags:
   - "weight-loss"

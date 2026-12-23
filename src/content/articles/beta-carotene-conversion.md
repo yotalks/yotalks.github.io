@@ -1,6 +1,7 @@
 ---
 title: "Beta-carotene conversion"
 area: "Nutrition & Health"
+subtopic: "Vegan & Plant-Based Diets"
 bottomLine: "Vegans get vitamin A by converting beta-carotene to retinol. Conversion varies a lot between foods and people, from about 4:1 to 28:1 by weight, and gets less efficient as the dose rises. Even so, at the 6:1 ratio measured for synthetic beta-carotene, 20 mg a day would cover the 900 µg RDA for someone converting only 27% as well as average, and the lowest converter in a dose study converted about a third as well as average. Beta-carotene supplements above about 10 mg a day are linked to slightly higher mortality, though, so food sources are the safer first choice. Rare mutations that cripple conversion can be handled with preformed vitamin A supplements."
 tags:
   - "nutrition"

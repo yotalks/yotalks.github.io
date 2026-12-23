@@ -1,6 +1,7 @@
 ---
 title: "GLP-1 drugs and side effects"
 area: "Nutrition & Health"
+subtopic: "Weight Loss & GLP-1s"
 bottomLine: "Covers GI effects, pancreatitis, retinopathy, heart findings, and evidence on gradual titration."
 tags:
   - "weight-loss"

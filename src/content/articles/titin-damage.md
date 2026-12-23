@@ -1,6 +1,7 @@
 ---
 title: "Titin damage"
 area: "Exercise Science"
+subtopic: "Fatigue & Recovery"
 bottomLine: "Titin provides passive MT inside muscle fibers when they're stretched or during eccentric contractions. It's damaged after exercise similar to other cytoskeletal structures. This has implications for stimulating sarcomerogenesis and other titin-related adaptations."
 tags:
   - "fatigue"

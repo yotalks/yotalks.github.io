@@ -1,6 +1,7 @@
 ---
 title: "Grass fed beef"
 area: "Nutrition & Health"
+subtopic: "Food Systems & Organic"
 bottomLine: "There's little reason to think grass-fed beef is healthier than grain-fed. Grain-finished cattle already spend most of their lives on grass, and switching US beef to grass-finishing would need roughly 145–475 million more acres of pasture, more than all the land now used for livestock feed. Grass-fed beef also has about 1.7 times the carbon footprint of conventional beef. White Oak Pastures, a showcase regenerative farm, had a lower net carbon footprint than conventional farms once soil carbon was counted, but used 2.5 times as much land and still emitted more per kg than a Beyond Burger."
 tags:
   - "nutrition"

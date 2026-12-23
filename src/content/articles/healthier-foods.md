@@ -1,6 +1,7 @@
 ---
 title: "Healthier foods"
 area: "Nutrition & Health"
+subtopic: "Diet & Disease"
 bottomLine: "Healthiness is comparative and depends on context. Every food provides nutrients or energy, but whether it's healthier depends on what it replaces: one food is healthier than another if swapping it in delays illness or disease. So the same food can be healthier in one setting and less healthy in another."
 tags:
   - "nutrition"

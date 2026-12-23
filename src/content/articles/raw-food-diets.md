@@ -1,6 +1,7 @@
 ---
 title: "Raw food diets"
 area: "Nutrition & Health"
+subtopic: "Diet & Disease"
 bottomLine: "Strict long-term raw food diets are linked to large weight loss, underweight and lost periods, and the strictest followers are affected most. So they aren't a good long-term plan."
 tags:
   - "nutrition"

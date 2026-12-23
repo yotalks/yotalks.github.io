@@ -1,6 +1,7 @@
 ---
 title: "Swelling as a measure of activation"
 area: "Exercise Science"
+subtopic: "Hypertrophy & Mechanisms"
 bottomLine: "Both kinds of post-workout swelling track fast twitch fiber activation. The swelling measured right after a set reflects metabolite accumulation, and the swelling measured days later reflects muscle damage, and fast twitch fibers drive both. That makes swelling a usable read on which muscle an exercise works, and the studies that have done it return answers that match the muscles' leverages."
 tags:
   - "hypertrophy"

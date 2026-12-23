@@ -1,6 +1,7 @@
 ---
 title: "Detraining adaptations speed"
 area: "Exercise Science"
+subtopic: "Hypertrophy & Mechanisms"
 bottomLine: "After training stops, sarcomeres are lost in about 2 weeks, hypertrophy in about a month, tendon stiffness in about 2 months, and neural adaptations over 6–12+ months. Small doses maintain them: roughly 3–4 sets once a week for size and 1–2 stretched-position sets a week for sarcomeres."
 tags:
   - "detraining"

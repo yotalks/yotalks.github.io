@@ -1,6 +1,7 @@
 ---
 title: "Artificial sweeteners"
 area: "Nutrition & Health"
+subtopic: "Diet & Disease"
 bottomLine: "In large, long-running cohorts, artificially sweetened drinks aren't linked to diabetes or heart disease. In trials they don't change insulin sensitivity, glucose, insulin, cholesterol or body weight. Replacing sugary drinks with them leads to slightly lower weight, about as well as water does. A widely reported link to stroke and dementia came from a small cohort with many unadjusted analyses and likely reverse causation. Aspartame is well below safe intake limits at current consumption. A cancer link from the NutriNet-Santé cohort hasn't been replicated in other cohorts, and erythritol's link to heart attacks and strokes comes from high-risk patients and may reflect the body's own erythritol production."
 tags:
   - "nutrition"

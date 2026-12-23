@@ -1,6 +1,7 @@
 ---
 title: "GLP 1s"
 area: "Nutrition & Health"
+subtopic: "Weight Loss & GLP-1s"
 bottomLine: "GLP-1 drugs (semaglutide < tirzepatide < retatrutide) produce large weight loss that is mostly fat, with muscle loss comparable to other weight loss and better physical function. Serious side effects are rare, GI effects fade and are reduced by slow titration, and weight returns after stopping unless maintained. In children aged 6 to 12, semaglutide slowed height growth, which is expected because obesity speeds childhood growth and then shrinks the pubertal growth spurt."
 tags:
   - "weight-loss"

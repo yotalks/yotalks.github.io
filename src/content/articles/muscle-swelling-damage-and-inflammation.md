@@ -1,6 +1,7 @@
 ---
 title: "Muscle swelling, damage, and inflammation"
 area: "Exercise Science"
+subtopic: "Hypertrophy & Mechanisms"
 bottomLine: "The swelling that builds over the days after a damaging workout is mostly inside the muscle fibers, not between them, which is why it inflates measurements of muscle size. Four lines of evidence tie it to muscle damage: it's larger in fast twitch fibers, it scales with exercise intensity, it tracks local fatigue, and it follows the same time course as damage, including the secondary rise. Blunting oxidative stress or inflammation reduces it. One explanation for why it peaks so late is that fragments of broken-down protein get trapped inside the fiber and draw water in by osmosis."
 tags:
   - "hypertrophy"

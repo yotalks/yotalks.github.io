@@ -1,6 +1,7 @@
 ---
 title: "Black White IQ gap"
 area: "Ethics & Society"
+subtopic: "Society, Law & Economics"
 bottomLine: "Environmental adjustments, adoption studies and genetic selection tests suggest most of the Black–White IQ gap is environmental; high heritability within groups says nothing about differences between groups."
 tags:
   - "race-iq"

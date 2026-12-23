@@ -1,6 +1,7 @@
 ---
 title: "Acrylamide"
 area: "Nutrition & Health"
+subtopic: "Seed Oils"
 bottomLine: "Acrylamide forms from sugars and amino acids during high-heat cooking, not from the oil itself, though unsaturated oils produce more of it than saturated fats. Humans detoxify it faster than the rodents in which it causes cancer, meta-analyses find little or no link between dietary acrylamide and most cancers, and heated soybean oil is still linked to less heart disease than heated palm oil."
 tags:
   - "nutrition"

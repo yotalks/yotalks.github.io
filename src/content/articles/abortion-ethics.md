@@ -1,6 +1,7 @@
 ---
 title: "Abortion Ethics"
 area: "Ethics & Society"
+subtopic: "Abortion & Reproduction"
 bottomLine: "Thomson argues a right to life doesn't include a right to use someone else's body. The debate centers on the responsibility objection (whether causing a dependent fetus to exist creates a duty to sustain it), with Boonin and Liebegott defending Thomson and Beckwith and Lang pushing back."
 tags:
   - "ethics"

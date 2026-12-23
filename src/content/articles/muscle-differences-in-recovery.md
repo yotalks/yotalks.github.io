@@ -1,6 +1,7 @@
 ---
 title: "Muscle differences in recovery"
 area: "Exercise Science"
+subtopic: "Fatigue & Recovery"
 bottomLine: "Muscles with more fast twitch fibers, and muscles we can activate more fully, get more damaged by the same training volume. Lower body muscles tend to be large and slow twitch, so they usually recover faster than most upper body muscles, except the hamstrings. The biceps, triceps and pecs are damaged most easily, the rear delts and traps least, and the front and side delts, lats and other back muscles fall in between."
 tags:
   - "exercise"

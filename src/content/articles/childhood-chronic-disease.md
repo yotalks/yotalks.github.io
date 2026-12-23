@@ -1,6 +1,7 @@
 ---
 title: "Childhood chronic disease"
 area: "Ethics & Society"
+subtopic: "Health Policy"
 bottomLine: "The 2025 MAHA report says over 40% of US children have a chronic condition, but its own cited source gives 37.5%. Chronic conditions really are rising (from about 23% to 30% of 5–17-year-olds between 1999 and 2018), and 77% of 17–24-year-olds can't join the military without a waiver. Not every rising condition is equally real, though: eczema and food allergies mostly reflect real increases, while the rise in celiac disease is mostly an artifact."
 tags:
   - "health-policy"

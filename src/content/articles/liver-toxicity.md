@@ -1,6 +1,7 @@
 ---
 title: "Liver toxicity"
 area: "Exercise Science"
+subtopic: "Anabolic Steroids (AAS)"
 bottomLine: "AAS damage the liver through six mechanisms: oxidative stress and inflammation, endocrine disruption to sterol production, androgen/estrogen receptor-driven hepatocyte proliferation, nodular regenerative hyperplasia, sinusoidal endothelial injury leading to peliosis hepatis, and interference with bile secretion machinery. None of them is unique to 17a-alkylated orals, which are worse only because resisting oxidation lets them reach much higher concentrations in the liver. Standard blood panels really only capture the bile secretion mechanism, so they give no early warning for peliosis hepatis, pathological hyperplasia, or suppressed cytochrome P450 capacity. Ultrasound catches an increase in liver size without identifying which of four tissue changes produced it, and elastography adds fibrosis."
 tags:
   - "supplements"

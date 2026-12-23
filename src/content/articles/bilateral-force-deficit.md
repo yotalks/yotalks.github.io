@@ -1,6 +1,7 @@
 ---
 title: "Bilateral force deficit"
 area: "Exercise Science"
+subtopic: "Strength & Performance"
 bottomLine: "The bilateral force deficit occurs when the force from both limbs together falls below the sum of their separate efforts."
 tags:
   - "strength"

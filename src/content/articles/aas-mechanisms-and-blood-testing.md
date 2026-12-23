@@ -1,6 +1,7 @@
 ---
 title: "AAS mechanisms and blood testing"
 area: "Exercise Science"
+subtopic: "Anabolic Steroids (AAS)"
 bottomLine: "Side effects run through eight separate mechanisms, and routine testing covers them very unevenly. Oxidative stress, inflammation and apoptosis are the worst served, with oxidative stress essentially unmeasurable outside a research lab, so there is no early warning before structural damage appears. Connective tissue has no test at any level, so those problems surface only at the point of injury. Downstream imaging and functional tests exist for the heart, kidneys and liver, but nothing equivalent exists for the brain. Receptor effects are intracrine, so serum hormone levels don't reflect activity inside the affected tissue."
 tags:
   - "supplements"

@@ -1,6 +1,7 @@
 ---
 title: "LDL and Heart Disease"
 area: "Nutrition & Health"
+subtopic: "Heart Health & Lipids"
 bottomLine: "LDL and other ApoB-carrying lipoproteins cause atherosclerotic heart disease. Risk rises continuously with lifetime exposure without a safe threshold, genetic variants lowering LDL from birth cut heart disease dramatically, and every intervention that lowers LDL in randomized trials cuts major vascular events by roughly 21–25% per mmol/L, even from very low starting levels."
 tags:
   - heart-health

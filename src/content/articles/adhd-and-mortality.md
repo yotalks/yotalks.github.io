@@ -1,6 +1,7 @@
 ---
 title: "ADHD and mortality"
 area: "Nutrition & Health"
+subtopic: "Medicine, Skin & Vaccines"
 bottomLine: "People with ADHD have about 71% higher all-cause mortality, with higher risk of death from suicide, injuries and natural causes. Among people with ADHD, taking ADHD medication is linked to about 25% lower all-cause mortality. These are observational findings, and the medication result rests on only 3 studies, so it doesn't show medication causes the lower risk."
 tags:
   - "health"

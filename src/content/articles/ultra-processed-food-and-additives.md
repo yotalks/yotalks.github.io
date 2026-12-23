@@ -1,6 +1,7 @@
 ---
 title: "Ultra-processed food and additives"
 area: "Nutrition & Health"
+subtopic: "Diet & Disease"
 bottomLine: "This note finds weak support for many of the MAHA report's specific claims about food additives and children's chronic disease. It reviews omega-6 fats, food dyes, BHT and aspartame, while treating titanium dioxide as an exception. It also examines claims about the safety of European versus US infant formula."
 tags:
   - "nutrition"

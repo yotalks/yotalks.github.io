@@ -5,27 +5,47 @@ import { getCollection } from 'astro:content';
 
 const articles = await getCollection('articles');
 
-function clip(text: string, max = 165): string {
+function clip(text: string, max = 160): string {
   const clean = text.replace(/\s+/g, ' ').trim();
   if (clean.length <= max) return clean;
   return clean.slice(0, max).replace(/\s+\S*$/, '') + '…';
 }
 
-const areas = [...new Set(articles.map((t) => t.data.area))].sort();
+const AREA_ORDER = [
+  'Exercise Science',
+  'Nutrition & Health',
+  'Animal Ethics',
+  'Ethics & Society',
+  'Philosophy & Science',
+  'Research Methods',
+];
+
 const items = articles
   .map((t) => ({
     id: t.id,
     title: t.data.title,
     area: t.data.area,
-    excerpt: clip(t.data.bottomLine, 165),
+    subtopic: t.data.subtopic || '',
+    excerpt: clip(t.data.bottomLine, 160),
     tags: t.data.tags.slice(0, 3),
   }))
   .sort((a, b) => a.title.localeCompare(b.title));
 
-const countByArea = new Map<string, number>();
-for (const item of items) {
-  countByArea.set(item.area, (countByArea.get(item.area) ?? 0) + 1);
-}
+const areas = AREA_ORDER.filter((a) => items.some((i) => i.area === a));
+
+// Build Area -> Subtopic -> Items tree
+const tree = areas.map((area) => {
+  const areaItems = items.filter((i) => i.area === area);
+  const subNames = [...new Set(areaItems.map((i) => i.subtopic).filter(Boolean))].sort();
+  const subgroups =
+    subNames.length > 0
+      ? subNames.map((sub) => ({
+          name: sub,
+          items: areaItems.filter((i) => i.subtopic === sub),
+        }))
+      : [{ name: '', items: areaItems }];
+  return { area, count: areaItems.length, subNames, subgroups };
+});
 ---
 
 <BaseLayout title={`${site.articlesTitle} — ${site.siteName}`} description={site.articlesSubtitle}>
@@ -45,7 +65,7 @@ for (const item of items) {
         <input
           type="text"
           id="article-search"
-          placeholder="Filter articles by title, summary, or tag..."
+          placeholder="Filter articles by title, subtopic, or keyword..."
           autocomplete="off"
         />
         <span id="match-count" class="match-count">{items.length}</span>
@@ -58,42 +78,73 @@ for (const item of items) {
         All <span class="pill-count">{items.length}</span>
       </button>
       {
-        areas.map((area) => (
-          <button type="button" class="filter-pill" data-area={area}>
-            {area} <span class="pill-count">{countByArea.get(area)}</span>
+        tree.map((group) => (
+          <button type="button" class="filter-pill" data-area={group.area}>
+            {group.area} <span class="pill-count">{group.count}</span>
           </button>
         ))
       }
     </div>
 
+    {/* Dynamic subtopic pills per area */}
+    {
+      tree
+        .filter((g) => g.subNames.length > 0)
+        .map((group) => (
+          <div class="subtopic-pills" data-subbar-for={group.area} hidden>
+            <button type="button" class="sub-pill active" data-sub="all">
+              All {group.area}
+            </button>
+            {group.subgroups.map((sg) => (
+              <button type="button" class="sub-pill" data-sub={sg.name}>
+                {sg.name} <span class="pill-count">{sg.items.length}</span>
+              </button>
+            ))}
+          </div>
+        ))
+    }
+
     <div id="articles-container" class="articles-groups">
       {
-        areas.map((area) => {
-          const areaItems = items.filter((i) => i.area === area);
-          return (
-            <section class="area-group" data-group-area={area}>
-              <h2 class="group-heading">
-                <span>{area}</span>
-                <span class="group-count">{areaItems.length}</span>
-              </h2>
-              <div class="article-cards">
-                {areaItems.map((item) => (
-                  <a href={`/articles/${item.id}`} class="article-card" data-area={item.area}>
-                    <h3>{item.title}</h3>
-                    <p>{item.excerpt}</p>
-                    {item.tags.length > 0 && (
-                      <div class="tag-row">
-                        {item.tags.map((tag) => (
-                          <span class="tag-chip">#{tag}</span>
-                        ))}
-                      </div>
-                    )}
-                  </a>
-                ))}
+        tree.map((group) => (
+          <section class="area-group" data-group-area={group.area}>
+            <h2 class="group-heading">
+              <span>{group.area}</span>
+              <span class="group-count">{group.count}</span>
+            </h2>
+
+            {group.subgroups.map((sg) => (
+              <div class="subtopic-block" data-sub-block={sg.name}>
+                {sg.name && (
+                  <h3 class="subtopic-heading">
+                    <span>{sg.name}</span>
+                    <span class="sub-count">{sg.items.length}</span>
+                  </h3>
+                )}
+                <div class="article-cards">
+                  {sg.items.map((item) => (
+                    <a
+                      href={`/articles/${item.id}`}
+                      class="article-card"
+                      data-area={item.area}
+                      data-sub={item.subtopic}
+                    >
+                      <h4>{item.title}</h4>
+                      <p>{item.excerpt}</p>
+                      {item.tags.length > 0 && (
+                        <div class="tag-row">
+                          {item.tags.map((tag) => (
+                            <span class="tag-chip">#{tag}</span>
+                          ))}
+                        </div>
+                      )}
+                    </a>
+                  ))}
+                </div>
               </div>
-            </section>
-          );
-        })
+            ))}
+          </section>
+        ))
       }
     </div>
 
@@ -108,46 +159,76 @@ for (const item of items) {
     const input = document.getElementById('article-search');
     const clearBtn = document.getElementById('article-clear');
     const countEl = document.getElementById('match-count');
-    const pills = Array.from(document.querySelectorAll('.filter-pill'));
+    const areaPills = Array.from(document.querySelectorAll('.filter-pill'));
+    const subBars = Array.from(document.querySelectorAll('.subtopic-pills'));
     const groups = Array.from(document.querySelectorAll('.area-group'));
     const emptyEl = document.getElementById('articles-empty');
-    let selectedArea = 'all';
 
-    // Cache lowercase text once for instant filtering across 300+ cards
-    const cardEntries = groups.map((group) => ({
+    let selectedArea = 'all';
+    let selectedSub = 'all';
+
+    // Pre-cache text for instant search across 300+ cards
+    const treeEntries = groups.map((group) => ({
       group,
-      cards: Array.from(group.querySelectorAll('.article-card')).map((el) => ({
-        el,
-        area: el.dataset.area,
-        text: el.textContent.toLowerCase(),
+      area: group.dataset.groupArea,
+      blocks: Array.from(group.querySelectorAll('.subtopic-block')).map((block) => ({
+        block,
+        sub: block.dataset.subBlock,
+        cards: Array.from(block.querySelectorAll('.article-card')).map((el) => ({
+          el,
+          text: (el.textContent + ' ' + (el.dataset.sub || '')).toLowerCase(),
+        })),
       })),
     }));
 
+    function syncSubBars() {
+      for (const bar of subBars) {
+        const show = bar.dataset.subbarFor === selectedArea;
+        bar.hidden = !show;
+        if (show) {
+          bar.querySelectorAll('.sub-pill').forEach((p) => {
+            p.classList.toggle('active', p.dataset.sub === selectedSub);
+          });
+        }
+      }
+    }
+
+    // URL query support: ?area=Exercise+Science&subtopic=Anabolic+Steroids+(AAS)
     const params = new URLSearchParams(window.location.search);
-    const initialArea = params.get('area');
-    if (initialArea) {
-      const hit = pills.find((p) => p.dataset.area === initialArea);
+    const initArea = params.get('area');
+    const initSub = params.get('subtopic');
+    if (initArea) {
+      const hit = areaPills.find((p) => p.dataset.area === initArea);
       if (hit) {
-        selectedArea = initialArea;
-        pills.forEach((p) => p.classList.toggle('active', p === hit));
+        selectedArea = initArea;
+        areaPills.forEach((p) => p.classList.toggle('active', p === hit));
+        if (initSub) selectedSub = initSub;
       }
     }
 
     function applyFilter() {
       const q = input.value.trim().toLowerCase();
       clearBtn.hidden = !q;
+      syncSubBars();
 
       let totalVisible = 0;
-      for (const { group, cards } of cardEntries) {
+      for (const g of treeEntries) {
+        const areaOk = selectedArea === 'all' || g.area === selectedArea;
         let groupVisible = 0;
-        for (const c of cards) {
-          const areaOk = selectedArea === 'all' || c.area === selectedArea;
-          const queryOk = !q || c.text.includes(q);
-          const show = areaOk && queryOk;
-          c.el.hidden = !show;
-          if (show) groupVisible += 1;
+        for (const b of g.blocks) {
+          const subOk = !areaOk
+            ? false
+            : selectedArea === 'all' || selectedSub === 'all' || b.sub === selectedSub;
+          let blockVisible = 0;
+          for (const c of b.cards) {
+            const show = subOk && (!q || c.text.includes(q));
+            c.el.hidden = !show;
+            if (show) blockVisible += 1;
+          }
+          b.block.hidden = blockVisible === 0;
+          groupVisible += blockVisible;
         }
-        group.hidden = groupVisible === 0;
+        g.group.hidden = groupVisible === 0;
         totalVisible += groupVisible;
       }
       countEl.textContent = String(totalVisible);
@@ -161,11 +242,21 @@ for (const item of items) {
       input.focus();
     });
 
-    pills.forEach((pill) => {
+    areaPills.forEach((pill) => {
       pill.addEventListener('click', () => {
         selectedArea = pill.dataset.area;
-        pills.forEach((p) => p.classList.toggle('active', p === pill));
+        selectedSub = 'all';
+        areaPills.forEach((p) => p.classList.toggle('active', p === pill));
         applyFilter();
+      });
+    });
+
+    subBars.forEach((bar) => {
+      bar.querySelectorAll('.sub-pill').forEach((pill) => {
+        pill.addEventListener('click', () => {
+          selectedSub = pill.dataset.sub;
+          applyFilter();
+        });
       });
     });
 
@@ -250,10 +341,22 @@ for (const item of items) {
     display: flex;
     flex-wrap: wrap;
     gap: 0.45rem;
-    margin-bottom: 2rem;
+    margin-bottom: 0.75rem;
   }
 
-  .filter-pill {
+  .subtopic-pills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+    padding: 0.65rem 0.8rem;
+    margin-bottom: 1.75rem;
+    border-radius: var(--radius-sm);
+    border: 1px solid var(--border);
+    background: var(--bg-elevated);
+  }
+
+  .filter-pill,
+  .sub-pill {
     display: inline-flex;
     align-items: center;
     gap: 0.4rem;
@@ -267,12 +370,19 @@ for (const item of items) {
     transition: all 140ms ease;
   }
 
-  .filter-pill:hover {
+  .sub-pill {
+    padding: 0.25rem 0.62rem;
+    font-size: 0.76rem;
+  }
+
+  .filter-pill:hover,
+  .sub-pill:hover {
     border-color: var(--border-strong);
     color: var(--text);
   }
 
-  .filter-pill.active {
+  .filter-pill.active,
+  .sub-pill.active {
     border-color: var(--accent-border);
     background: var(--accent-soft);
     color: var(--accent);
@@ -285,35 +395,62 @@ for (const item of items) {
   }
 
   .articles-groups {
+    margin-top: 1.5rem;
     display: flex;
     flex-direction: column;
-    gap: 2.4rem;
+    gap: 2.75rem;
   }
 
   .group-heading {
     display: flex;
     align-items: baseline;
     justify-content: space-between;
-    margin: 0 0 0.9rem;
-    padding-bottom: 0.45rem;
-    border-bottom: 1px solid var(--border);
+    margin: 0 0 1.25rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 1px solid var(--border-strong);
     font-family: var(--font-mono);
-    font-size: 0.76rem;
+    font-size: 0.8rem;
     text-transform: uppercase;
     letter-spacing: 0.08em;
-    color: var(--text-muted);
-    font-weight: 500;
+    color: var(--text);
+    font-weight: 600;
   }
 
   .group-count {
+    color: var(--accent);
+    font-size: 0.74rem;
+  }
+
+  .subtopic-block {
+    margin-bottom: 1.75rem;
+  }
+
+  .subtopic-block:last-child {
+    margin-bottom: 0;
+  }
+
+  .subtopic-heading {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    margin: 0 0 0.7rem;
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: var(--text-secondary);
+    letter-spacing: -0.01em;
+  }
+
+  .sub-count {
+    font-family: var(--font-mono);
+    font-size: 0.7rem;
     color: var(--text-dim);
-    font-size: 0.72rem;
+    font-weight: 400;
   }
 
   .article-cards {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 0.75rem;
+    gap: 0.7rem;
   }
 
   @media (max-width: 720px) {
@@ -325,7 +462,7 @@ for (const item of items) {
   .article-card {
     display: flex;
     flex-direction: column;
-    padding: 1rem 1.15rem;
+    padding: 0.95rem 1.1rem;
     border-radius: var(--radius);
     border: 1px solid var(--border);
     background: var(--bg-elevated);
@@ -337,9 +474,9 @@ for (const item of items) {
     background: var(--bg-subtle);
   }
 
-  .article-card h3 {
+  .article-card h4 {
     margin: 0 0 0.35rem;
-    font-size: 0.98rem;
+    font-size: 0.96rem;
     font-weight: 600;
     letter-spacing: -0.015em;
     color: var(--text);
@@ -347,7 +484,7 @@ for (const item of items) {
 
   .article-card p {
     margin: 0;
-    font-size: 0.85rem;
+    font-size: 0.84rem;
     color: var(--text-muted);
     line-height: 1.55;
     display: -webkit-box;
@@ -361,7 +498,7 @@ for (const item of items) {
     display: flex;
     flex-wrap: wrap;
     gap: 0.4rem;
-    margin-top: 0.65rem;
+    margin-top: 0.6rem;
   }
 
   .tag-chip {

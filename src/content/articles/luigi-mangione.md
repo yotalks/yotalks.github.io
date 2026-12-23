@@ -1,6 +1,7 @@
 ---
 title: "Luigi Mangione"
 area: "Ethics & Society"
+subtopic: "Society, Law & Economics"
 bottomLine: "Under the FBI/DHS statutory definition (18 USC § 2331(5)), violent criminal acts intended to intimidate civilians or influence government fit \"domestic terrorism,\" though no standalone federal domestic terrorism crime exists and a NY judge dismissed the state terrorism counts in September 2025 while keeping second-degree murder."
 tags:
   - "politics"

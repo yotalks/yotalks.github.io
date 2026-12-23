@@ -1,6 +1,7 @@
 ---
 title: "Exercise isn't a stressor"
 area: "Exercise Science"
+subtopic: "Fatigue & Recovery"
 bottomLine: "Strength coaches often call workouts \"stressors\", but stress researchers define a stressor as an adverse experience the brain perceives as unpredictable and uncontrollable. A planned, voluntary workout is neither. This matters because stressors add up toward illness, so if exercise were one, you'd avoid it in stressful times. Instead, exercise tends to relieve stress."
 tags:
   - "recovery"

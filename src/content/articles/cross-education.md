@@ -1,6 +1,7 @@
 ---
 title: "Cross-education"
 area: "Exercise Science"
+subtopic: "Strength & Performance"
 bottomLine: "Training one limb also makes the opposite, untrained limb stronger. The transfer runs through the nervous system, not the muscle: the untrained limb gets better voluntary activation and less antagonist coactivation, and skill carries over too, but its muscle doesn't grow and still shrinks if it was trained before. The effect is small and needs more than a couple of weeks of minimal training to show up."
 tags:
   - "neural"

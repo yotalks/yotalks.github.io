@@ -1,6 +1,7 @@
 ---
 title: "Latissimus dorsi training"
 area: "Exercise Science"
+subtopic: "Programming & Muscle Groups"
 bottomLine: "The lats have two regions that need different exercises. The upper (thoracic) region has its best leverage for pulling the arm down in front of the body, peaking about 45° from the anatomical position, so narrow-grip rows train it best. The lower (lumbopelvic) region has its best leverage for pulling the arm down to the side, peaking about 60°, so wide-grip pull-ups and pulldowns train it best."
 tags:
   - "hypertrophy"

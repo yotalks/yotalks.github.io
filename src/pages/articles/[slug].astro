@@ -32,6 +32,16 @@ const incoming = graph.incoming.get(focusId) ?? [];
         <a href="/articles">Articles</a>
         <span>/</span>
         <a href={`/articles?area=${encodeURIComponent(entry.data.area)}`}>{entry.data.area}</a>
+        {entry.data.subtopic && (
+          <>
+            <span>/</span>
+            <a
+              href={`/articles?area=${encodeURIComponent(entry.data.area)}&subtopic=${encodeURIComponent(entry.data.subtopic)}`}
+            >
+              {entry.data.subtopic}
+            </a>
+          </>
+        )}
       </nav>
       <span class="read-time">{readMinutes} min read</span>
     </div>

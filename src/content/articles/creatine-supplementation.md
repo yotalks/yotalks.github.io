@@ -1,6 +1,7 @@
 ---
 title: "Creatine Supplementation"
 area: "Exercise Science"
+subtopic: "Protein & Supplements"
 bottomLine: "Creatine improves repetition strength through fatigue resistance rather than increasing ATP availability, and its muscle size increases are largely intracellular water swelling rather than true myofibrillar hypertrophy. There is no need to cycle it, and supplementation may also improve memory in vegetarians."
 tags:
   - supplements

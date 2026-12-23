@@ -1,6 +1,7 @@
 ---
 title: "Vegan children"
 area: "Nutrition & Health"
+subtopic: "Vegan & Plant-Based Diets"
 bottomLine: "Most studies find vegan and vegetarian children grow within the normal range, and vegetarian children can be as tall as or taller than meat-eaters. The largest recent study of young vegan children found them about 3 cm shorter, with lower bone mineral content and more B12 and iron deficiency, alongside better cholesterol. A well-planned vegan diet with supplements, especially B12 and vitamin D, seems able to support normal growth, but how often families plan it well is unknown. After correcting that study for multiple comparisons, the height, bone and iron differences are no longer significant, while lower cholesterol and fat mass, and lower B12 and vitamin D in children not supplementing, remain."
 tags:
   - "nutrition"

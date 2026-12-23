@@ -1,6 +1,7 @@
 ---
 title: "Dental caries"
 area: "Nutrition & Health"
+subtopic: "Medicine, Skin & Vaccines"
 bottomLine: "Cavities come from oral bacteria fermenting dietary sugars into acid that dissolves enamel, and about 2.5 billion people have untreated decay in permanent teeth. Fluoride toothpaste has strong trial evidence and the benefit rises with concentration, while flossing's evidence is weak. A genetically modified *S. mutans* strain that can't produce lactic acid, BCS3-L1, is now sold direct to consumers, but its published evidence stops at rodent studies from 2000 and no controlled human efficacy trial has been published."
 tags:
   - "nutrition"

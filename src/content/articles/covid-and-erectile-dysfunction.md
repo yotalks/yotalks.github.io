@@ -1,6 +1,7 @@
 ---
 title: "COVID and erectile dysfunction"
 area: "Nutrition & Health"
+subtopic: "Medicine, Skin & Vaccines"
 bottomLine: "COVID-19 is linked to a higher risk of erectile dysfunction (ED), and the link is plausibly causal: the virus has been found in the penile tissue of men who developed ED after COVID-19, and in animals it infects and damages the male genital tract. Vaccination prevented the damage in hamsters. The human data are still observational and imprecise, and some of the link may come from anxiety. It matters because ED is linked to higher mortality and self-harm."
 tags:
   - "infectious-disease"

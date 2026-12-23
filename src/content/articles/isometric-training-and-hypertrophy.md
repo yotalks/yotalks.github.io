@@ -1,6 +1,7 @@
 ---
 title: "Isometric training and hypertrophy"
 area: "Exercise Science"
+subtopic: "Hypertrophy & Mechanisms"
 bottomLine: "Isometric contractions stimulate hypertrophy the same way dynamic reps do. Growth needs high motor unit recruitment and high tension on each activated fiber. In an isometric contraction the fibers don't shorten, so tension on every activated fiber is high, and the only thing left to control is recruitment, which mostly comes from effort. A high-effort isometric held for more than a couple of seconds works like a heavy rep. The main practical problem is tracking progressive overload."
 tags:
   - "exercise"
