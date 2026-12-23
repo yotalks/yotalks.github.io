@@ -32,6 +32,7 @@ const FRAMEWORK_IDS = new Set([
   'name-the-trait',
   'anti-predation-and-culling-predators',
   'anti-rewilding-and-displacing-nature',
+  'pro-displacing-nature',
   'anti-anti-natalism',
   'abortion-sentience-framework',
   'vegan-bivalves',
@@ -77,6 +78,7 @@ const coreArg = argById.get('name-the-trait');
 const wildBranch = [
   argById.get('anti-predation-and-culling-predators'),
   argById.get('anti-rewilding-and-displacing-nature'),
+  argById.get('pro-displacing-nature'),
   argById.get('anti-anti-natalism'),
 ].filter((a): a is NonNullable<typeof a> => Boolean(a));
 const sentienceBranch = [

@@ -1,5 +1,5 @@
 ---
-title: "Anti Predation & Pro Culling Predators"
+title: "Pro Culling Predators"
 area: "Ethics & Society"
 summary: "If animal rights are the logical extension of trait-adjusted human rights, then just as humans have a right not to be hunted and eaten alive—and lethal defensive force is justified to save hunted humans—wild prey animals hold that same right, justifying culling predators (and exposing the inconsistency of vegans who defend predation, since animal agriculture counts as predation)."
 confidence: 8
@@ -58,4 +58,4 @@ Some vegans reject culling predators by claiming that predation in nature is per
 - **Thresholds, not total inaction:** Even where removing *all* predators would risk ecological harm, that would only justify capping predator reduction below a collapse threshold—not accepting perpetual mass predation as good.
 - **Consistency check (the xenomorph test):** If an alien predator hunted humans in a "natural" cycle and shooting it risked human overpopulation or environmental strain, we would still shoot the predator rather than let humans be eaten alive.
 
-See full details in [Culling Predators](/articles/culling-predators) and how this extends directly to [Anti Rewilding & Pro Displacing Nature](/arguments/anti-rewilding-and-displacing-nature).
+See full details in [Culling Predators](/articles/culling-predators) and how this extends directly to [Anti Rewilding](/arguments/anti-rewilding-and-displacing-nature) and [Pro Displacing Nature](/arguments/pro-displacing-nature).

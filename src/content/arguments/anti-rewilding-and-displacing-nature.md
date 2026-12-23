@@ -1,15 +1,15 @@
 ---
-title: "Anti Rewilding & Pro Displacing Nature"
+title: "Anti Rewilding"
 area: "Ethics & Society"
-summary: "Extending trait-adjusted human rights to animals implies animals have a right not to be bred or released into wild ecosystems defined by predation, starvation, and disease—making rewilding morally unjustified and non-violently displacing nature preferable to preserving wild suffering."
+summary: "Extending trait-adjusted human rights to animals implies sentient animals have a right not to be bred or released into wild ecosystems defined by routine predation, starvation, and disease—making intentional rewilding morally unjustified."
 confidence: 7
 definitions:
   - symbol: "S(x)"
     meaning: "x is a sentient being covered by trait-adjusted human rights"
   - symbol: "R(x)"
     meaning: "x has a right not to be bred or placed into wild conditions of routine predation, starvation, and disease"
-  - symbol: "W(x)"
-    meaning: "intentionally rewilding x into brutal wild ecosystems is morally unjustified (and non-violently displacing wild habitat is preferable)"
+  - symbol: "J(x)"
+    meaning: "intentionally rewilding x into wild ecosystems is morally justified"
   - symbol: "x"
     meaning: "a sentient being"
   - symbol: "a"
@@ -22,29 +22,30 @@ premises:
       - title: "Pro Animal Rights"
         href: "/arguments/name-the-trait"
   - label: "P2"
-    text: "For any sentient being x with a right not to be bred into wild conditions of routine predation, starvation, and disease, intentionally rewilding x into nature is morally unjustified and non-violently displacing nature is preferable to expanding wild suffering."
-    formal: "∀x(R(x) → W(x))"
+    text: "For any sentient being x with a right not to be bred or placed into wild conditions of routine predation, starvation, and disease, intentionally rewilding x into wild ecosystems is not morally justified."
+    formal: "∀x(R(x) → ¬J(x))"
     links:
-      - title: "Anti Predation & Pro Culling Predators"
+      - title: "Pro Culling Predators"
         href: "/arguments/anti-predation-and-culling-predators"
   - label: "P3"
-    text: "Wild animals targeted by rewilding programs are sentient beings covered by trait-adjusted human rights."
+    text: "A wild sentient animal is a sentient being covered by trait-adjusted human rights."
     formal: "S(a)"
     links:
       - title: "Animal Rights"
         href: "/articles/animal-rights"
 conclusion:
   label: "C"
-  text: "Therefore, rewilding sentient animals into wild ecosystems is morally unjustified, and non-violently displacing nature is preferable to preserving wild animal suffering."
-  formal: "∴ W(a)"
+  text: "Therefore, intentionally rewilding wild sentient animals into wild ecosystems is not morally justified."
+  formal: "∴ ¬J(a)"
 buildsOn:
   - "name-the-trait"
   - "anti-predation-and-culling-predators"
 entails:
-  - "anti-anti-natalism"
+  - "pro-displacing-nature"
 relatedArticles:
   - "culling-predators"
   - "animal-rights"
+  - "wild-animal-suffering"
 ---
 
-This position sits directly downstream of [Pro Animal Rights (Name the Trait)](/arguments/name-the-trait) and [Anti Predation & Pro Culling Predators](/arguments/anti-predation-and-culling-predators): romanticizing "untouched nature" ignores that wild habitats are dominated by predation, parasitism, and starvation. It also feeds directly into [Anti Anti-Natalism (Pragmatic Natalism)](/arguments/anti-anti-natalism), because human land displacement reduces wild-animal suffering at a massive scale.
+This position sits directly downstream of [Pro Animal Rights](/arguments/name-the-trait) and [Pro Culling Predators](/arguments/anti-predation-and-culling-predators): romanticizing "untouched nature" ignores that wild habitats are dominated by predation, parasitism, and starvation. It connects directly to [Pro Displacing Nature](/arguments/pro-displacing-nature).

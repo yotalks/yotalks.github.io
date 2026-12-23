@@ -29,16 +29,16 @@ premises:
     links:
       - title: "Negative Utilitarianism"
         href: "/articles/anti-natalism#negative-utilitarianism"
-      - title: "Anti Rewilding & Pro Displacing Nature"
-        href: "/arguments/anti-rewilding-and-displacing-nature"
+      - title: "Pro Displacing Nature"
+        href: "/arguments/pro-displacing-nature"
 conclusion:
   label: "C"
   text: "Therefore, anti-natalism is not established on suffering-minimization or asymmetry grounds."
   formal: "∴ ¬A"
 buildsOn:
-  - "anti-rewilding-and-displacing-nature"
+  - "pro-displacing-nature"
 relatedArticles:
   - "anti-natalism"
 ---
 
-This follows directly from taking **wild-animal suffering** seriously ([Anti Rewilding & Pro Displacing Nature](/arguments/anti-rewilding-and-displacing-nature)): if humans stop reproducing, nature reclaims human land and multiplies sentient suffering through predation, starvation, and parasitism (especially once invertebrates are counted). Confidence is 6/10 because long-run total-suffering forecasts across centuries remain inherently uncertain and depend on whether humanity trends toward veganism.
+This follows directly from taking **wild-animal suffering** seriously ([Pro Displacing Nature](/arguments/pro-displacing-nature)): if humans stop reproducing, nature reclaims human land and multiplies sentient suffering through predation, starvation, and parasitism (especially once invertebrates are counted). Confidence is 6/10 because long-run total-suffering forecasts across centuries remain inherently uncertain and depend on whether humanity trends toward veganism.
