@@ -2,6 +2,7 @@
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import site from '../../data/site.json';
 import { getCollection } from 'astro:content';
+import { buildProofUrl } from '../../lib/logic';
 
 const args = await getCollection('arguments');
 
@@ -22,12 +23,15 @@ const items = args
     confidence: a.data.confidence,
     premiseCount: a.data.premises.length,
     definitionCount: a.data.definitions.length,
+    hasProof: Boolean(buildProofUrl(a.data.premises, a.data.conclusion, a.data.proofUrl)),
     searchBlob: [
       a.data.title,
       a.data.area,
       a.data.summary,
-      ...a.data.premises.map((p) => p.text),
+      ...a.data.definitions.map((d) => `${d.symbol} ${d.meaning}`),
+      ...a.data.premises.map((p) => `${p.text} ${p.formal ?? ''}`),
       a.data.conclusion.text,
+      a.data.conclusion.formal ?? '',
     ]
       .join(' ')
       .toLowerCase(),
@@ -49,7 +53,7 @@ for (const item of items) {
 <BaseLayout title={`${site.argumentsTitle} — ${site.siteName}`} description={site.argumentsSubtitle}>
   <div class="args-shell">
     <header class="page-head">
-      <div class="page-eyebrow">{items.length} structured arguments</div>
+      <div class="page-eyebrow">{items.length} formalized inferences</div>
       <h1>{site.argumentsTitle}</h1>
       <p>{site.argumentsSubtitle}</p>
     </header>
@@ -63,18 +67,18 @@ for (const item of items) {
         <input
           type="text"
           id="arg-search"
-          placeholder="Filter arguments or premises..."
+          placeholder="Search titles, summaries, or defined terms..."
           autocomplete="off"
         />
         <button type="button" id="arg-clear" class="clear-btn" aria-label="Clear filter" hidden>×</button>
       </div>
 
       <label class="sort-wrap">
-        <span>Sort</span>
+        <span>Sort by:</span>
         <select id="arg-sort">
           <option value="area">By Area</option>
-          <option value="confidence">Confidence</option>
           <option value="alpha">Alphabetical</option>
+          <option value="confidence">Confidence</option>
           <option value="premises">Premises</option>
         </select>
       </label>
@@ -106,8 +110,30 @@ for (const item of items) {
             data-premises={item.premiseCount}
             data-search={item.searchBlob}
           >
-            <div class="arg-card-top">
+            <div class="arg-card-head">
+              <h2>{item.title}</h2>
               <span class="pill">{item.area}</span>
+            </div>
+
+            <p class="arg-summary">{item.summary}</p>
+
+            <div class="arg-card-foot">
+              <div class="arg-card-meta">
+                <span>{item.premiseCount} premises</span>
+                {item.definitionCount > 0 && (
+                  <>
+                    <span>·</span>
+                    <span>{item.definitionCount} definitions</span>
+                  </>
+                )}
+                {item.hasProof && (
+                  <>
+                    <span>·</span>
+                    <span class="meta-proof">proof</span>
+                  </>
+                )}
+              </div>
+
               <span class="confidence-meter" title={`Confidence ${item.confidence}/10`}>
                 <span class="confidence-dots">
                   {Array.from({ length: 10 }).map((_, i) => (
@@ -116,19 +142,6 @@ for (const item of items) {
                 </span>
                 <span>{item.confidence}/10</span>
               </span>
-            </div>
-
-            <h2>{item.title}</h2>
-            <p class="arg-summary">{item.summary}</p>
-
-            <div class="arg-card-meta">
-              <span>{item.premiseCount} premises</span>
-              {item.definitionCount > 0 && (
-                <>
-                  <span>·</span>
-                  <span>{item.definitionCount} definitions</span>
-                </>
-              )}
             </div>
           </a>
         ))
@@ -183,7 +196,6 @@ for (const item of items) {
         return Number(b.dataset.confidence) - Number(a.dataset.confidence);
       });
 
-      // Clear any previous area headers
       list.querySelectorAll('.arg-area-divider').forEach((el) => el.remove());
 
       let visible = 0;
@@ -210,6 +222,12 @@ for (const item of items) {
     }
 
     searchInput.addEventListener('input', applyFilterAndSort);
+    searchInput.addEventListener('keydown', (e) => {
+      if (e.key === 'Enter') {
+        const firstVisible = cards.find((c) => !c.hidden);
+        if (firstVisible) window.location.href = firstVisible.getAttribute('href');
+      }
+    });
     clearBtn.addEventListener('click', () => {
       searchInput.value = '';
       applyFilterAndSort();
@@ -236,27 +254,30 @@ for (const item of items) {
   }
 
   .page-head {
-    margin-bottom: 1.75rem;
+    text-align: center;
+    margin-bottom: 1.85rem;
   }
 
   .page-eyebrow {
     font-family: var(--font-mono);
     font-size: 0.74rem;
     color: var(--accent);
-    margin-bottom: 0.5rem;
+    margin-bottom: 0.45rem;
   }
 
   .page-head h1 {
-    margin: 0 0 0.5rem;
+    margin: 0 0 0.55rem;
     font-size: 2rem;
-    font-weight: 600;
+    font-weight: 700;
     letter-spacing: -0.03em;
   }
 
   .page-head p {
-    margin: 0;
+    margin: 0 auto;
+    max-width: 600px;
     color: var(--text-muted);
-    font-size: 0.96rem;
+    font-size: 0.95rem;
+    line-height: 1.65;
   }
 
   .controls-bar {
@@ -272,7 +293,7 @@ for (const item of items) {
     display: flex;
     align-items: center;
     gap: 0.55rem;
-    padding: 0 0.8rem;
+    padding: 0 0.85rem;
     height: 40px;
     border-radius: var(--radius-sm);
     border: 1px solid var(--border);
@@ -331,8 +352,9 @@ for (const item of items) {
   .area-pills {
     display: flex;
     flex-wrap: wrap;
+    justify-content: center;
     gap: 0.45rem;
-    margin-bottom: 1.5rem;
+    margin-bottom: 1.65rem;
   }
 
   .filter-pill {
@@ -389,50 +411,70 @@ for (const item of items) {
 
   .arg-card {
     display: block;
-    padding: 1.3rem 1.4rem;
+    padding: 1.25rem 1.4rem;
     border-radius: var(--radius);
     border: 1px solid var(--border);
     background: var(--bg-elevated);
-    transition: border-color 150ms ease, background-color 150ms ease, transform 150ms ease;
+    transition: border-color 160ms ease, background-color 160ms ease, transform 150ms ease;
   }
 
-  .arg-card:hover {
-    border-color: var(--accent-border);
+  .arg-card:hover,
+  .arg-card:focus-visible {
+    border-color: var(--accent);
     background: var(--bg-subtle);
     transform: translateY(-1px);
+    outline: none;
   }
 
-  .arg-card-top {
+  .arg-card:hover h2,
+  .arg-card:focus-visible h2 {
+    color: var(--accent);
+  }
+
+  .arg-card-head {
     display: flex;
     align-items: center;
     justify-content: space-between;
     gap: 0.75rem;
-    margin-bottom: 0.75rem;
+    margin-bottom: 0.5rem;
     flex-wrap: wrap;
   }
 
   .arg-card h2 {
-    margin: 0 0 0.45rem;
-    font-size: 1.15rem;
+    margin: 0;
+    font-size: 1.12rem;
     font-weight: 600;
     letter-spacing: -0.02em;
     color: var(--text);
+    transition: color 150ms ease;
   }
 
   .arg-summary {
-    margin: 0 0 0.9rem;
+    margin: 0 0 0.95rem;
     color: var(--text-muted);
-    font-size: 0.92rem;
+    font-size: 0.91rem;
     line-height: 1.62;
+  }
+
+  .arg-card-foot {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem;
+    flex-wrap: wrap;
   }
 
   .arg-card-meta {
     display: flex;
     align-items: center;
-    gap: 0.5rem;
+    gap: 0.45rem;
     font-family: var(--font-mono);
     font-size: 0.74rem;
     color: var(--text-dim);
+  }
+
+  .meta-proof {
+    color: var(--accent);
   }
 
   .empty-state {

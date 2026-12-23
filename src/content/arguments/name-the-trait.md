@@ -1,37 +1,34 @@
 ---
 title: "Pro Animal Rights (Name the Trait)"
 area: "Ethics & Society"
-summary: "If humans hold moral value protecting them from being farmed and killed for food while non-human animals do not, there must be a morally relevant trait (or set of traits) absent in animals that justifies the difference. In practice, every proposed trait either excludes some humans or licenses unacceptable harm against them."
+summary: "If humans hold moral value protecting them from being farmed and killed for food while non-human animals do not, there must be a morally relevant trait (or conjunction of traits) absent in animals that justifies the difference. In practice, every proposed trait either excludes some humans or licenses unacceptable harm against them."
 confidence: 9
 definitions:
-  - symbol: "H(x)"
-    meaning: "x is a human"
-  - symbol: "A(x)"
-    meaning: "x is a sentient non-human animal"
-  - symbol: "V(x)"
-    meaning: "x has moral value sufficient to make farming and killing x for taste/convenience wrong"
+  - symbol: "P(x)"
+    meaning: "it is morally permissible to farm and kill x for taste or convenience"
   - symbol: "T(x)"
-    meaning: "x possesses the proposed morally relevant trait (or trait cluster)"
+    meaning: "x lacks a morally relevant trait (or conjunction of traits) whose absence in a human would likewise make farming and killing that human permissible"
+  - symbol: "x"
+    meaning: "a sentient being"
+  - symbol: "a"
+    meaning: "a sentient non-human animal"
 premises:
   - label: "P1"
-    text: "If humans have moral value that non-human animals lack, then there is some trait (or combination of traits) present in humans and absent in animals that accounts for that moral difference."
-    formal: "∀x∀y ((H(x) ∧ A(y) ∧ V(x) ∧ ¬V(y)) → ∃T (T(x) ∧ ¬T(y)))"
+    text: "For any sentient being x, if it is morally permissible to farm and kill x for taste or convenience, then x must lack some morally relevant trait (or conjunction of traits) whose absence in a human would likewise make farming and killing that human permissible."
+    formal: "∀x(P(x) → T(x))"
     links:
       - title: "Animal Rights & Trait Rebuttals"
         href: "/articles/animal-rights"
   - label: "P2"
-    text: "For any proposed trait T, if a human lacked T (or had T to the same degree as a non-human animal), it would still be wrong to farm, exploit, and kill that human for food."
-    formal: "∀x ((H(x) ∧ ¬T(x)) → V(x))"
+    text: "For any proposed trait (or conjunction of traits) absent in a sentient non-human animal, a human lacking that trait would still not be permissible to farm and kill for food—so no such trait differentiates sentient non-human animals from humans."
+    formal: "¬T(a)"
     links:
       - title: "Common Trait Rebuttals"
         href: "/articles/animal-rights#common-rebuttals"
-  - label: "P3"
-    text: "Therefore, no proposed trait T successfully separates morally valuable humans from sentient non-human animals without either contradicting P2 or conceding that animals also have moral value."
-    formal: "¬∃T (∀x (V(x) ↔ T(x)) ∧ ∀y (A(y) → ¬T(y)))"
 conclusion:
   label: "C"
-  text: "To remain morally consistent while upholding basic human rights, sentient non-human animals must be granted trait-adjusted moral value that protects them from being farmed and killed for food."
-  formal: "∴ ∀y (A(y) → V(y))"
+  text: "To remain morally consistent while upholding basic human rights, it is not morally permissible to farm and kill sentient non-human animals for taste or convenience."
+  formal: "∴ ¬P(a)"
 relatedArticles:
   - "animal-rights"
 ---

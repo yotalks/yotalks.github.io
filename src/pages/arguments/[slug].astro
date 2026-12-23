@@ -1,7 +1,9 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import site from '../../data/site.json';
 import { getCollection, render } from 'astro:content';
 import { buildKnowledgeGraph } from '../../lib/graph';
+import { buildProofUrl, formatDisplayFormula } from '../../lib/logic';
 
 export async function getStaticPaths() {
   const args = await getCollection('arguments');
@@ -15,16 +17,22 @@ const { entry } = Astro.props;
 const { Content } = await render(entry);
 const hasBody = (entry.body ?? '').trim().length > 0;
 
+const proofUrl = buildProofUrl(entry.data.premises, entry.data.conclusion, entry.data.proofUrl);
+const challengeUrl = site.socials?.discord || '';
+
 const graph = await buildKnowledgeGraph();
 const focusId = `argument:${entry.id}`;
 const outgoing = graph.outgoing.get(focusId) ?? [];
 const incoming = graph.incoming.get(focusId) ?? [];
 ---
 
-<BaseLayout title={`${entry.data.title} — YO Teaches`} description={entry.data.summary}>
-  <article class="reading-shell">
+<BaseLayout title={`${entry.data.title} — ${site.siteName}`} description={entry.data.summary}>
+  <article class="arg-shell">
     <div class="arg-nav">
-      <a href="/arguments" class="back-link">← Arguments</a>
+      <a href="/arguments" class="back-link">
+        <span class="back-circle" aria-hidden="true">←</span>
+        <span>Arguments</span>
+      </a>
       <a href={`/arguments?area=${encodeURIComponent(entry.data.area)}`} class="pill">
         {entry.data.area}
       </a>
@@ -37,52 +45,69 @@ const incoming = graph.incoming.get(focusId) ?? [];
         <span>{entry.data.premises.length} premises</span>
         {entry.data.definitions.length > 0 && (
           <>
-            <span>·</span>
+            <span class="meta-dot">·</span>
             <span>{entry.data.definitions.length} definitions</span>
           </>
         )}
-        {entry.data.proofUrl && (
+        {proofUrl && (
           <>
-            <span>·</span>
-            <a href={entry.data.proofUrl} target="_blank" rel="noopener noreferrer" class="proof-link">
-              proof tree ↗
+            <span class="meta-dot">·</span>
+            <a
+              href={proofUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              class="meta-action"
+              title="Verify deductive validity in Tree Proof Generator"
+            >
+              proof
+            </a>
+          </>
+        )}
+        {challengeUrl && (
+          <>
+            <span class="meta-dot">·</span>
+            <a
+              href={challengeUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              class="meta-action"
+              title="Challenge this argument on Discord"
+            >
+              challenge
             </a>
           </>
         )}
       </div>
 
-      <div class="confidence-row">
-        <span class="confidence-label">confidence</span>
+      <div class="confidence-row" title={`Confidence: ${entry.data.confidence}/10`}>
+        <span class="confidence-label">confidence:</span>
         <span class="confidence-dots" aria-label={`${entry.data.confidence} out of 10`}>
           {Array.from({ length: 10 }).map((_, i) => (
             <span class={`confidence-dot ${i < entry.data.confidence ? 'filled' : ''}`} />
           ))}
         </span>
-        <span class="confidence-val">{entry.data.confidence}/10</span>
       </div>
+
+      <p class="arg-summary">{entry.data.summary}</p>
     </header>
 
-    <div class="bottom-line">
-      <div class="bottom-line-label">Summary</div>
-      <p>{entry.data.summary}</p>
-    </div>
+    <hr class="arg-divider" />
 
     {entry.data.definitions.length > 0 && (
       <section class="defs-section" aria-label="Definitions">
-        <h2 class="section-kicker">Definitions</h2>
         <div class="defs-table-wrap">
           <table class="defs-table">
             <thead>
               <tr>
-                <th>Symbol</th>
-                <th>Definition</th>
+                <th class="col-definiendum">Definiendum</th>
+                <th class="col-definiens">Definiens</th>
               </tr>
             </thead>
             <tbody>
               {entry.data.definitions.map((def) => (
                 <tr>
                   <td class="def-symbol">{def.symbol}</td>
-                  <td>{def.meaning}</td>
+                  <td class="def-meaning">{def.meaning}</td>
                 </tr>
               ))}
             </tbody>
@@ -91,40 +116,44 @@ const incoming = graph.incoming.get(focusId) ?? [];
       </section>
     )}
 
-    <section class="premises-section" aria-label="Argument structure">
-      <h2 class="section-kicker">Structure</h2>
-      <div class="premises-stack">
+    <section class="syllogism-section" aria-label="Formal argument">
+      <div class="syllogism-list">
         {entry.data.premises.map((p) => (
-          <div class="premise-card">
-            <div class="premise-badge">{p.label}</div>
-            <div class="premise-body">
-              <p class="premise-text">{p.text}</p>
-              {p.formal && <div class="premise-formal">{p.formal}</div>}
-              {p.links.length > 0 && (
-                <div class="premise-links">
-                  {p.links.map((l) => (
-                    <a href={l.href} class="evidence-chip">
-                      <span>↗</span>
-                      <span>{l.title}</span>
-                    </a>
-                  ))}
-                </div>
-              )}
-            </div>
+          <div class="syllogism-step">
+            <p class="syllogism-text">
+              <strong class="syllogism-label">{p.label})</strong> {p.text}
+            </p>
+            {p.formal && (
+              <div class="syllogism-formal">{formatDisplayFormula(p.formal, false)}</div>
+            )}
+            {p.links.length > 0 && (
+              <div class="syllogism-links">
+                {p.links.map((l) => (
+                  <a href={l.href} class="evidence-link">
+                    <span aria-hidden="true">↗</span>
+                    <span>{l.title}</span>
+                  </a>
+                ))}
+              </div>
+            )}
           </div>
         ))}
 
-        <div class="premise-card conclusion-card">
-          <div class="premise-badge conclusion-badge">{entry.data.conclusion.label}</div>
-          <div class="premise-body">
-            <p class="premise-text">{entry.data.conclusion.text}</p>
-            {entry.data.conclusion.formal && (
-              <div class="premise-formal">{entry.data.conclusion.formal}</div>
-            )}
-          </div>
+        <div class="syllogism-step conclusion-step">
+          <p class="syllogism-text">
+            <strong class="syllogism-label conclusion-label">{entry.data.conclusion.label})</strong>{' '}
+            {entry.data.conclusion.text}
+          </p>
+          {entry.data.conclusion.formal && (
+            <div class="syllogism-formal conclusion-formal">
+              {formatDisplayFormula(entry.data.conclusion.formal, true)}
+            </div>
+          )}
         </div>
       </div>
     </section>
+
+    <hr class="arg-divider" />
 
     {hasBody && (
       <section class="notes-section">
@@ -135,7 +164,10 @@ const incoming = graph.incoming.get(focusId) ?? [];
     )}
 
     {(outgoing.length > 0 || incoming.length > 0) && (
-      <section class={`connections-grid ${outgoing.length > 0 && incoming.length > 0 ? '' : 'single-col'}`} aria-label="Related notes">
+      <section
+        class={`connections-grid ${outgoing.length > 0 && incoming.length > 0 ? '' : 'single-col'}`}
+        aria-label="Related notes"
+      >
         {outgoing.length > 0 && (
           <div class="conn-panel">
             <h3 class="conn-title">Related</h3>
@@ -177,35 +209,57 @@ const incoming = graph.incoming.get(focusId) ?? [];
 </BaseLayout>
 
 <style>
+  .arg-shell {
+    max-width: 780px;
+    margin: 0 auto;
+  }
+
   .arg-nav {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    margin-bottom: 2rem;
+    margin-bottom: 2.25rem;
   }
 
   .back-link {
-    font-family: var(--font-mono);
-    font-size: 0.8rem;
-    color: var(--text-muted);
-    transition: color 140ms ease;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: var(--accent);
+    transition: opacity 140ms ease;
   }
 
   .back-link:hover {
-    color: var(--accent);
+    opacity: 0.82;
+  }
+
+  .back-circle {
+    width: 22px;
+    height: 22px;
+    border-radius: 999px;
+    background: var(--accent-soft);
+    border: 1px solid var(--accent-border);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.78rem;
+    line-height: 1;
   }
 
   .arg-header {
     text-align: center;
-    margin-bottom: 2rem;
+    max-width: 700px;
+    margin: 0 auto;
   }
 
   .arg-header h1 {
-    margin: 0 0 0.8rem;
-    font-size: clamp(1.75rem, 3.8vw, 2.35rem);
-    font-weight: 600;
-    line-height: 1.18;
-    letter-spacing: -0.03em;
+    margin: 0 0 0.65rem;
+    font-size: clamp(1.65rem, 3.6vw, 2.15rem);
+    font-weight: 700;
+    line-height: 1.2;
+    letter-spacing: -0.025em;
   }
 
   .arg-meta-row {
@@ -213,17 +267,24 @@ const incoming = graph.incoming.get(focusId) ?? [];
     align-items: center;
     justify-content: center;
     flex-wrap: wrap;
-    gap: 0.5rem;
-    font-family: var(--font-mono);
-    font-size: 0.78rem;
-    color: var(--text-dim);
-    margin-bottom: 0.85rem;
+    gap: 0.45rem;
+    font-size: 0.86rem;
+    color: var(--text-muted);
+    margin-bottom: 0.65rem;
   }
 
-  .proof-link {
+  .meta-dot {
+    color: var(--text-dim);
+  }
+
+  .meta-action {
     color: var(--accent);
+    font-weight: 500;
+    transition: opacity 140ms ease;
+  }
+
+  .meta-action:hover {
     text-decoration: underline;
-    text-decoration-color: var(--accent-border);
     text-underline-offset: 3px;
   }
 
@@ -231,32 +292,37 @@ const incoming = graph.incoming.get(focusId) ?? [];
     display: flex;
     align-items: center;
     justify-content: center;
-    gap: 0.55rem;
-    font-family: var(--font-mono);
-    font-size: 0.76rem;
-    color: var(--text-muted);
+    gap: 0.5rem;
+    font-size: 0.82rem;
+    color: var(--text-dim);
+    margin-bottom: 1.5rem;
   }
 
   .confidence-label {
-    color: var(--text-dim);
+    font-style: italic;
   }
 
-  .confidence-val {
-    color: var(--accent);
+  .arg-summary {
+    margin: 0 auto;
+    color: var(--text-secondary);
+    font-size: 0.96rem;
+    line-height: 1.72;
+    max-width: 660px;
   }
 
-  .section-kicker {
-    font-family: var(--font-mono);
-    font-size: 0.74rem;
-    text-transform: uppercase;
-    letter-spacing: 0.08em;
-    color: var(--text-dim);
-    font-weight: 500;
-    margin: 2.25rem 0 0.85rem;
+  .arg-divider {
+    border: none;
+    border-top: 1px solid var(--border);
+    margin: 2rem 0;
+  }
+
+  /* Definiendum / Definiens table (upRoot Nutrition inspired) */
+  .defs-section {
+    margin-bottom: 2.25rem;
   }
 
   .defs-table-wrap {
-    border: 1px solid var(--border);
+    border: 1px solid var(--border-strong);
     border-radius: var(--radius);
     overflow: hidden;
     background: var(--bg-elevated);
@@ -270,124 +336,129 @@ const incoming = graph.incoming.get(focusId) ?? [];
 
   .defs-table th,
   .defs-table td {
-    padding: 0.75rem 1rem;
-    text-align: left;
+    padding: 0.72rem 1rem;
     border-bottom: 1px solid var(--border);
   }
 
   .defs-table th {
-    font-family: var(--font-mono);
-    font-size: 0.72rem;
-    text-transform: uppercase;
-    letter-spacing: 0.06em;
-    color: var(--text-dim);
+    text-align: center;
+    font-weight: 600;
+    font-size: 0.88rem;
+    color: var(--accent);
     background: var(--bg-subtle);
+  }
+
+  .defs-table th:first-child,
+  .defs-table td:first-child {
+    border-right: 1px solid var(--border);
   }
 
   .defs-table tr:last-child td {
     border-bottom: none;
   }
 
+  .col-definiendum,
   .def-symbol {
+    width: 150px;
+    text-align: center;
     font-family: var(--font-mono);
     font-weight: 600;
     color: var(--accent);
     white-space: nowrap;
-    width: 120px;
   }
 
-  .premises-stack {
+  .def-meaning {
+    color: var(--text-secondary);
+    line-height: 1.55;
+  }
+
+  /* Centered syllogism (P1..Pn, C) */
+  .syllogism-section {
+    max-width: 700px;
+    margin: 0 auto;
+  }
+
+  .syllogism-list {
     display: flex;
     flex-direction: column;
-    gap: 0.75rem;
+    gap: 1.75rem;
+    text-align: center;
   }
 
-  .premise-card {
-    display: grid;
-    grid-template-columns: 44px 1fr;
-    gap: 0.9rem;
-    padding: 1.1rem 1.2rem;
-    border-radius: var(--radius);
-    border: 1px solid var(--border);
-    background: var(--bg-elevated);
-  }
-
-  .conclusion-card {
-    border-color: var(--accent-border);
-    background: var(--accent-soft);
-  }
-
-  .premise-badge {
-    width: 36px;
-    height: 30px;
-    border-radius: var(--radius-sm);
-    border: 1px solid var(--border-strong);
-    background: var(--bg-subtle);
+  .syllogism-step {
     display: flex;
+    flex-direction: column;
     align-items: center;
-    justify-content: center;
-    font-family: var(--font-mono);
-    font-size: 0.76rem;
-    font-weight: 600;
-    color: var(--text-muted);
-    margin-top: 2px;
   }
 
-  .conclusion-badge {
-    border-color: var(--accent-border);
-    background: var(--accent);
-    color: #052e16;
-  }
-
-  .premise-text {
+  .syllogism-text {
     margin: 0;
-    font-size: 0.97rem;
-    line-height: 1.62;
+    font-size: 0.98rem;
+    line-height: 1.7;
     color: var(--text);
   }
 
-  .premise-formal {
-    margin-top: 0.5rem;
-    font-family: var(--font-mono);
-    font-size: 0.82rem;
+  .syllogism-label {
     color: var(--accent);
-    opacity: 0.9;
+    font-weight: 700;
+    margin-right: 0.15rem;
   }
 
-  .premise-links {
+  .syllogism-formal {
+    margin-top: 0.4rem;
+    font-family: var(--font-mono);
+    font-size: 0.88rem;
+    font-weight: 600;
+    color: var(--accent);
+    letter-spacing: 0.01em;
+    word-break: break-word;
+  }
+
+  .conclusion-step {
+    padding-top: 0.45rem;
+  }
+
+  .conclusion-formal {
+    font-size: 0.92rem;
+  }
+
+  .syllogism-links {
     display: flex;
     flex-wrap: wrap;
-    gap: 0.45rem;
-    margin-top: 0.75rem;
+    justify-content: center;
+    gap: 0.35rem 0.75rem;
+    margin-top: 0.55rem;
   }
 
-  .evidence-chip {
+  .evidence-link {
     display: inline-flex;
     align-items: center;
-    gap: 0.3rem;
+    gap: 0.25rem;
     font-family: var(--font-mono);
-    font-size: 0.72rem;
-    padding: 0.24rem 0.6rem;
-    border-radius: var(--radius-sm);
-    border: 1px solid var(--border-strong);
-    background: var(--bg-subtle);
-    color: var(--text-secondary);
-    transition: border-color 140ms ease, color 140ms ease;
+    font-size: 0.73rem;
+    color: var(--text-dim);
+    transition: color 140ms ease;
   }
 
-  .evidence-chip:hover {
-    border-color: var(--accent-border);
+  .evidence-link:hover {
     color: var(--accent);
   }
 
   .notes-section {
-    margin-top: 2.5rem;
-    padding-top: 0.5rem;
+    max-width: 700px;
+    margin: 0 auto;
   }
 
-  .conn-empty {
-    margin: 0;
-    font-size: 0.84rem;
-    color: var(--text-dim);
+  @media (max-width: 600px) {
+    .col-definiendum,
+    .def-symbol {
+      width: 96px;
+      font-size: 0.84rem;
+      padding: 0.65rem 0.6rem;
+    }
+
+    .defs-table td {
+      padding: 0.65rem 0.75rem;
+    }
   }
 </style>
