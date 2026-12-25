@@ -43,5 +43,3 @@ relatedArticles:
   - "culling-predators"
   - "animal-rights"
 ---
-
-This feeds directly into [Anti Anti-Natalism](/arguments/anti-anti-natalism): human land use non-violently prevents vast numbers of short-lived wild animals from being born into lives dominated by starvation, parasitism, and predation.

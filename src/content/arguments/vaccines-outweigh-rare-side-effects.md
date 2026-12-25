@@ -48,5 +48,3 @@ relatedArticles:
 relatedArguments:
   - "mechanisms-cant-override-human-outcomes"
 ---
-
-See primary surveillance data and trial comparisons in [Vaccine Safety](/articles/vaccine-safety).

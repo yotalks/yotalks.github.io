@@ -29,5 +29,3 @@ relatedArticles:
   - "fine-tuning"
   - "naturalism"
 ---
-
-Even granting the inference to *some* designer, every observed designer is imperfect and non-divine—so the argument supports an imperfect designer at least as strongly as God. And if God's own nature requires fine-tuning to prefer life, the argument triggers an infinite regress.

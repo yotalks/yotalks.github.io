@@ -37,5 +37,3 @@ relatedArticles:
   - "rule-following-argument"
   - "naturalism"
 ---
-
-See the full breakdown—including the finite-brain/infinite-propositions objection and neuroimaging limitations—in [Rule-Following Argument](/articles/rule-following-argument).

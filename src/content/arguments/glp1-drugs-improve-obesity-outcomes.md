@@ -48,5 +48,3 @@ relatedArticles:
   - "costs-of-obesity"
   - "bariatric-surgery"
 ---
-
-See the detailed trial data on efficacy across subgroups in [Who GLP-1 Drugs Work For](/articles/who-glp-1-drugs-work-for) and adverse-event rates in [GLP-1 Drugs and Side Effects](/articles/glp-1-drugs-and-side-effects).

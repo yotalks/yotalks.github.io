@@ -5,12 +5,10 @@ import Helpers
     exposing
         ( areaIndex
         , areaOrder
-        , clip
         , confidenceLabel
         , formatDisplayFormula
         , frameworkIds
         , isExternalHref
-        , rawHtml
         , sentienceBranchIds
         , wildBranchIds
         )
@@ -111,15 +109,21 @@ indexView model data selectedArea =
                 renderGroupedByArea selectedArea showTreeEmbedded canEmbedFramework argById sorted
 
             else
-                List.map viewArgCard sorted
+                List.map (viewArgCard (selectedArea == Nothing)) sorted
     in
     div [ Attr.class "args-shell" ]
         [ header [ Attr.class "page-head" ]
-            [ div [ Attr.class "page-eyebrow" ]
-                [ text (String.fromInt (List.length data.arguments) ++ " formalized inferences") ]
-            , h1 [] [ text site.argumentsTitle ]
-            , p [] [ text site.argumentsSubtitle ]
-            ]
+            ([ div [ Attr.class "page-eyebrow" ]
+                [ text (String.fromInt (List.length data.arguments) ++ " arguments") ]
+             , h1 [] [ text site.argumentsTitle ]
+             ]
+                ++ (if String.isEmpty (String.trim site.argumentsSubtitle) then
+                        []
+
+                    else
+                        [ p [] [ text site.argumentsSubtitle ] ]
+                   )
+            )
         , div [ Attr.class "controls-bar" ]
             [ div [ Attr.class "search-box" ]
                 [ searchIcon 15
@@ -240,8 +244,7 @@ renderGroupedByArea selectedArea showTreeEmbedded canEmbedFramework argById sort
 
                     else if area == "Ethics & Society" && canEmbedFramework && not showTreeEmbedded then
                         [ div [ Attr.class "fw-restore-bar" ]
-                            [ span [] [ text "Showing all Ethics & Society arguments as a flat list." ]
-                            , button
+                            [ button
                                 [ Attr.type_ "button"
                                 , Attr.class "fw-toggle"
                                 , Events.onClick ToggleFrameworkTree
@@ -259,7 +262,7 @@ renderGroupedByArea selectedArea showTreeEmbedded canEmbedFramework argById sort
                             (\a ->
                                 not (area == "Ethics & Society" && showTreeEmbedded && Set.member a.id frameworkIds)
                             )
-                        |> List.map viewArgCard
+                        |> List.map (viewArgCard False)
             in
             headerNode ++ frameworkBlock ++ visibleCards
     in
@@ -285,11 +288,7 @@ viewFrameworkMap argById =
         Just coreArg ->
             section [ Attr.class "framework-map", Attr.id "framework-map", Attr.attribute "aria-label" "Ethical Consistency Framework" ]
                 [ div [ Attr.class "fw-header" ]
-                    [ div []
-                        [ div [ Attr.class "fw-kicker" ] [ text "Ethical Consistency Framework" ]
-                        , p [ Attr.class "fw-sub" ]
-                            [ text "One sentience-based baseline connects animal rights, wild-animal intervention, abortion, and natalism." ]
-                        ]
+                    [ div [ Attr.class "fw-kicker" ] [ text "Ethical Consistency Framework" ]
                     , button
                         [ Attr.type_ "button"
                         , Attr.class "fw-toggle"
@@ -312,8 +311,6 @@ viewFrameworkMap argById =
                             , confidenceDots True coreArg.confidence
                             ]
                         , strong [] [ text coreArg.title ]
-                        , span [ Attr.class "fw-note" ]
-                            [ text "Trait-adjusted human rights extend to all sentient beings (sentience—not species or cognitive \"personhood\")." ]
                         ]
                     , div [ Attr.class "fw-stem", Attr.attribute "aria-hidden" "true" ] []
                     , div [ Attr.class "fw-branches" ]
@@ -349,7 +346,6 @@ viewFrameworkNode arg =
             [ span [ Attr.class "fw-node-title" ] [ text arg.title ]
             , confidenceDots True arg.confidence
             ]
-        , span [ Attr.class "fw-node-hint" ] [ text (clip 118 arg.summary) ]
         , span [ Attr.class "fw-node-meta" ]
             [ text
                 (String.fromInt (List.length arg.premises)
@@ -361,13 +357,18 @@ viewFrameworkNode arg =
         ]
 
 
-viewArgCard : Argument -> Html Msg
-viewArgCard arg =
+viewArgCard : Bool -> Argument -> Html Msg
+viewArgCard showArea arg =
     a [ Attr.href ("/arguments/" ++ arg.id), Attr.class "arg-card" ]
         [ div [ Attr.class "arg-card-head" ]
-            [ h2 [] [ text arg.title ]
-            , span [ Attr.class "pill" ] [ text arg.area ]
-            ]
+            (h2 [] [ text arg.title ]
+                :: (if showArea then
+                        [ span [ Attr.class "area-label" ] [ text arg.area ] ]
+
+                    else
+                        []
+                   )
+            )
         , p [ Attr.class "arg-summary" ] [ text arg.summary ]
         , div [ Attr.class "arg-card-foot" ]
             [ div [ Attr.class "arg-card-meta" ]
@@ -436,12 +437,11 @@ detailView data slug =
             in
             article [ Attr.class "arg-shell" ]
                 [ div [ Attr.class "arg-nav" ]
-                    [ a [ Attr.href "/arguments", Attr.class "back-link" ]
-                        [ span [ Attr.class "back-circle", Attr.attribute "aria-hidden" "true" ] [ text "←" ]
-                        , span [] [ text "Arguments" ]
+                    [ nav [ Attr.class "breadcrumb", Attr.attribute "aria-label" "Breadcrumb" ]
+                        [ a [ Attr.href "/arguments" ] [ text "Arguments" ]
+                        , span [] [ text "/" ]
+                        , a [ Attr.href (Route.argumentsUrl (Just entry.area)) ] [ text entry.area ]
                         ]
-                    , a [ Attr.href (Route.argumentsUrl (Just entry.area)), Attr.class "pill" ]
-                        [ text entry.area ]
                     ]
                 , header [ Attr.class "arg-header" ]
                     [ h1 [] [ text entry.title ]
@@ -513,12 +513,6 @@ detailView data slug =
                     ]
                 , hr [ Attr.class "arg-divider" ] []
                 , viewLogicalChain upstream downstream
-                , if String.isEmpty (String.trim entry.bodyHtml) then
-                    text ""
-
-                  else
-                    section [ Attr.class "notes-section" ]
-                        [ rawHtml "prose" entry.bodyHtml ]
                 , connectionsSection entry.outgoing entry.incoming
                 ]
 

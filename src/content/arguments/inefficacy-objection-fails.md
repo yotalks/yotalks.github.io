@@ -46,5 +46,3 @@ relatedArticles:
 relatedArguments:
   - "name-the-trait"
 ---
-
-See the full breakdown of threshold probability math and market elasticity in [Inefficacy Objection to Veganism](/articles/inefficacy-objection-to-veganism). In other collective-action domains—such as voting, carbon emissions, or boycotts—we likewise evaluate expected impact rather than requiring a single action to guarantee a visible shift on its own.

@@ -41,5 +41,3 @@ relatedArticles:
   - "multiple-comparisons"
   - "ultra-processed-food-and-additives"
 ---
-
-Note on erythritol: observational links between fasting blood erythritol and cardiovascular events came from high-risk cardiac patients and likely reflect **endogenous erythritol synthesis** via the pentose phosphate pathway rather than dietary intake.

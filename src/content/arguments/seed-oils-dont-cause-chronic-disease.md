@@ -43,5 +43,3 @@ relatedArguments:
   - "saturated-fat-causes-heart-disease"
   - "mechanisms-cant-override-human-outcomes"
 ---
-
-Seed oils are often blamed for health harms caused by **calorie-dense ultra-processed foods** that happen to contain them. Separating the oil from excess energy intake resolves the apparent paradox.

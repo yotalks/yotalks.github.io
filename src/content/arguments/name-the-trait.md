@@ -36,19 +36,3 @@ entails:
 relatedArticles:
   - "animal-rights"
 ---
-
-## How this anchors the rest of the ethical framework
-
-This argument establishes **sentience-grounded, trait-adjusted human rights** as the single consistent moral baseline across the site:
-- **Wild animals:** If animals share trait-adjusted human rights, they also have a right not to be hunted and eaten alive ([Pro Culling Predators](/arguments/anti-predation-and-culling-predators)) and not to be bred into brutal wild ecosystems ([Anti Rewilding](/arguments/anti-rewilding-and-displacing-nature), [Pro Displacing Nature](/arguments/pro-displacing-nature)).
-- **Abortion:** Because the moral line tracks **sentience** rather than species or cognitive "personhood" (which fails by permitting infanticide), post-sentient fetuses also cross the moral threshold ([Anti Post-Sentient Abortions](/arguments/abortion-sentience-framework)), while non-sentient organisms like early pre-sentient fetuses and [farmed bivalves](/arguments/vegan-bivalves) do not.
-
-## Key objections
-
-### "It assumes moral objectivism"
-It does not. A logical contradiction is a contradiction regardless of your metaethical framework—whether morality is objective, subjective, or preference-based. Claiming both that trait *T* is necessary for moral value and that a human lacking *T* still retains moral value is internally inconsistent.
-
-### "It assumes morality is based on traits"
-Here, "trait" simply refers to any contextual factor—intrinsic or extrinsic, relational or non-relational—that could differentiate a human from a non-human animal. Asking whether reducing a human to the traits of a non-human animal would strip their moral value does not restrict what kind of property someone may propose.
-
-See the full breakdown of biology, cognition, religion, culture, and usefulness rebuttals in [Animal Rights](/articles/animal-rights).

@@ -42,5 +42,3 @@ relatedArticles:
   - "appeal-to-nature"
   - "vegan-diets"
 ---
-
-The same principle applies to nutrition and medicine: evolution selects for reproductive fitness, not maximal lifespan or late-life health. What matters is human outcome data, not whether a nutrient arrives via food, fortification (such as folic acid in US grain preventing ~1,326 neural tube defects annually), or a supplement.

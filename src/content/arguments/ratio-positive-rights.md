@@ -40,5 +40,3 @@ relatedArticles:
   - "metaethics"
   - "animal-rights"
 ---
-
-Note that [Pro Animal Rights (Name the Trait)](/arguments/name-the-trait) does **not** depend on positive rights at all: refraining from paying for animals to be bred and killed follows from **negative rights alone**. See the full ratio formula `(X × k1) / (Y × k2)` and table of reductios in [Positive and Negative Rights](/articles/positive-and-negative-rights).

@@ -37,5 +37,3 @@ relatedArticles:
   - "plant-vs-animal-protein"
   - "vegan-diets"
 ---
-
-And regarding environmental claims blaming vegans for soy deforestation: **77% of global soy** is fed to livestock as soybean meal, while only ~7% is consumed directly as human whole soy foods (tofu, tempeh, soy milk, edamame).

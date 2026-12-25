@@ -50,5 +50,3 @@ relatedArticles:
   - "aas-and-apoptosis"
   - "aas-mechanisms-and-blood-testing"
 ---
-
-*Note: This site covers AAS mechanisms, pathology, and strength of evidence only—never cycle optimization or dosing protocols.*

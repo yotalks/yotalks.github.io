@@ -47,5 +47,3 @@ relatedArticles:
   - "animal-rights"
   - "wild-animal-suffering"
 ---
-
-This position sits directly downstream of [Pro Animal Rights](/arguments/name-the-trait) and [Pro Culling Predators](/arguments/anti-predation-and-culling-predators): romanticizing "untouched nature" ignores that wild habitats are dominated by predation, parasitism, and starvation. It connects directly to [Pro Displacing Nature](/arguments/pro-displacing-nature).

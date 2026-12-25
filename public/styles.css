@@ -232,6 +232,26 @@ select {
   color: var(--text-dim);
 }
 
+.skeleton-block {
+  min-height: 360px;
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+  background: var(--bg-elevated);
+  animation: skeleton-pulse 1.5s ease-in-out infinite;
+}
+
+@keyframes skeleton-pulse {
+  0%, 100% { opacity: 0.55; }
+  50% { opacity: 0.9; }
+}
+
+.area-label {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  color: var(--text-dim);
+  white-space: nowrap;
+}
+
 .not-found-shell {
   max-width: 520px;
   margin: 4rem auto;
@@ -500,12 +520,12 @@ select {
   border-radius: var(--radius);
   border: 1px solid var(--border);
   background: var(--bg-elevated);
-  transition: border-color 140ms ease, transform 140ms ease;
+  transition: border-color 140ms ease, background-color 140ms ease;
 }
 
 .arg-preview:hover {
   border-color: var(--accent-border);
-  transform: translateY(-1px);
+  background: var(--bg-subtle);
 }
 
 .arg-preview-top {
@@ -734,14 +754,7 @@ select {
 .fw-restore-bar {
   display: flex;
   align-items: center;
-  justify-content: space-between;
-  gap: 0.75rem;
-  padding: 0.55rem 0.9rem;
-  border-radius: var(--radius-sm);
-  border: 1px dashed var(--border-strong);
-  background: var(--bg-elevated);
-  font-size: 0.8rem;
-  color: var(--text-muted);
+  justify-content: flex-end;
 }
 
 .fw-root {
@@ -752,12 +765,11 @@ select {
   border-radius: var(--radius-sm);
   border: 1px solid var(--accent-border);
   background: var(--accent-soft);
-  transition: border-color 140ms ease, transform 140ms ease;
+  transition: border-color 140ms ease, background-color 140ms ease;
 }
 
 .fw-root:hover {
   border-color: var(--accent);
-  transform: translateY(-1px);
 }
 
 .fw-node-top {
@@ -891,14 +903,13 @@ select {
   border-radius: var(--radius);
   border: 1px solid var(--border);
   background: var(--bg-elevated);
-  transition: border-color 160ms ease, background-color 160ms ease, transform 150ms ease;
+  transition: border-color 160ms ease, background-color 160ms ease;
 }
 
 .arg-card:hover,
 .arg-card:focus-visible {
   border-color: var(--accent);
   background: var(--bg-subtle);
-  transform: translateY(-1px);
   outline: none;
 }
 
@@ -1676,12 +1687,8 @@ select {
 
 .r-row-area {
   font-family: var(--font-mono);
-  font-size: 0.68rem;
-  color: var(--text-muted);
-  background: var(--bg-subtle);
-  border: 1px solid var(--border);
-  padding: 0.12rem 0.45rem;
-  border-radius: 999px;
+  font-size: 0.7rem;
+  color: var(--text-dim);
 }
 
 .r-mins {
@@ -1921,9 +1928,9 @@ yo-prose {
 .prose blockquote {
   margin: 1.35rem 0;
   padding: 0.85rem 1.1rem;
-  border-left: 2px solid var(--accent);
+  border: 1px solid var(--border);
   background: var(--bg-elevated);
-  border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+  border-radius: var(--radius-sm);
   color: var(--text-muted);
 }
 

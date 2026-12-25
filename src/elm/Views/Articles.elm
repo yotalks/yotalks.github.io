@@ -599,14 +599,7 @@ detailView model data slug =
                     , span [ Attr.class "read-time" ] [ text (String.fromInt entry.mins ++ " min read") ]
                     ]
                 , header [ Attr.class "article-header" ]
-                    [ h1 [] [ text entry.title ]
-                    , if List.isEmpty entry.tags then
-                        text ""
-
-                      else
-                        div [ Attr.class "article-tags" ]
-                            (List.map (\t -> span [ Attr.class "pill" ] [ text ("#" ++ t) ]) entry.tags)
-                    ]
+                    [ h1 [] [ text entry.title ] ]
                 , if String.isEmpty entry.bottomLine then
                     text ""
 
@@ -617,7 +610,7 @@ detailView model data slug =
                         ]
                 , case bodyState of
                     Loading ->
-                        div [ Attr.class "loading-shell" ] [ text "Loading article…" ]
+                        div [ Attr.class "skeleton-block", Attr.attribute "aria-busy" "true", Attr.attribute "aria-label" "Loading article" ] []
 
                     Failure err ->
                         div [ Attr.class "empty-state" ] [ text ("Could not load article: " ++ err) ]

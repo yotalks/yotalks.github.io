@@ -38,5 +38,3 @@ relatedArticles:
   - "sun-exposure-and-sunscreen"
   - "collagen-supplements"
 ---
-
-Observational studies claiming sun-avoiders die earlier are heavily confounded by baseline health and activity; the 21-year **randomized** follow-up directly tests sunscreen assignment without that confound, and vitamin D can be supplemented cleanly.

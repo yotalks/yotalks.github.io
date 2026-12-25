@@ -33,5 +33,3 @@ relatedArticles:
   - "recommending-under-uncertainty"
   - "evidence-hierarchy"
 ---
-
-The required confidence threshold scales with **reach and reliance**: institutions and creators whose outputs are acted on unexamined carry a much higher epistemic bar than a private individual deciding for themselves. And where damage accumulates silently below symptom thresholds, "stop if it bothers you" is not a safeguard.

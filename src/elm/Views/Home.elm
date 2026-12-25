@@ -141,7 +141,7 @@ viewArgPreview : Argument -> Html Msg
 viewArgPreview arg =
     a [ Attr.href ("/arguments/" ++ arg.id), Attr.class "arg-preview" ]
         [ div [ Attr.class "arg-preview-top" ]
-            [ span [ Attr.class "pill" ] [ text arg.area ]
+            [ span [ Attr.class "area-label" ] [ text arg.area ]
             , span [ Attr.class "confidence-meter" ] [ confidenceDots False arg.confidence ]
             ]
         , h3 [] [ text arg.title ]

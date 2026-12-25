@@ -50,5 +50,3 @@ relatedArticles:
 relatedArguments:
   - "seed-oils-dont-cause-chronic-disease"
 ---
-
-This principle bridges nutrition debates ([Seed Oils](/articles/seed-oils), [LDL and Heart Disease](/articles/ldl-and-heart-disease)) and exercise science ([Training Volume](/articles/training-volume), [Creatine Supplementation](/articles/creatine-supplementation)).

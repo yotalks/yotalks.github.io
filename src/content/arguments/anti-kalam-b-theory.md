@@ -14,6 +14,9 @@ premises:
   - label: "P1"
     text: "If the Kalam cosmological argument establishes that the universe requires an external cause, then the universe literally came into being out of non-existence."
     formal: "K → A"
+    links:
+      - title: "SEP — Cosmological Argument"
+        href: "https://plato.stanford.edu/entries/cosmological-argument/"
   - label: "P2"
     text: "If the B-theory of time holds, then the universe did not literally come into being out of non-existence."
     formal: "B → ¬A"
@@ -25,5 +28,3 @@ relatedArticles:
   - "naturalism"
   - "fine-tuning"
 ---
-
-Asking what caused the first moment of a tenseless B-theory universe is like asking what comes before the zero-inch mark on a yardstick. Unless the Kalam proponent independently refutes the B-theory of time, the first premise cannot carry the argument ([SEP: Cosmological argument](https://plato.stanford.edu/entries/cosmological-argument/)).

@@ -26,5 +26,3 @@ relatedArticles:
   - "axioms-and-justification"
   - "metaethics"
 ---
-
-Holding non-contradictory axioms that justify downstream beliefs remains logically compatible with coherentism (see [Axioms Within Coherentism](/articles/axioms-and-justification#axioms-within-coherentism)).

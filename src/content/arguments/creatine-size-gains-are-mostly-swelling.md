@@ -50,5 +50,3 @@ relatedArticles:
 relatedArguments:
   - "swelling-confounds-high-volume-hypertrophy"
 ---
-
-Stopping creatine reverses the osmotic fluid shift, which explains why measured lean mass drops quickly off-creatine without an equivalent loss of genuine contractile strength.

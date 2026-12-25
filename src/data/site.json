@@ -1,14 +1,14 @@
 {
   "siteName": "YO Teaches",
   "metaDescription": "Structured arguments and evidence-based articles across exercise science, nutrition, and ethics.",
-  "heroTitle": "Arguments & evidence, connected.",
+  "heroTitle": "Arguments & Articles",
   "heroSubtitle": "A database of structured arguments and evidence-based articles across exercise science, nutrition, and ethics.",
   "heroPrimaryCta": "Browse Arguments",
   "heroSecondaryCta": "Explore Articles",
   "argumentsTitle": "Arguments",
-  "argumentsSubtitle": "Arguments I hold to be sound—each formalized with definitions, symbolic logic, and confidence ratings.",
+  "argumentsSubtitle": "",
   "articlesTitle": "Articles",
-  "articlesSubtitle": "Informational, citation-backed articles organized by subject area rather than date.",
+  "articlesSubtitle": "",
   "footerText": "YO Teaches",
   "socials": {
     "youtube": "https://www.youtube.com/@yo_talks",

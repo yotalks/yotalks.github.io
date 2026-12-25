@@ -36,5 +36,3 @@ relatedArticles:
 relatedArguments:
   - "name-the-trait"
 ---
-
-Even if someone only cares about minimizing total animal deaths, plant-based eating wins decisively because livestock convert plant calories into edible meat inefficiently—multiplying both land use and harvest-related mortality on top of direct slaughter.

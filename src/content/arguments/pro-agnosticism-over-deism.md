@@ -34,5 +34,3 @@ relatedArticles:
   - "naturalism"
   - "fine-tuning"
 ---
-
-Note that the argument from suffering works against an all-good intervening God, not a deist god that need not care about suffering. Deism fails instead on simple evidential grounds: lack of disproof is not evidence for belief.

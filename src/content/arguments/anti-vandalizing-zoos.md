@@ -32,5 +32,3 @@ relatedArticles:
   - "animal-rights"
   - "inefficacy-objection-to-veganism"
 ---
-
-Effective animal advocacy should reduce net harm to sentient beings rather than imposing repair costs on institutions in ways that come directly out of captive animals' welfare budgets.

@@ -32,5 +32,3 @@ relatedArticles:
   - "animal-rights"
   - "sentience-and-the-cortex"
 ---
-
-This reflects the exact same sentience threshold used in [Anti Post-Sentient Abortions](/arguments/abortion-sentience-framework): moral protection tracks conscious experience rather than species or kingdom taxonomy alone.

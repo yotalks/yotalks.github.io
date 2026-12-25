@@ -26,5 +26,3 @@ conclusion:
 relatedArticles:
   - "bigotry-and-evidence"
 ---
-
-The clearest historical examples of slurs losing their sting involve semantic reclamation or non-bigoted drift—such as terms shifting to mean "friend" or general colloquialisms. Likewise, terms almost never directed at mentally disabled people function differently from slurs routinely aimed directly at a minority group.

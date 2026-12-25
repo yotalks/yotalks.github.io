@@ -26,5 +26,3 @@ conclusion:
 relatedArticles:
   - "animal-rights"
 ---
-
-There is no sharp universal boundary separating every borderline case in non-human animals—only clear over-determinations (coerced/violent mating) and clear under-determinations (voluntary, mutually initiated mating).

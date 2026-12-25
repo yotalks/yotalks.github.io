@@ -18,6 +18,9 @@ premises:
   - label: "P1"
     text: "Under the FBI and DHS statutory definition (18 USC § 2331(5)), an individual's conduct constitutes domestic terrorism if and only if they commit violent criminal acts dangerous to human life within the US intended to intimidate civilians or further domestic ideological goals."
     formal: "∀x(T(x) ↔ (V(x) ∧ I(x)))"
+    links:
+      - title: "FBI and DHS Definitions (18 USC § 2331(5))"
+        href: "https://www.fbi.gov/file-repository/fbi-dhs-domestic-terrorism-definitions-terminology-methodology.pdf"
   - label: "P2"
     text: "The killing of the UnitedHealthcare CEO was a violent criminal act dangerous to human life committed within the United States."
     formal: "V(m)"
@@ -32,7 +35,3 @@ relatedArticles:
   - "definitions"
   - "us-healthcare-spending"
 ---
-
-## Legal distinction
-
-FBI and DHS reports define domestic terrorism using **18 USC § 2331(5)** ([FBI and DHS definitions](https://www.fbi.gov/file-repository/fbi-dhs-domestic-terrorism-definitions-terminology-methodology.pdf)). There is no standalone federal criminal charge called "domestic terrorism," so the descriptive label and courtroom charges are separate questions. Mangione has pleaded not guilty; in September 2025, a New York judge dismissed the state terrorism counts for insufficient evidence while keeping the second-degree murder charge ([AP via WTOP 2025](https://wtop.com/national/2025/09/new-york-judge-tosses-terrorism-charges-against-luigi-mangione-lets-murder-count-stand-in-unitedhealthcare-ceo-killing)).

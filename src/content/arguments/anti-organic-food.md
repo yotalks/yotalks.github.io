@@ -40,5 +40,3 @@ relatedArticles:
   - "organic-and-health"
   - "organic-on-the-environment"
 ---
-
-Manure being a "byproduct" does not alter the economic demand: anything sold for profit—or disposed of at lower cost—directly subsidizes livestock operations. See the full nitrogen-and-manure calculation in [Organic Is Not Vegan](/articles/organic-is-not-vegan).

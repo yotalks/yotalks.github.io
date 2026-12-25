@@ -123,11 +123,6 @@ footerView site =
                     , socialLink socials.discord "Discord" discordIcon
                     ]
                 )
-            , span [ Attr.class "footer-hint" ]
-                [ text "Press "
-                , span [ Attr.class "kbd" ] [ text "/" ]
-                , text " to search"
-                ]
             ]
         ]
 

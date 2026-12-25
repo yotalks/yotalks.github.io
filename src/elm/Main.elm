@@ -439,7 +439,7 @@ view model =
             Loading ->
                 div [ Attr.class "app-root" ]
                     [ main_ [ Attr.class "main-content" ]
-                        [ div [ Attr.class "loading-shell" ] [ text "Loading YO Teaches…" ] ]
+                        [ div [ Attr.class "skeleton-block", Attr.attribute "aria-busy" "true", Attr.attribute "aria-label" "Loading" ] [] ]
                     ]
 
             Failure err ->

@@ -46,5 +46,3 @@ relatedArticles:
 relatedArguments:
   - "swelling-confounds-high-volume-hypertrophy"
 ---
-
-See muscle-by-muscle operating ranges in [Stretch-Mediated Hypertrophy](/articles/stretch-mediated-hypertrophy) and the swelling confound in [Swelling in Hypertrophy Studies](/articles/swelling-in-hypertrophy-studies).

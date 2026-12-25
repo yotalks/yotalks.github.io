@@ -45,5 +45,3 @@ relatedArguments:
   - "vaccines-outweigh-rare-side-effects"
   - "name-the-trait"
 ---
-
-See the complete step-by-step cortical-neuron and lives-saved math in [COVID Vax Being Vegan](/articles/covid-vax-being-vegan).
