@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Exogenous AAS stimulate androgen receptor activity to produce unique effects in the skin, hair, and adipose tissue. Androgens exert very strong effects on skin androgen receptors, leading to increased sebum production and other changes that cause blocked hair follicles, which provides the ideal environment for bacterial overgrowth. This then provokes an immune response that includes inflammation, which we see as red, inflamed acne. A physician is the best place to start as there are different diagnoses (acne vulgaris and malassezia folliculitis). After that, there are solutions that can help. Androgens also exert strong effects on hair follicle androgen receptors, causing a reduction in hair size and shortening of hair cycle duration, which looks like hair loss. This can't be completely eliminated and only slowed. Also the exact AAS used affects what can be used as a treatment for slowing hair loss. And exogenous AAS can cause fat loss, but this can affect facial appearance and body shape." />
+    <link rel="canonical" href="https://yotalks.github.io/articles/skin-hair-fat-androgen-receptors" />
+    <meta property="og:site_name" content="YO Teaches" />
+    <meta property="og:title" content="Skin, Hair, Fat Androgen Receptors — YO Teaches" />
+    <meta property="og:description" content="Exogenous AAS stimulate androgen receptor activity to produce unique effects in the skin, hair, and adipose tissue. Androgens exert very strong effects on skin androgen receptors, leading to increased sebum production and other changes that cause blocked hair follicles, which provides the ideal environment for bacterial overgrowth. This then provokes an immune response that includes inflammation, which we see as red, inflamed acne. A physician is the best place to start as there are different diagnoses (acne vulgaris and malassezia folliculitis). After that, there are solutions that can help. Androgens also exert strong effects on hair follicle androgen receptors, causing a reduction in hair size and shortening of hair cycle duration, which looks like hair loss. This can't be completely eliminated and only slowed. Also the exact AAS used affects what can be used as a treatment for slowing hair loss. And exogenous AAS can cause fat loss, but this can affect facial appearance and body shape." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://yotalks.github.io/articles/skin-hair-fat-androgen-receptors" />
+    <meta property="og:image" content="https://yotalks.github.io/og-image.jpg" />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="Skin, Hair, Fat Androgen Receptors — YO Teaches" />
+    <meta name="twitter:description" content="Exogenous AAS stimulate androgen receptor activity to produce unique effects in the skin, hair, and adipose tissue. Androgens exert very strong effects on skin androgen receptors, leading to increased sebum production and other changes that cause blocked hair follicles, which provides the ideal environment for bacterial overgrowth. This then provokes an immune response that includes inflammation, which we see as red, inflamed acne. A physician is the best place to start as there are different diagnoses (acne vulgaris and malassezia folliculitis). After that, there are solutions that can help. Androgens also exert strong effects on hair follicle androgen receptors, causing a reduction in hair size and shortening of hair cycle duration, which looks like hair loss. This can't be completely eliminated and only slowed. Also the exact AAS used affects what can be used as a treatment for slowing hair loss. And exogenous AAS can cause fat loss, but this can affect facial appearance and body shape." />
+    <meta name="twitter:image" content="https://yotalks.github.io/og-image.jpg" />
+    <link rel="icon" type="image/jpeg" href="/logo.jpg" />
+    <title>Skin, Hair, Fat Androgen Receptors — YO Teaches</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/styles.css" />
+    <script>
+      (function () {
+        if (localStorage.getItem('yo-theme') === 'light') {
+          document.documentElement.setAttribute('data-theme', 'light');
+        }
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="elm-root"></div>
+    <script src="/app.js"></script>
+    <script>
+      (function () {
+        if (!customElements.get('yo-prose')) {
+          customElements.define('yo-prose', class extends HTMLElement {
+            set content(val) {
+              if (this._content !== val) {
+                this._content = val;
+                this.innerHTML = val || '';
+              }
+            }
+          });
+        }
+
+        var isLight = document.documentElement.getAttribute('data-theme') === 'light';
+        var savedArticlesView = localStorage.getItem('yo-articles-view') || 'list';
+        var app = Elm.Main.init({
+          flags: {
+            theme: isLight ? 'light' : 'dark',
+            articlesView: savedArticlesView
+          }
+        });
+
+        if (app.ports && app.ports.setTheme) {
+          app.ports.setTheme.subscribe(function (theme) {
+            if (theme === 'light') {
+              document.documentElement.setAttribute('data-theme', 'light');
+              localStorage.setItem('yo-theme', 'light');
+            } else {
+              document.documentElement.removeAttribute('data-theme');
+              localStorage.setItem('yo-theme', 'dark');
+            }
+          });
+        }
+
+        if (app.ports && app.ports.saveArticlesView) {
+          app.ports.saveArticlesView.subscribe(function (mode) {
+            localStorage.setItem('yo-articles-view', mode);
+          });
+        }
+
+        if (app.ports && app.ports.scrollToId) {
+          app.ports.scrollToId.subscribe(function (id) {
+            requestAnimationFrame(function () {
+              if (!id) {
+                window.scrollTo({ top: 0, behavior: 'auto' });
+                return;
+              }
+              var el = document.getElementById(id);
+              if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            });
+          });
+        }
+
+        if (app.ports && app.ports.focusElement) {
+          app.ports.focusElement.subscribe(function (id) {
+            requestAnimationFrame(function () {
+              var el = document.getElementById(id);
+              if (el) el.focus();
+            });
+          });
+        }
+
+        // Intercept internal links rendered inside Markdown prose for zero-reload Elm navigation
+        document.addEventListener('click', function (e) {
+          if (e.defaultPrevented || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0) return;
+          var a = e.target && e.target.closest ? e.target.closest('.prose a[href]') : null;
+          if (!a) return;
+          var href = a.getAttribute('href') || '';
+          if (href.startsWith('/')) {
+            e.preventDefault();
+            if (app.ports && app.ports.navigateInternal) {
+              app.ports.navigateInternal.send(href);
+            } else {
+              window.location.href = href;
+            }
+          }
+        });
+      })();
+    </script>
+  </body>
+</html>

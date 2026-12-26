@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="In EPIC-Oxford, UK vegans had about 2.3 times the risk of hip fracture of meat eaters and about 43% more fractures overall, after adjusting for BMI. That's about 15 more hip fractures per 1,000 people over 10 years. Fish eaters and vegetarians had a smaller rise in hip fractures only. These vegans ate little calcium and were lean, and the adjustments for both were probably too coarse to remove their effect, so the estimates may overstate what a diet with enough calcium and a healthy BMI would do. A later cohort found no excess risk in vegans who took both calcium and vitamin D. Vegans also have slightly lower bone density, by about the amount their lower body weight predicts, and the meta-analysis most often cited for fracture risk pooled estimates that were not adjusted for calcium." />
+    <link rel="canonical" href="https://yotalks.github.io/articles/vegan-diets-and-fractures" />
+    <meta property="og:site_name" content="YO Teaches" />
+    <meta property="og:title" content="Vegan diets and fractures — YO Teaches" />
+    <meta property="og:description" content="In EPIC-Oxford, UK vegans had about 2.3 times the risk of hip fracture of meat eaters and about 43% more fractures overall, after adjusting for BMI. That's about 15 more hip fractures per 1,000 people over 10 years. Fish eaters and vegetarians had a smaller rise in hip fractures only. These vegans ate little calcium and were lean, and the adjustments for both were probably too coarse to remove their effect, so the estimates may overstate what a diet with enough calcium and a healthy BMI would do. A later cohort found no excess risk in vegans who took both calcium and vitamin D. Vegans also have slightly lower bone density, by about the amount their lower body weight predicts, and the meta-analysis most often cited for fracture risk pooled estimates that were not adjusted for calcium." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://yotalks.github.io/articles/vegan-diets-and-fractures" />
+    <meta property="og:image" content="https://yotalks.github.io/og-image.jpg" />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="Vegan diets and fractures — YO Teaches" />
+    <meta name="twitter:description" content="In EPIC-Oxford, UK vegans had about 2.3 times the risk of hip fracture of meat eaters and about 43% more fractures overall, after adjusting for BMI. That's about 15 more hip fractures per 1,000 people over 10 years. Fish eaters and vegetarians had a smaller rise in hip fractures only. These vegans ate little calcium and were lean, and the adjustments for both were probably too coarse to remove their effect, so the estimates may overstate what a diet with enough calcium and a healthy BMI would do. A later cohort found no excess risk in vegans who took both calcium and vitamin D. Vegans also have slightly lower bone density, by about the amount their lower body weight predicts, and the meta-analysis most often cited for fracture risk pooled estimates that were not adjusted for calcium." />
+    <meta name="twitter:image" content="https://yotalks.github.io/og-image.jpg" />
+    <link rel="icon" type="image/jpeg" href="/logo.jpg" />
+    <title>Vegan diets and fractures — YO Teaches</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/styles.css" />
+    <script>
+      (function () {
+        if (localStorage.getItem('yo-theme') === 'light') {
+          document.documentElement.setAttribute('data-theme', 'light');
+        }
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="elm-root"></div>
+    <script src="/app.js"></script>
+    <script>
+      (function () {
+        if (!customElements.get('yo-prose')) {
+          customElements.define('yo-prose', class extends HTMLElement {
+            set content(val) {
+              if (this._content !== val) {
+                this._content = val;
+                this.innerHTML = val || '';
+              }
+            }
+          });
+        }
+
+        var isLight = document.documentElement.getAttribute('data-theme') === 'light';
+        var savedArticlesView = localStorage.getItem('yo-articles-view') || 'list';
+        var app = Elm.Main.init({
+          flags: {
+            theme: isLight ? 'light' : 'dark',
+            articlesView: savedArticlesView
+          }
+        });
+
+        if (app.ports && app.ports.setTheme) {
+          app.ports.setTheme.subscribe(function (theme) {
+            if (theme === 'light') {
+              document.documentElement.setAttribute('data-theme', 'light');
+              localStorage.setItem('yo-theme', 'light');
+            } else {
+              document.documentElement.removeAttribute('data-theme');
+              localStorage.setItem('yo-theme', 'dark');
+            }
+          });
+        }
+
+        if (app.ports && app.ports.saveArticlesView) {
+          app.ports.saveArticlesView.subscribe(function (mode) {
+            localStorage.setItem('yo-articles-view', mode);
+          });
+        }
+
+        if (app.ports && app.ports.scrollToId) {
+          app.ports.scrollToId.subscribe(function (id) {
+            requestAnimationFrame(function () {
+              if (!id) {
+                window.scrollTo({ top: 0, behavior: 'auto' });
+                return;
+              }
+              var el = document.getElementById(id);
+              if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            });
+          });
+        }
+
+        if (app.ports && app.ports.focusElement) {
+          app.ports.focusElement.subscribe(function (id) {
+            requestAnimationFrame(function () {
+              var el = document.getElementById(id);
+              if (el) el.focus();
+            });
+          });
+        }
+
+        // Intercept internal links rendered inside Markdown prose for zero-reload Elm navigation
+        document.addEventListener('click', function (e) {
+          if (e.defaultPrevented || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0) return;
+          var a = e.target && e.target.closest ? e.target.closest('.prose a[href]') : null;
+          if (!a) return;
+          var href = a.getAttribute('href') || '';
+          if (href.startsWith('/')) {
+            e.preventDefault();
+            if (app.ports && app.ports.navigateInternal) {
+              app.ports.navigateInternal.send(href);
+            } else {
+              window.location.href = href;
+            }
+          }
+        });
+      })();
+    </script>
+  </body>
+</html>

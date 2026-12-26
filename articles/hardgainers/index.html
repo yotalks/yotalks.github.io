@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Hardgainers are beginners who gain very little muscle from strength training, but a badly built program can look the same. A program works only if it has enough workout stimulus (sets close to failure), enough frequency (each muscle at least twice a week) and enough recovery (not too much volume). To test whether you're a hardgainer, do one set to failure per muscle twice a week. If that doesn't build muscle after about three months, the problem is you rather than the program. Real hardgainers likely recruit fewer high-threshold motor units or have more slow twitch fibers, and the fix for both is training to maximize recruitment rather than adding volume." />
+    <link rel="canonical" href="https://yotalks.github.io/articles/hardgainers" />
+    <meta property="og:site_name" content="YO Teaches" />
+    <meta property="og:title" content="Hardgainers — YO Teaches" />
+    <meta property="og:description" content="Hardgainers are beginners who gain very little muscle from strength training, but a badly built program can look the same. A program works only if it has enough workout stimulus (sets close to failure), enough frequency (each muscle at least twice a week) and enough recovery (not too much volume). To test whether you're a hardgainer, do one set to failure per muscle twice a week. If that doesn't build muscle after about three months, the problem is you rather than the program. Real hardgainers likely recruit fewer high-threshold motor units or have more slow twitch fibers, and the fix for both is training to maximize recruitment rather than adding volume." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://yotalks.github.io/articles/hardgainers" />
+    <meta property="og:image" content="https://yotalks.github.io/og-image.jpg" />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="Hardgainers — YO Teaches" />
+    <meta name="twitter:description" content="Hardgainers are beginners who gain very little muscle from strength training, but a badly built program can look the same. A program works only if it has enough workout stimulus (sets close to failure), enough frequency (each muscle at least twice a week) and enough recovery (not too much volume). To test whether you're a hardgainer, do one set to failure per muscle twice a week. If that doesn't build muscle after about three months, the problem is you rather than the program. Real hardgainers likely recruit fewer high-threshold motor units or have more slow twitch fibers, and the fix for both is training to maximize recruitment rather than adding volume." />
+    <meta name="twitter:image" content="https://yotalks.github.io/og-image.jpg" />
+    <link rel="icon" type="image/jpeg" href="/logo.jpg" />
+    <title>Hardgainers — YO Teaches</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/styles.css" />
+    <script>
+      (function () {
+        if (localStorage.getItem('yo-theme') === 'light') {
+          document.documentElement.setAttribute('data-theme', 'light');
+        }
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="elm-root"></div>
+    <script src="/app.js"></script>
+    <script>
+      (function () {
+        if (!customElements.get('yo-prose')) {
+          customElements.define('yo-prose', class extends HTMLElement {
+            set content(val) {
+              if (this._content !== val) {
+                this._content = val;
+                this.innerHTML = val || '';
+              }
+            }
+          });
+        }
+
+        var isLight = document.documentElement.getAttribute('data-theme') === 'light';
+        var savedArticlesView = localStorage.getItem('yo-articles-view') || 'list';
+        var app = Elm.Main.init({
+          flags: {
+            theme: isLight ? 'light' : 'dark',
+            articlesView: savedArticlesView
+          }
+        });
+
+        if (app.ports && app.ports.setTheme) {
+          app.ports.setTheme.subscribe(function (theme) {
+            if (theme === 'light') {
+              document.documentElement.setAttribute('data-theme', 'light');
+              localStorage.setItem('yo-theme', 'light');
+            } else {
+              document.documentElement.removeAttribute('data-theme');
+              localStorage.setItem('yo-theme', 'dark');
+            }
+          });
+        }
+
+        if (app.ports && app.ports.saveArticlesView) {
+          app.ports.saveArticlesView.subscribe(function (mode) {
+            localStorage.setItem('yo-articles-view', mode);
+          });
+        }
+
+        if (app.ports && app.ports.scrollToId) {
+          app.ports.scrollToId.subscribe(function (id) {
+            requestAnimationFrame(function () {
+              if (!id) {
+                window.scrollTo({ top: 0, behavior: 'auto' });
+                return;
+              }
+              var el = document.getElementById(id);
+              if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            });
+          });
+        }
+
+        if (app.ports && app.ports.focusElement) {
+          app.ports.focusElement.subscribe(function (id) {
+            requestAnimationFrame(function () {
+              var el = document.getElementById(id);
+              if (el) el.focus();
+            });
+          });
+        }
+
+        // Intercept internal links rendered inside Markdown prose for zero-reload Elm navigation
+        document.addEventListener('click', function (e) {
+          if (e.defaultPrevented || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0) return;
+          var a = e.target && e.target.closest ? e.target.closest('.prose a[href]') : null;
+          if (!a) return;
+          var href = a.getAttribute('href') || '';
+          if (href.startsWith('/')) {
+            e.preventDefault();
+            if (app.ports && app.ports.navigateInternal) {
+              app.ports.navigateInternal.send(href);
+            } else {
+              window.location.href = href;
+            }
+          }
+        });
+      })();
+    </script>
+  </body>
+</html>
