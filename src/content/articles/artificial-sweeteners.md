@@ -74,4 +74,3 @@ The cohorts were patients referred for cardiac evaluation: about 70–75% had co
 
 The body makes erythritol itself through the pentose phosphate pathway, and blood levels are higher with central adiposity, impaired glucose control and diabetes, all of which raise cardiovascular risk. The authors say levels in the US cohort, enrolled before erythritol was common in food, likely reflect the body's own production. So high erythritol may be a marker of metabolic dysfunction rather than a cause of heart disease, and no trials have tested long-term erythritol intake on cardiovascular outcomes.
 [Mazi 2023](https://pmc.ncbi.nlm.nih.gov/articles/PMC10534702/)
-[Erythritol study discussion with Paul Barnett](https://www.youtube.com/watch?v=4_pVlx0SbLM)
