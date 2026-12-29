@@ -1,7 +1,7 @@
 ---
-title: "Vitamin B12 on vegan diets"
+title: "Vitamin B12"
 area: "Nutrition & Health"
-subtopic: "Vegan & Plant-Based Diets"
+subtopic: "Vegan Nutrients"
 bottomLine: "Plants do not reliably supply active vitamin B12, so vegans need B12 from supplements or fortified foods. Claims that '92% of vegans are deficient' come from non-supplementing subgroups; vegans who supplement regularly match omnivores in serum B12, holotranscobalamin, and homocysteine regardless of how long they have been vegan. Roughly 30% of commercial B12 production goes into livestock feed, so supplementing B12 is not unique to vegan diets."
 tags:
   - "vegan"

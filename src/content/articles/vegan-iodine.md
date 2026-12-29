@@ -1,7 +1,7 @@
 ---
-title: "Iodine on vegan diets"
+title: "Iodine"
 area: "Nutrition & Health"
-subtopic: "Vegan & Plant-Based Diets"
+subtopic: "Vegan Nutrients"
 bottomLine: "Iodine is one of the most consistently under-consumed nutrients on unsupplemented vegan diets, with systematic reviews showing low median urinary iodine in most vegan cohorts. That happens because omnivores get most of their iodine from seafood and dairy (via livestock feed and iodophor teat sanitizers), not because plants cannot be paired with iodine. Using iodized salt, measured seaweed like nori, or a 150 µg potassium iodide supplement solves it reliably without thyroid risk."
 tags:
   - "vegan"

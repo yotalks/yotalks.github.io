@@ -1,7 +1,7 @@
 ---
-title: "Carnosine, taurine, and carnitine on vegan diets"
+title: "Carnosine, taurine, and carnitine"
 area: "Nutrition & Health"
-subtopic: "Vegan & Plant-Based Diets"
+subtopic: "Vegan Nutrients"
 bottomLine: "Carnosine, taurine, and carnitine are found almost exclusively in animal tissue and are frequently cited as 'missing nutrients' on vegan diets. None of them are essential nutrients in healthy humans—the body synthesizes all three endogenously from amino acids. Vegans typically have lower plasma or tissue pools of taurine and carnitine (and slightly lower long-term muscle carnosine), but human studies show normal energy metabolism, exercise performance, and no clinical deficiency syndrome."
 tags:
   - "vegan"

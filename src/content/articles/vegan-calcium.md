@@ -1,7 +1,7 @@
 ---
-title: "Calcium on vegan diets"
+title: "Calcium"
 area: "Nutrition & Health"
-subtopic: "Vegan & Plant-Based Diets"
+subtopic: "Vegan Nutrients"
 bottomLine: "Calcium is one of the few nutrients where unsupplemented vegan cohorts genuinely fall short—averaging under 600 mg/day in older studies like EPIC-Oxford—and low calcium alongside low BMI explains much of the higher fracture risk seen in those cohorts. Meeting 700–1,000 mg/day via calcium-fortified plant milks, calcium-set tofu, and low-oxalate greens (which have equal or higher fractional absorption than dairy) closes the gap cleanly."
 tags:
   - "vegan"

@@ -1,7 +1,7 @@
 ---
-title: "Zinc on vegan diets"
+title: "Zinc"
 area: "Nutrition & Health"
-subtopic: "Vegan & Plant-Based Diets"
+subtopic: "Vegan Nutrients"
 bottomLine: "Vegetarians and vegans have slightly lower zinc intakes and serum zinc concentrations than omnivores—roughly 0.9 µmol/L lower on average—because phytates in grains and legumes bind zinc in the gut. Even so, average serum zinc in plant-based groups generally remains above clinical deficiency cutoffs without excess clinical zinc-deficiency disease, partly because the gut adapts by conserving endogenous zinc. Eating legumes, seeds, whole grains, and fermented or leavened foods covers requirements cleanly."
 tags:
   - "vegan"
