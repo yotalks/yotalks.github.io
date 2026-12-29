@@ -2,7 +2,7 @@
 title: "Dandruff and seborrhoeic dermatitis"
 area: "Nutrition & Health"
 subtopic: "Medicine, Skin & Vaccines"
-bottomLine: "Dandruff is a mild form of seborrhoeic dermatitis driven by four overlapping factors: excess sebum production, Malassezia yeast overgrowth, bacterial imbalance (lower Cutibacterium-to-Staphylococcus ratio), and impaired scalp barrier function, not intestinal Candida. Androgen exposure on TRT or AAS raises risk substantially by enlarging sebaceous glands (+89% cross-sectional area in 4 weeks). First-line topical antifungals (2% ketoconazole, 2.5% selenium sulfide, 1% zinc pyrithione, or 5% tea tree oil) have the strongest direct trial evidence; dietary glycemic/dairy adjustments and oral options (Lactobacillus paracasei, lactoferrin, Triphala) offer secondary support mainly where sebum or barrier dysfunction is prominent."
+bottomLine: "Dandruff is a mild form of seborrhoeic dermatitis driven by four overlapping factors: excess sebum production, Malassezia yeast overgrowth, bacterial imbalance (lower Cutibacterium-to-Staphylococcus ratio), and impaired scalp barrier function, not intestinal Candida. Androgen exposure on TRT or AAS raises risk substantially by enlarging sebaceous glands (+89% cross-sectional area in 4 weeks). First-line topical antifungals (2% ketoconazole, 1–2.5% selenium sulfide, 1% zinc pyrithione, or 5% tea tree oil) have the strongest direct trial evidence; dietary glycemic/dairy adjustments and oral options (Lactobacillus paracasei, lactoferrin, Triphala) offer secondary support mainly where sebum or barrier dysfunction is prominent."
 tags:
   - "health"
   - "skin"
@@ -49,8 +49,8 @@ Androgens strongly stimulate sebaceous gland activity. In power athletes using A
 ## Topicals
 
 - **Ketoconazole (2%):** Unlike oral ketoconazole (which has liver toxicity risks), topical ketoconazole has very low systemic absorption ([TGA safety alert](https://www.tga.gov.au/safety/safety-monitoring-and-information/safety-alerts/oral-ketoconazole-nizoral-200-mg-tablets)). It's used twice weekly for ~4 weeks and then 1–2 times weekly to prevent relapse ([Peter 1995](https://pubmed.ncbi.nlm.nih.gov/7718463/)). Ketoconazole lowers the amount of *Malassezia* while increasing scalp fungal diversity, and following it up with a selenium sulfide shampoo also reduces the amount of *Staphylococcus* ([Massiot 2022](https://pubmed.ncbi.nlm.nih.gov/34416081/)).
-- **Selenium sulfide (2.5%):** Effective antifungal against *Malassezia* (e.g., Selsun Gold 2.5%, typically used twice weekly at the start) ([Danby 1993](https://pubmed.ncbi.nlm.nih.gov/8245236/); [Selsun Gold](https://www.selsun.com.au/products/selsun-gold/)). Also lowers scalp *Staphylococcus* when used after ketoconazole ([Massiot 2022](https://pubmed.ncbi.nlm.nih.gov/34416081/)).
-- **Zinc pyrithione (1%):** Both an antibacterial and antifungal. In a multicenter RCT of 331 people with severe dandruff/seborrhoeic dermatitis, 4 weeks of 1% zinc pyrithione reduced severity scores by 67%, compared with 73% for 2% ketoconazole. [Piérard-Franchimont 2002](https://pubmed.ncbi.nlm.nih.gov/12476017/)
+- **Selenium sulfide (1–2.5%):** Effective antifungal against *Malassezia* (e.g., Head & Shoulders Clinical Strength 1% OTC in the US; 2.5% is prescription-strength in the US, typically used twice weekly at the start) ([Danby 1993](https://pubmed.ncbi.nlm.nih.gov/8245236/)). Also lowers scalp *Staphylococcus* when used after ketoconazole ([Massiot 2022](https://pubmed.ncbi.nlm.nih.gov/34416081/)).
+- **Zinc pyrithione (1%):** Both an antibacterial and antifungal (e.g., standard US Head & Shoulders Classic Clean). In a multicenter RCT of 331 people with severe dandruff/seborrhoeic dermatitis, 4 weeks of 1% zinc pyrithione reduced severity scores by 67%, compared with 73% for 2% ketoconazole. [Piérard-Franchimont 2002](https://pubmed.ncbi.nlm.nih.gov/12476017/)
 - **Tea tree oil (5%):** Daily use of a 5% tea tree oil shampoo for 4 weeks reduced dandruff severity scores by 41% vs. 11% on placebo. [Satchell 2002](https://pubmed.ncbi.nlm.nih.gov/12451368/)
 - **Aloe vera:** In an RCT of 44 people with seborrhoeic dermatitis, 58% using a topical aloe vera emulsion showed improvement versus 15% on placebo. [Vardy 1999](https://doi.org/10.3109/09546639909055904)
 - **Lemongrass oil (10%):** A small 2-week trial using a 10% lemongrass oil hair tonic found an 81% reduction in dandruff scores. [Chaisripipat 2015](https://pubmed.ncbi.nlm.nih.gov/26566122/)
@@ -76,7 +76,7 @@ Androgens strongly stimulate sebaceous gland activity. In power athletes using A
 ### Basic treatment
 
 - Limiting added sugar and refined carbs
-- Medicated shampoo: **2.5% selenium sulfide**, **2% ketoconazole**, **1% zinc pyrithione**, or **5% tea tree oil** (rotating ketoconazole with selenium sulfide covers both *Malassezia* and *Staphylococcus*)
+- Medicated shampoo: **1–2.5% selenium sulfide** (e.g., Head & Shoulders Clinical Strength 1%), **2% ketoconazole**, **1% zinc pyrithione** (e.g., Head & Shoulders Classic Clean), or **5% tea tree oil** (rotating ketoconazole with selenium sulfide covers both *Malassezia* and *Staphylococcus*)
 - Adequate **zinc** and **vitamin D** intake
 
 ### Excessive sebum (e.g., on TRT / AAS)
