@@ -22,7 +22,7 @@ Stroke risk didn't change (RR 1.05, 0.98–1.14). Including REDUCE-IT made every
 
 One author has received research support from the California Walnut Commission and honoraria from supplement companies (Metagenics, Standard Process), outside this work. One of the included trials, VITAL, was led by another author and used fish oil donated by its manufacturers (Pronova BioPharma and BASF).
 
-The effects are small per person. The authors argue they could still prevent many events because heart disease is so common. Whether the benefit holds for primary prevention is the open question → Omega 6 3 ratio
+The effects are small per person. The authors argue they could still prevent many events because heart disease is so common. Whether the benefit holds for primary prevention is the open question → [Omega 6 3 ratio](/articles/omega-6-3-ratio).
 
 ### Other meta-analyses
 
@@ -81,16 +81,7 @@ The results of several studies show dietary supplementation with fish oil omega 
 
 ## Vegans and omega-3 status
 
-The differences between circulating omega 3s, EPA and DHA, between vegans, vegetarians, omnivores, fish eaters, etc aren't substantial.
-[Welch 2010](https://pubmed.ncbi.nlm.nih.gov/20861171/)
-
-Vegans have low baseline omega 3 levels, but not lower than a group of omnivores who are also taking omega 3 supplements.
-[Sarter 2015](https://pubmed.ncbi.nlm.nih.gov/24679552/)
-
-In that study, 165 long-term vegans had an average omega-3 index (red blood cell EPA + DHA) of 3.7%. Compared with 78 US soldiers eating Army rations, measured the same way, male vegans had higher EPA (0.56% vs 0.40%) and similar DHA (2.28% vs 2.61%) and omega-3 index (3.48% vs 3.47%). Among 46 vegans with an index below 4%, 4 months of an algal supplement with 254 mg of DHA plus EPA a day raised the index from 3.1% to 4.8%, and 87% got above 4%. One author works for OmegaQuant, which sells omega-3 index tests, and the supplement was made by DSM Nutritional Products.
-
-Bioengineered plants can be a future alternative for omega 3 due to shortage of fish in ocean.
-[Amjad Khan 2017](https://pmc.ncbi.nlm.nih.gov/articles/PMC5339522/)
+Vegans have lower baseline blood EPA and DHA than fish eaters, though similar to omnivores who eat little seafood, and modest algal EPA/DHA supplementation raises their omega-3 index reliably → [Omega-3 on vegan diets](/articles/vegan-omega-3).
 
 ## Fish oil vs krill oil
 

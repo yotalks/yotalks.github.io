@@ -6,7 +6,7 @@ bottomLine: "Small studies of dogs and cats fed vegan diets for months to years 
 tags:
   - "nutrition"
 relatedArticles:
-  - "b12-to-livestock"
+  - "vegan-vitamin-b12"
   - "beta-carotene-conversion"
   - "vegan-diets"
 ---

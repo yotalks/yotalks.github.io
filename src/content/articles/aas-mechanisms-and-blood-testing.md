@@ -92,7 +92,7 @@ Impaired collagen remodeling (stops tendons adapting): → [Tendon adaptation me
 - This is directly measured by total testosterone, SHBG, LH, FSH, prolactin, inhibin b, AMH, semen analysis, TSH/free T4/free T3, IGF-1, AM cortisol, fasting insulin.
 - It's indirectly measured through HbA1c (GH/glucose axis), HOMA-IR, continuous glucose monitoring, ApoB, Lp(a), uric acid.
 - Structural/functional changes are tracked by lipids, urea and electrolytes, testicular atrophy, sperm count, libido, erectile dysfunction, fatigue, hot flashes, night sweats, mood changes, water retention, and sleep quality.
-- Testosterone readings shift with plasma volume → 
+- Testosterone readings shift with plasma volume.
 
 ### Aromatization
 

@@ -2,36 +2,59 @@
 title: "Vegan Diets"
 area: "Nutrition & Health"
 subtopic: "Vegan & Plant-Based Diets"
-bottomLine: "Well-planned vegan diets cover nutrient requirements cleanly: B12, iodine, calcium, and vitamin D via supplementation or fortified foods, vitamin A easily from dietary beta-carotene, and protein at levels matching omnivores for hypertrophy. Claims that '84% quit' or '92% are B12 deficient' misread the underlying studies."
+bottomLine: "Well-planned vegan diets cover nutrient requirements cleanly when the few genuinely low-plant nutrients (especially B12, iodine, vitamin D, and calcium) are addressed deliberately via fortified foods or supplements. Claims that '84% quit' or '92% are B12 deficient' misread the underlying studies."
 tags:
-  - veganism
-  - nutrients
-  - nutrition
+  - "veganism"
+  - "nutrients"
+  - "nutrition"
 relatedArticles:
-  - "protein-intake"
-  - "animal-rights"
-  - "crop-deaths"
+  - "vegan-vitamin-b12"
+  - "vegan-iron"
+  - "vegan-calcium"
+  - "vegan-vitamin-d"
+  - "vegan-omega-3"
+  - "vegan-zinc"
+  - "vegan-iodine"
+  - "vegan-selenium"
+  - "vegan-choline"
+  - "vegan-vitamin-k2"
+  - "vegan-carnosine-taurine-carnitine"
+  - "beta-carotene-conversion"
+  - "plant-vs-animal-protein"
+  - "creatine-supplementation"
 ---
 
 ## Adherence ("84% quit" claim)
 
 The widely repeated claim that "84% of vegans quit" conflates vegetarians and vegans: the Faunalytics study actually reported **70%** discontinuation among vegans, and only a minority cited animal-product cravings—patterns similar to long-term adherence in many health-promoting dietary changes ([Faunalytics 2014](https://faunalytics.org/how-many-former-vegetarians-and-vegans-are-there/)).
 
-## Vitamin B12 and homocysteine
+## Commonly discussed nutrients
 
-Plants do not naturally supply reliable B12, so **regular supplementation is essential**. Crucially, B12 status tracks supplementation rather than duration of veganism:
+Most critiques of vegan diets center on specific micronutrients or conditionally useful compounds. Each has its own breakdown:
 
-- In 151 Czech adult vegans, non-supplementers had sharply higher odds of low B12 (OR 4.41 for serum B12; OR 19.18 for holotranscobalamin), while regular supplementers matched non-vegans regardless of how long they had been vegan ([Selinger 2019](https://pubmed.ncbi.nlm.nih.gov/31835560/)).
-- The "92% of vegans are deficient" statistic comes from [Herrmann 2003](https://pubmed.ncbi.nlm.nih.gov/12816782/) and refers specifically to one marker (holotranscobalamin <35 pmol/L) **in the non-supplementing subgroup**. In studies where vegans supplemented regularly, homocysteine (7.9 vs. 8.0 µmol/L) and serum B12 (312 vs. 313 pmol/L) matched omnivores ([Haddad 1999](https://pubmed.ncbi.nlm.nih.gov/10479236/)).
+### Nutrients requiring deliberate planning or supplementation
+- **[Vitamin B12](/articles/vegan-vitamin-b12)** — Plants do not supply reliable active B12; regular supplementation matches omnivore serum B12 and homocysteine. See also [B12 in water and soil](/articles/b12-in-water-and-soil).
+- **[Iodine](/articles/vegan-iodine)** — Consistently lower in unsupplemented vegans; easily covered with iodized salt, measured nori, or a 150 µg potassium iodide supplement.
+- **[Vitamin D](/articles/vegan-vitamin-d)** — Widespread insufficiency across all diets at higher latitudes, slightly lower in unsupplemented vegans; vegan lichen D3 closes the gap.
+- **[Calcium](/articles/vegan-calcium)** — Low average intake in older vegan cohorts (e.g., EPIC-Oxford) drives much of the observed fracture gap; fortified plant milks, calcium-set tofu, and low-oxalate greens cover needs. See also [Vegan diets and fractures](/articles/vegan-diets-and-fractures).
 
-## Vitamin A (beta-carotene conversion)
+### Nutrients often raised but usually manageable via food or optional supplements
+- **[Iron](/articles/vegan-iron)** — Lower ferritin stores without clearly higher clinical iron-deficiency anemia; absorption rises with vitamin C and adapts to low stores.
+- **[Zinc](/articles/vegan-zinc)** — Slightly lower average serum zinc in vegetarians, generally staying above clinical deficiency thresholds without excess deficiency disease.
+- **[Omega-3 (ALA, EPA & DHA)](/articles/vegan-omega-3)** — Lower EPA/DHA than fish eaters (similar to non-fish-eating omnivores); algal EPA/DHA reliably raises the omega-3 index.
+- **[Selenium](/articles/vegan-selenium)** — Highly soil-dependent (mostly a European concern); covered by grains, seeds, or measured Brazil nuts.
+- **[Choline](/articles/vegan-choline)** — Below Adequate Intake in most omnivores and vegans alike; soybeans, tofu, legumes, cruciferous vegetables, and lecithin supply it without eggs.
+- **[Vitamin A (beta-carotene conversion)](/articles/beta-carotene-conversion)** — Wide headroom from carotenoid-rich foods even for below-average converters.
+- **[Vitamin K2 (menaquinones)](/articles/vegan-vitamin-k2)** — Abundant dietary K1 converts endogenously to tissue MK-4 via UBIAD1; fermented foods like natto supply MK-7.
 
-Human beta-carotene-to-retinol conversion spans ~3.6:1 to 28:1 by weight (official food factor 12:1, [Tang 2010](https://pmc.ncbi.nlm.nih.gov/articles/PMC2854912/)). Even poor converters have wide headroom: one cup of baked sweet potato supplies ~29,000 µg of beta-carotene (~2,200 µg retinol at 13:1, nearly 2.5× the 900 µg RDA). Outcome data show no excess of clinical vitamin A deficiency in vegans ([Schüpbach 2017](https://pubmed.ncbi.nlm.nih.gov/26502280/)).
+### Macronutrients & non-essential animal compounds
+- **[Protein](/articles/plant-vs-animal-protein)** — At adequate daily intakes (~1.6 g/kg/day), plant protein matches animal protein for hypertrophy and strength. See also [Protein Intake](/articles/protein-intake).
+- **[Creatine](/articles/creatine-supplementation)** — Endogenously synthesized; supplemental creatine is vegan and shows clearer cognitive/ergogenic bumps in vegetarians and vegans.
+- **[Carnosine, taurine, and carnitine](/articles/vegan-carnosine-taurine-carnitine)** — Endogenously synthesized non-essential compounds with no established clinical deficiency syndrome in healthy vegan adults.
 
-## Zinc, iron, and carnosine
+## Life stages and outcomes
 
-- **Zinc:** Meta-analysis shows slightly lower serum zinc (−0.93 µmol/L) in vegetarians ([Foster 2013](https://pubmed.ncbi.nlm.nih.gov/23595983/)), yet study group means generally sit well above clinical deficiency thresholds (11.3 µmol/L men, 10.7 µmol/L women) without excess deficiency disease.
-- **Iron:** Vegans commonly show lower ferritin without clearly higher rates of clinical iron-deficiency anemia ([Selinger 2019](https://pubmed.ncbi.nlm.nih.gov/31835560/)).
-- **Carnosine:** Controlled 3-month trials placing omnivores on vegetarian diets did not reduce muscle carnosine ([Blancquaert 2018](https://pubmed.ncbi.nlm.nih.gov/29569535/)).
-
-For protein requirements and hypertrophy on plant-based diets, see [Protein Intake](/articles/protein-intake).
+- [Vegan children](/articles/vegan-children)
+- [Vegan diets and fractures](/articles/vegan-diets-and-fractures)
+- [Vegetarian diets and mortality](/articles/vegetarian-diets-and-mortality)
+- [Plant toxins and antinutrients](/articles/plant-toxins-and-antinutrients)

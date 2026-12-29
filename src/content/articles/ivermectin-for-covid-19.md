@@ -40,18 +40,6 @@ These forest plots pool deaths in randomized trials of ivermectin versus control
 - **The best evidence shows no clear benefit.** With all trials included except Elgazzar and the high risk of bias ones (Abd-Elsalam, Gonzalez, Hashim, Okumus and Shahbaznejad), the risk ratio was 0.63 (0.33–1.17), not statistically significant.
 - **Severe disease stays inconsistent.** Within the severe subgroup, results ranged from Niaee (RR 0.18) to Fonseca (RR 1.06), and heterogeneity stayed high (I² 87% when only those two remained).
 
-### Initial results
-
-### Without Elgazzar
-
-### Without high risk of bias trials
-
-### Without high risk of bias trials or Elgazzar
-
-### All RCTs, without Elgazzar
-
-### All RCTs, without high risk of bias trials or Elgazzar
-
 ## Published analyses
 
 A subgroup meta-analysis stratified by Cochrane risk of bias found the same pattern: the survival benefit of ivermectin depended largely on poor-quality studies. The potentially fraudulent trial suggested about 12 times more benefit (RR 0.08, 95% CI 0.02–0.35) than the low risk of bias trials, which showed none (RR 0.96, 0.56–1.66).

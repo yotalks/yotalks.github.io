@@ -118,7 +118,7 @@ The review usually cited for vegan bone risk pooled 20 studies and 37,134 people
 An earlier Bayesian meta-analysis of 9 studies puts a size on it: BMD about 4% lower in vegetarians than omnivores at both sites, and 6% lower at the lumbar spine in vegans. That's roughly 0.3 standard deviations.
 [Ho-Pham 2009](https://pubmed.ncbi.nlm.nih.gov/19571226/)
 
-A gap that size is about what the weight difference alone predicts. Bone density rises with body weight, because heavier skeletons are loaded more, and vegans are leaner than meat eaters. So the BMD comparison carries the same problem as the fracture comparison above: lower BMD is partly the expected consequence of lower BMI rather than a separate effect of the diet. → 
+A gap that size is about what the weight difference alone predicts. Bone density rises with body weight, because heavier skeletons are loaded more, and vegans are leaner than meat eaters. So the BMD comparison carries the same problem as the fracture comparison above: lower BMD is partly the expected consequence of lower BMI rather than a separate effect of the diet.
 [Castro 2005](https://pmc.ncbi.nlm.nih.gov/articles/PMC1090614/)
 
 ### How the fracture estimate was pooled
