@@ -11,6 +11,7 @@ relatedArticles:
   - "anabolic-androgenic-steroids"
   - "androgen-receptor-over-activation"
   - "aromatization"
+  - "dandruff-and-seborrhoeic-dermatitis"
   - "hair-loss"
 ---
 
@@ -50,7 +51,7 @@ Systemic retinoid (isotretinoin): This is a powerful Vitamin A derivative with i
 
 For malassezia folliculitis:
 
-Anti-fungal wash: Malassezia folliculitis is an itchy yeast infection that feeds on the excessive lipids in sebum and commonly forms on the torso (upper back, chest, shoulders). It looks like acne vulgaris but is more uniform in nature and in distribution. As a yeast infection, it responds pretty quickly to anti-fungal topical washes. If you mistake it for acne, you could waste a lot of time of treatment time with ineffective interventions which is why it's good to get a diagnosis from a physician.
+Anti-fungal wash: Malassezia folliculitis is an itchy yeast infection that feeds on the excessive lipids in sebum and commonly forms on the torso (upper back, chest, shoulders). It looks like acne vulgaris but is more uniform in nature and in distribution. As a yeast infection, it responds pretty quickly to anti-fungal topical washes. If you mistake it for acne, you could waste a lot of time of treatment time with ineffective interventions which is why it's good to get a diagnosis from a physician. For the same androgen-driven sebum and *Malassezia* mechanism on the scalp (where AAS enlarged sebaceous gland cross-sectional area by 89% in 4 weeks in power athletes; [Király 1987](https://pubmed.ncbi.nlm.nih.gov/3445928/)), see [Dandruff and seborrhoeic dermatitis](/articles/dandruff-and-seborrhoeic-dermatitis).
 
 ## Hair loss
 
