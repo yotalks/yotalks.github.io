@@ -76,6 +76,7 @@ init flags url key =
             , route = route
             , theme = theme
             , viewport = { width = flags.width, height = flags.height }
+            , buildVersion = flags.buildVersion
             , data = Loading
             , articleBodies = Dict.empty
             , argQuery = ""
@@ -98,24 +99,33 @@ init flags url key =
     in
     ( modelWithBody
     , Cmd.batch
-        [ fetchSiteData
+        [ fetchSiteData flags.buildVersion
         , bodyCmd
         ]
     )
 
 
-fetchSiteData : Cmd Msg
-fetchSiteData =
+versionQuery : String -> String
+versionQuery v =
+    if String.isEmpty v then
+        ""
+
+    else
+        "?v=" ++ v
+
+
+fetchSiteData : String -> Cmd Msg
+fetchSiteData v =
     Http.get
-        { url = "/data/site-data.json"
+        { url = "/data/site-data.json" ++ versionQuery v
         , expect = Http.expectJson GotSiteData siteDataDecoder
         }
 
 
-fetchArticleBody : String -> Cmd Msg
-fetchArticleBody slug =
+fetchArticleBody : String -> String -> Cmd Msg
+fetchArticleBody v slug =
     Http.get
-        { url = "/data/articles/" ++ slug ++ ".json"
+        { url = "/data/articles/" ++ slug ++ ".json" ++ versionQuery v
         , expect = Http.expectJson (GotArticleBody slug) articleBodyDecoder
         }
 
@@ -133,7 +143,7 @@ ensureArticleBody route model =
 
                 _ ->
                     ( { model | articleBodies = Dict.insert slug Loading model.articleBodies }
-                    , fetchArticleBody slug
+                    , fetchArticleBody model.buildVersion slug
                     )
 
         _ ->

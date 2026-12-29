@@ -11,6 +11,7 @@ type alias Flags =
     , articlesView : String
     , width : Int
     , height : Int
+    , buildVersion : String
     }
 
 
@@ -184,6 +185,7 @@ type alias Model =
     , route : Route
     , theme : Theme
     , viewport : Viewport
+    , buildVersion : String
     , data : RemoteData SiteData
     , articleBodies : Dict String (RemoteData ArticleBody)
 

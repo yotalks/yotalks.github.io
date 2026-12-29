@@ -1,3 +1,4 @@
+import crypto from 'node:crypto';
 import fs from 'node:fs';
 import path from 'node:path';
 import { execSync } from 'node:child_process';
@@ -74,9 +75,10 @@ function escapeHtml(s) {
     .replace(/>/g, '&gt;');
 }
 
-function htmlShell({ title, description, canonicalPath, siteName }) {
+function htmlShell({ title, description, canonicalPath, siteName, buildHash }) {
   const canonicalUrl = `${SITE_ORIGIN}${canonicalPath}`;
   const ogImageUrl = `${SITE_ORIGIN}/og-image.jpg`;
+  const v = buildHash ? `?v=${buildHash}` : '';
   return `<!doctype html>
 <html lang="en">
   <head>
@@ -103,7 +105,7 @@ function htmlShell({ title, description, canonicalPath, siteName }) {
       href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="/styles.css" />
+    <link rel="stylesheet" href="/styles.css${v}" />
     <script>
       (function () {
         if (localStorage.getItem('yo-theme') === 'light') {
@@ -114,7 +116,7 @@ function htmlShell({ title, description, canonicalPath, siteName }) {
   </head>
   <body>
     <div id="elm-root"></div>
-    <script src="/app.js"></script>
+    <script src="/app.js${v}"></script>
     <script>
       (function () {
         if (!customElements.get('yo-prose')) {
@@ -135,7 +137,8 @@ function htmlShell({ title, description, canonicalPath, siteName }) {
             theme: isLight ? 'light' : 'dark',
             articlesView: savedArticlesView,
             width: window.innerWidth || 1280,
-            height: window.innerHeight || 800
+            height: window.innerHeight || 800,
+            buildVersion: '${buildHash || ''}'
           }
         });
 
@@ -457,6 +460,18 @@ function main() {
     stdio: 'inherit',
   });
 
+  // 7b. Compute deterministic build hash for automatic cache-busting
+  const hash = crypto.createHash('sha256');
+  hash.update(fs.readFileSync(path.join(DIST, 'app.js')));
+  if (fs.existsSync(path.join(DIST, 'styles.css'))) {
+    hash.update(fs.readFileSync(path.join(DIST, 'styles.css')));
+  }
+  hash.update(fs.readFileSync(path.join(dataDir, 'site-data.json')));
+  for (const id of [...articleBodies.keys()].sort()) {
+    hash.update(fs.readFileSync(path.join(articlesDataDir, `${id}.json`)));
+  }
+  const buildHash = hash.digest('hex').slice(0, 10);
+
   // 8. Generate static SEO + clean-URL route shells for GitHub Pages
   const urls = ['/', '/arguments', '/articles'];
   writePage(
@@ -466,6 +481,7 @@ function main() {
       description: site.metaDescription,
       canonicalPath: '/',
       siteName: site.siteName,
+      buildHash,
     })
   );
   writePage(
@@ -475,6 +491,7 @@ function main() {
       description: site.argumentsSubtitle,
       canonicalPath: '/arguments',
       siteName: site.siteName,
+      buildHash,
     })
   );
   writePage(
@@ -484,6 +501,7 @@ function main() {
       description: site.articlesSubtitle,
       canonicalPath: '/articles',
       siteName: site.siteName,
+      buildHash,
     })
   );
 
@@ -497,6 +515,7 @@ function main() {
         description: a.summary,
         canonicalPath: p,
         siteName: site.siteName,
+        buildHash,
       })
     );
   }
@@ -511,6 +530,7 @@ function main() {
         description: t.bottomLine,
         canonicalPath: p,
         siteName: site.siteName,
+        buildHash,
       })
     );
   }
@@ -523,6 +543,7 @@ function main() {
       description: site.metaDescription,
       canonicalPath: '/404',
       siteName: site.siteName,
+      buildHash,
     })
   );
 
