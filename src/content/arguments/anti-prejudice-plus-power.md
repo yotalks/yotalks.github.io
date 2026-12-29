@@ -25,6 +25,4 @@ conclusion:
 relatedArticles:
   - "bigotry-and-evidence"
   - "definitions"
-relatedArguments:
-  - "bigotry-is-best-explanation"
 ---
