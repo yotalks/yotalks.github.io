@@ -8,9 +8,9 @@ Live site: https://yotalks.github.io
 
 - `src/content/arguments/*.md` — Formal deductive arguments (`Definiendum`/`Definiens`, `P1..C`, confidence ratings, and premise-level links to supporting articles).
 - `src/content/articles/*.md` — Citation-backed articles grouped by subject area and subtopic with a top `bottomLine` summary.
-- `src/elm/` — Pure Elm `Browser.application` SPA (`Main.elm`, `Route.elm`, `Decoders.elm`, `Views/*`).
+- `src/elm/` — Pure Elm `Browser.application` SPA styled with `mdgriffith/elm-ui` (`Main.elm`, `Theme.elm`, `Route.elm`, `Decoders.elm`, `Views/*`).
 - `scripts/build.mjs` — Compiles Elm (`--optimize`), parses Markdown content, computes bidirectional links/backlinks, writes JSON data + static HTML route shells, and outputs `dist/`.
-- `public/styles.css` — Unified dark/light theme stylesheet.
+- `public/styles.css` — Minimal base (`color-scheme`, native `<select>`) and rendered Markdown `.prose` stylesheet.
 - [`STYLE_CONFORMITY.md`](./STYLE_CONFORMITY.md) — UI, copy, and formal-argument conformity guidelines.
 
 ## Commands

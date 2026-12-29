@@ -82,6 +82,7 @@ function htmlShell({ title, description, canonicalPath, siteName }) {
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="dark light" />
     <meta name="description" content="${escapeAttr(description)}" />
     <link rel="canonical" href="${escapeAttr(canonicalUrl)}" />
     <meta property="og:site_name" content="${escapeAttr(siteName)}" />
@@ -132,7 +133,9 @@ function htmlShell({ title, description, canonicalPath, siteName }) {
         var app = Elm.Main.init({
           flags: {
             theme: isLight ? 'light' : 'dark',
-            articlesView: savedArticlesView
+            articlesView: savedArticlesView,
+            width: window.innerWidth || 1280,
+            height: window.innerHeight || 800
           }
         });
 
@@ -156,16 +159,34 @@ function htmlShell({ title, description, canonicalPath, siteName }) {
 
         if (app.ports && app.ports.scrollToId) {
           app.ports.scrollToId.subscribe(function (id) {
+            if (!id) {
+              window.scrollTo(0, 0);
+              document.documentElement.scrollTop = 0;
+              document.body.scrollTop = 0;
+              requestAnimationFrame(function () {
+                window.scrollTo(0, 0);
+                document.documentElement.scrollTop = 0;
+                document.body.scrollTop = 0;
+              });
+              return;
+            }
             requestAnimationFrame(function () {
-              if (!id) {
-                window.scrollTo({ top: 0, behavior: 'auto' });
-                return;
-              }
               var el = document.getElementById(id);
               if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
             });
           });
         }
+
+        // Prevent "/" or Ctrl/Cmd+K from leaking into inputs or triggering browser find bar
+        document.addEventListener('keydown', function (e) {
+          var tag = (e.target && e.target.tagName) ? e.target.tagName : '';
+          var isEditable = tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT';
+          if ((e.ctrlKey || e.metaKey) && (e.key === 'k' || e.key === 'K')) {
+            e.preventDefault();
+          } else if (e.key === '/' && !isEditable && !e.ctrlKey && !e.metaKey && !e.altKey) {
+            e.preventDefault();
+          }
+        }, true);
 
         if (app.ports && app.ports.focusElement) {
           app.ports.focusElement.subscribe(function (id) {

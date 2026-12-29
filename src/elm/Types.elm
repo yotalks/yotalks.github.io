@@ -9,6 +9,14 @@ import Url exposing (Url)
 type alias Flags =
     { theme : String
     , articlesView : String
+    , width : Int
+    , height : Int
+    }
+
+
+type alias Viewport =
+    { width : Int
+    , height : Int
     }
 
 
@@ -175,6 +183,7 @@ type alias Model =
     , url : Url
     , route : Route
     , theme : Theme
+    , viewport : Viewport
     , data : RemoteData SiteData
     , articleBodies : Dict String (RemoteData ArticleBody)
 
@@ -182,12 +191,15 @@ type alias Model =
     , argQuery : String
     , argSort : ArgSort
     , showFrameworkTree : Bool
+    , collapsedArgAreas : Set String
 
-    -- Articles library state
+    -- Articles library & detail state
     , articleQuery : String
     , articleSort : ArticleSort
     , articleView : ArticleViewMode
     , collapsedAreas : Set String
+    , collapsedArticleSubs : Set String
+    , tocOpen : Bool
 
     -- Global search modal state
     , searchOpen : Bool

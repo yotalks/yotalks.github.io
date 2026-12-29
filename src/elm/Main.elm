@@ -5,13 +5,16 @@ import Browser.Events
 import Browser.Navigation as Nav
 import Decoders exposing (articleBodyDecoder, siteDataDecoder)
 import Dict
-import Html exposing (..)
+import Element exposing (Element, alignBottom, alignTop, column, el, fill, height, inFront, none, paddingEach, paddingXY, px, width)
+import Element.Background as Background
+import Element.Font as Font
 import Html.Attributes as Attr
 import Http
 import Json.Decode as D
 import Msg exposing (Msg(..))
 import Route
 import Set
+import Theme
 import Types exposing (..)
 import Url exposing (Url)
 import Views.Arguments
@@ -72,15 +75,19 @@ init flags url key =
             , url = url
             , route = route
             , theme = theme
+            , viewport = { width = flags.width, height = flags.height }
             , data = Loading
             , articleBodies = Dict.empty
             , argQuery = ""
             , argSort = SortByArea
             , showFrameworkTree = True
+            , collapsedArgAreas = Set.empty
             , articleQuery = ""
             , articleSort = ArticleAZ
             , articleView = articleView
             , collapsedAreas = Set.empty
+            , collapsedArticleSubs = Set.empty
+            , tocOpen = False
             , searchOpen = False
             , searchQuery = ""
             , searchSelected = 0
@@ -157,6 +164,7 @@ update msg model =
                             | url = url
                             , route = nextRoute
                             , searchOpen = False
+                            , tocOpen = False
                         }
 
                 scrollCmd =
@@ -168,6 +176,9 @@ update msg model =
                             scrollToId ""
             in
             ( updatedModel, Cmd.batch [ bodyCmd, scrollCmd ] )
+
+        WindowResized w h ->
+            ( { model | viewport = { width = w, height = h } }, Cmd.none )
 
         GotSiteData result ->
             case result of
@@ -299,6 +310,31 @@ update msg model =
         ToggleFrameworkTree ->
             ( { model | showFrameworkTree = not model.showFrameworkTree }, Cmd.none )
 
+        ToggleArgAreaGroup area ->
+            let
+                nextCollapsed =
+                    if Set.member area model.collapsedArgAreas then
+                        Set.remove area model.collapsedArgAreas
+
+                    else
+                        Set.insert area model.collapsedArgAreas
+            in
+            ( { model | collapsedArgAreas = nextCollapsed }, Cmd.none )
+
+        ToggleAllArgAreas areas ->
+            let
+                allCollapsed =
+                    List.all (\a -> Set.member a model.collapsedArgAreas) areas
+
+                nextCollapsed =
+                    if allCollapsed then
+                        Set.empty
+
+                    else
+                        Set.fromList areas
+            in
+            ( { model | collapsedArgAreas = nextCollapsed }, Cmd.none )
+
         SetArticleQuery q ->
             ( { model | articleQuery = q }, Cmd.none )
 
@@ -332,6 +368,34 @@ update msg model =
                         Set.insert area model.collapsedAreas
             in
             ( { model | collapsedAreas = nextCollapsed }, Cmd.none )
+
+        ToggleArticleSubGroup key ->
+            let
+                nextCollapsed =
+                    if Set.member key model.collapsedArticleSubs then
+                        Set.remove key model.collapsedArticleSubs
+
+                    else
+                        Set.insert key model.collapsedArticleSubs
+            in
+            ( { model | collapsedArticleSubs = nextCollapsed }, Cmd.none )
+
+        ToggleAllArticleSubs keys ->
+            let
+                allCollapsed =
+                    List.all (\k -> Set.member k model.collapsedArticleSubs) keys
+
+                nextCollapsed =
+                    if allCollapsed then
+                        List.foldl Set.remove model.collapsedArticleSubs keys
+
+                    else
+                        List.foldl Set.insert model.collapsedArticleSubs keys
+            in
+            ( { model | collapsedArticleSubs = nextCollapsed }, Cmd.none )
+
+        ToggleToc ->
+            ( { model | tocOpen = not model.tocOpen }, Cmd.none )
 
         MobileJumpChanged val ->
             if val == "overview" then
@@ -369,6 +433,7 @@ subscriptions : Model -> Sub Msg
 subscriptions _ =
     Sub.batch
         [ Browser.Events.onKeyDown keyDownDecoder
+        , Browser.Events.onResize WindowResized
         , navigateInternal NavigateTo
         ]
 
@@ -433,54 +498,104 @@ pageTitle model =
 
 view : Model -> Browser.Document Msg
 view model =
+    let
+        p =
+            Theme.palette model.theme
+
+        isMobile =
+            model.viewport.width < 680
+
+        baseAttrs =
+            [ Background.color p.bg
+            , Font.color p.text
+            , Theme.fontSans
+            , Font.size 16
+            , width fill
+            ]
+
+        ( overlays, pageContent ) =
+            case model.data of
+                Loading ->
+                    ( []
+                    , el [ width fill, paddingXY 20 80 ] (Theme.skeletonBlock p 360)
+                    )
+
+                Failure err ->
+                    ( []
+                    , Theme.notFoundView p
+                        { title = "Could not load site"
+                        , body = err
+                        , backUrl = "/"
+                        , backLabel = "← Reload"
+                        }
+                    )
+
+                Success data ->
+                    let
+                        headerOverlay =
+                            inFront (headerView p model.theme isMobile data.site model.route)
+
+                        modalOverlay =
+                            if model.searchOpen then
+                                [ inFront (searchModalView p isMobile model data) ]
+
+                            else
+                                []
+
+                        mainBody =
+                            case model.route of
+                                Home ->
+                                    Views.Home.view p isMobile data
+
+                                Arguments maybeArea ->
+                                    Views.Arguments.indexView p isMobile model data maybeArea
+
+                                ArgumentDetail slug ->
+                                    Views.Arguments.detailView p isMobile data slug
+
+                                Articles maybeArea maybeSub ->
+                                    Views.Articles.indexView p model data maybeArea maybeSub
+
+                                ArticleDetail slug ->
+                                    Views.Articles.detailView p isMobile model data slug
+
+                                NotFound ->
+                                    Theme.notFoundView p
+                                        { title = "404 — Page not found"
+                                        , body = "That page does not exist."
+                                        , backUrl = "/"
+                                        , backLabel = "← Back home"
+                                        }
+                    in
+                    ( headerOverlay :: modalOverlay
+                    , column
+                        [ width fill
+                        , Element.htmlAttribute (Attr.style "min-height" "100vh")
+                        , paddingEach { top = Theme.headerHeight, right = 0, bottom = 0, left = 0 }
+                        ]
+                        [ el
+                            [ width fill
+                            , alignTop
+                            , Element.htmlAttribute (Attr.style "flex-grow" "1")
+                            ]
+                            mainBody
+                        , el [ width fill, alignBottom ]
+                            (footerView p isMobile data.site)
+                        ]
+                    )
+    in
     { title = pageTitle model
     , body =
-        [ case model.data of
-            Loading ->
-                div [ Attr.class "app-root" ]
-                    [ main_ [ Attr.class "main-content" ]
-                        [ div [ Attr.class "skeleton-block", Attr.attribute "aria-busy" "true", Attr.attribute "aria-label" "Loading" ] [] ]
-                    ]
-
-            Failure err ->
-                div [ Attr.class "app-root" ]
-                    [ main_ [ Attr.class "main-content" ]
-                        [ div [ Attr.class "not-found-shell" ]
-                            [ h1 [] [ text "Could not load site" ]
-                            , p [] [ text err ]
-                            ]
-                        ]
-                    ]
-
-            Success data ->
-                div [ Attr.class "app-root" ]
-                    [ headerView data.site model.route
-                    , main_ [ Attr.class "main-content" ]
-                        [ case model.route of
-                            Home ->
-                                Views.Home.view data
-
-                            Arguments maybeArea ->
-                                Views.Arguments.indexView model data maybeArea
-
-                            ArgumentDetail slug ->
-                                Views.Arguments.detailView data slug
-
-                            Articles maybeArea maybeSub ->
-                                Views.Articles.indexView model data maybeArea maybeSub
-
-                            ArticleDetail slug ->
-                                Views.Articles.detailView model data slug
-
-                            NotFound ->
-                                div [ Attr.class "not-found-shell" ]
-                                    [ h1 [] [ text "404 — Page not found" ]
-                                    , p [] [ text "That page does not exist." ]
-                                    , a [ Attr.href "/", Attr.class "btn-primary" ] [ text "← Back home" ]
-                                    ]
-                        ]
-                    , footerView data.site
-                    , searchModalView model data
-                    ]
+        [ Element.layoutWith
+            { options =
+                [ Element.focusStyle
+                    { borderColor = Just p.accentBorder
+                    , backgroundColor = Nothing
+                    , shadow = Nothing
+                    }
+                ]
+            }
+            (baseAttrs ++ overlays)
+            pageContent
         ]
     }
