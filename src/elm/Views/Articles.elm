@@ -669,7 +669,7 @@ viewResults p isMobile model items selectedArea selectedSub q =
                                         blob =
                                             String.toLower
                                                 (String.join " "
-                                                    ([ i.title, i.area, i.subtopic, i.bottomLine ] ++ i.tags)
+                                                    ([ i.title, i.area, i.subtopic, i.section, i.bottomLine ] ++ i.tags)
                                                 )
                                     in
                                     String.contains q blob
@@ -791,14 +791,106 @@ viewResults p isMobile model items selectedArea selectedSub q =
                                             none
 
                                           else
-                                            renderArticleCollection p isMobile model.articleView False subItems
+                                            renderWithSections p isMobile model subKey subItems
                                         ]
                                 )
                                 subNames
                         )
 
+            ( Just area, Just sub, False ) ->
+                renderWithSections p isMobile model (area ++ "::" ++ sub) sorted
+
             _ ->
                 renderArticleCollection p isMobile model.articleView hasQuery sorted
+
+
+renderWithSections : Palette -> Bool -> Model -> String -> List ArticleMeta -> Element Msg
+renderWithSections p isMobile model keyPrefix list =
+    let
+        sectionNames =
+            list
+                |> List.filterMap
+                    (\i ->
+                        if String.isEmpty i.section then
+                            Nothing
+
+                        else
+                            Just i.section
+                    )
+                |> uniqueStrings
+                |> List.sort
+
+        topLevel =
+            List.filter (\i -> String.isEmpty i.section) list
+    in
+    if List.isEmpty sectionNames then
+        renderArticleCollection p isMobile model.articleView False list
+
+    else
+        column [ width fill, spacing 16 ]
+            ((if List.isEmpty topLevel then
+                []
+
+              else
+                [ renderArticleCollection p isMobile model.articleView False topLevel ]
+             )
+                ++ List.map
+                    (\sec ->
+                        let
+                            secKey =
+                                keyPrefix ++ "::sec::" ++ sec
+
+                            isCollapsed =
+                                Set.member secKey model.collapsedArticleSubs
+
+                            secItems =
+                                List.filter (\i -> i.section == sec) list
+                        in
+                        column [ width fill, spacing 10 ]
+                            [ Input.button
+                                [ width fill
+                                , paddingXY 10 8
+                                , Border.widthEach { top = 0, right = 0, bottom = 1, left = 0 }
+                                , Border.color p.border
+                                , Border.rounded Theme.radiusSm
+                                , Theme.transitionAttr
+                                , Element.mouseOver [ Background.color p.bgSubtle ]
+                                , Element.htmlAttribute (Attr.attribute "aria-expanded" (if isCollapsed then "false" else "true"))
+                                ]
+                                { onPress = Just (ToggleArticleSubGroup secKey)
+                                , label =
+                                    row [ width fill, spacing 10 ]
+                                        [ el [ Theme.fontMono, Font.size 11, Font.color p.textDim ]
+                                            (text
+                                                (if isCollapsed then
+                                                    "▸"
+
+                                                 else
+                                                    "▾"
+                                                )
+                                            )
+                                        , el
+                                            [ Theme.fontMono
+                                            , Font.size 12
+                                            , Font.semiBold
+                                            , Font.color p.accent
+                                            , Element.htmlAttribute (Attr.style "text-transform" "uppercase")
+                                            , Element.htmlAttribute (Attr.style "letter-spacing" "0.05em")
+                                            ]
+                                            (text sec)
+                                        , el [ alignRight, Theme.fontMono, Font.size 11, Font.color p.textDim ]
+                                            (text (String.fromInt (List.length secItems)))
+                                        ]
+                                }
+                            , if isCollapsed then
+                                none
+
+                              else
+                                renderArticleCollection p isMobile model.articleView False secItems
+                            ]
+                    )
+                    sectionNames
+            )
 
 
 renderArticleCollection : Palette -> Bool -> ArticleViewMode -> Bool -> List ArticleMeta -> Element Msg

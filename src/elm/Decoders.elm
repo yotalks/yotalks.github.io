@@ -132,6 +132,7 @@ articleMetaDecoder =
         |> andMap (D.field "title" D.string)
         |> andMap (D.field "area" D.string)
         |> andMap (optionalString "subtopic")
+        |> andMap (optionalString "section")
         |> andMap (optionalString "bottomLine")
         |> andMap (optionalList "tags" D.string)
         |> andMap (D.field "mins" D.int)

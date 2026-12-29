@@ -1,7 +1,8 @@
 ---
 title: "Vitamin D"
 area: "Nutrition & Health"
-subtopic: "Vegan Nutrients"
+subtopic: "Vegan & Plant-Based Diets"
+section: "Nutrients"
 bottomLine: "Low vitamin D is common across all dietary patterns at higher latitudes, not just vegans, because food supplies relatively little vitamin D compared with UVB sun exposure. Unsupplemented vegans do tend to sit slightly lower than omnivores since they avoid oily fish and dairy, making vitamin D supplementation (especially in winter) important for bone health alongside calcium. Vegan lichen-derived vitamin D3 raises 25(OH)D more effectively than D2."
 tags:
   - "vegan"

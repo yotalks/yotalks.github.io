@@ -1,7 +1,8 @@
 ---
 title: "Selenium"
 area: "Nutrition & Health"
-subtopic: "Vegan Nutrients"
+subtopic: "Vegan & Plant-Based Diets"
+section: "Nutrients"
 bottomLine: "Selenium levels in plant foods depend heavily on local soil. North American soils are relatively selenium-rich so vegans there rarely run short, whereas European soils are much lower and European vegans frequently show lower blood selenium and selenoprotein P than omnivores. One or two Brazil nuts a few times per week—or a low-dose 55 µg supplement in low-selenium regions—covers needs easily without risking excess."
 tags:
   - "vegan"

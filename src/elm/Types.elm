@@ -113,6 +113,7 @@ type alias ArticleMeta =
     , title : String
     , area : String
     , subtopic : String
+    , section : String
     , bottomLine : String
     , tags : List String
     , mins : Int

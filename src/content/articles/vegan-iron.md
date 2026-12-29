@@ -1,7 +1,8 @@
 ---
 title: "Iron"
 area: "Nutrition & Health"
-subtopic: "Vegan Nutrients"
+subtopic: "Vegan & Plant-Based Diets"
+section: "Nutrients"
 bottomLine: "Vegans and vegetarians consistently have lower iron stores (serum ferritin) than meat eaters because plant foods supply non-heme iron, which is absorbed less efficiently than heme iron. However, lower ferritin rarely translates into markedly higher rates of clinical iron-deficiency anemia in healthy adults, because non-heme iron absorption is tightly regulated by hepcidin and rises when stores are low. Pairing iron-rich plant foods with vitamin C and avoiding tea or coffee right with meals improves absorption substantially."
 tags:
   - "vegan"

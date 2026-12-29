@@ -1,7 +1,8 @@
 ---
 title: "Omega-3 (ALA, EPA & DHA)"
 area: "Nutrition & Health"
-subtopic: "Vegan Nutrients"
+subtopic: "Vegan & Plant-Based Diets"
+section: "Nutrients"
 bottomLine: "Vegans get omega-3 primarily as plant ALA (flax, chia, walnuts, hemp, canola) and convert only a small fraction into long-chain EPA and DHA. Blood EPA and DHA are therefore lower than in regular fish eaters, though roughly similar to omnivores who eat little seafood. Whether healthy adults need preformed EPA/DHA is still unsettled—large cardiovascular trials of omega-3 supplements show little to no benefit—but a modest daily algal EPA/DHA supplement (250–500 mg) reliably raises the omega-3 index and is especially sensible during pregnancy."
 tags:
   - "vegan"

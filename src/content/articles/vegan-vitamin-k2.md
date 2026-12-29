@@ -1,7 +1,8 @@
 ---
 title: "Vitamin K2"
 area: "Nutrition & Health"
-subtopic: "Vegan Nutrients"
+subtopic: "Vegan & Plant-Based Diets"
+section: "Nutrients"
 bottomLine: "Vitamin K2 (menaquinones) is often cited as missing from vegan diets because MK-4 comes mainly from animal foods and MK-7 from bacterial fermentation. However, human tissues directly convert abundant dietary plant vitamin K1 (phylloquinone) into MK-4 via the UBIAD1 enzyme, so vegans are not devoid of K2. Clinical evidence that K2 supplements outperform adequate K1 for bone or cardiovascular outcomes remains limited, and fermented soy (natto) or vegan MK-7 supplements supply preformed MK-7 if desired."
 tags:
   - "vegan"

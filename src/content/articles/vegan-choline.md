@@ -1,7 +1,8 @@
 ---
 title: "Choline"
 area: "Nutrition & Health"
-subtopic: "Vegan Nutrients"
+subtopic: "Vegan & Plant-Based Diets"
+section: "Nutrients"
 bottomLine: "Choline is an essential nutrient used for cell membranes, acetylcholine synthesis, and liver fat export, though humans also synthesize it endogenously in the liver via PEMT. Vegans tend to consume less choline than egg-eating omnivores—yet around 90% of US omnivores also fall below the Adequate Intake—and overt clinical deficiency is rare outside controlled depletion diets. Soy foods, legumes, cruciferous vegetables, quinoa, peanuts, and sunflower or soy lecithin make meeting targets straightforward, with pregnancy being the main life stage where higher intake matters most."
 tags:
   - "vegan"
