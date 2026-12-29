@@ -575,7 +575,7 @@ searchModalView p isMobile model data =
             , Border.width 1
             , Border.color p.borderStrong
             , Border.rounded Theme.radiusLg
-            , Element.clip
+            , Element.htmlAttribute (Attr.style "overflow" "hidden")
             , Element.htmlAttribute (HEvents.stopPropagationOn "click" (D.succeed ( NoOp, True )))
             ]
             [ row

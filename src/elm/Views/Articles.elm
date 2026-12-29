@@ -814,7 +814,7 @@ renderArticleCollection p isMobile mode showAreaLabel list =
                 , Border.width 1
                 , Border.color p.border
                 , Border.rounded Theme.radius
-                , Element.clip
+                , Element.htmlAttribute (Attr.style "overflow" "hidden")
                 ]
                 (List.indexedMap (viewArticleRow p isMobile showAreaLabel) list)
 
@@ -1148,7 +1148,7 @@ viewToc p isOpen headings =
         , Border.width 1
         , Border.color p.border
         , Border.rounded Theme.radius
-        , Element.clip
+        , Element.htmlAttribute (Attr.style "overflow" "hidden")
         ]
         [ Input.button
             [ width fill

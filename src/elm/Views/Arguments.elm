@@ -930,7 +930,7 @@ viewDefinitionsTable p isMobile defs =
         , Border.width 1
         , Border.color p.border
         , Border.rounded Theme.radius
-        , Element.clip
+        , Element.htmlAttribute (Attr.style "overflow" "hidden")
         , Element.htmlAttribute (Attr.attribute "aria-label" "Definitions")
         ]
         (row
