@@ -86,9 +86,11 @@ In a cross-sectional study of H. pylori and dyspepsia, the crude odds ratio was 
 
 Models can adjust for many confounders at once, and they're now the standard approach.
 
-- **Logistic regression** gives an adjusted odds ratio for a binary outcome. It needs a large enough sample. → Sample size and power
+- **Logistic regression** gives an adjusted odds ratio for a binary outcome. It needs a large enough sample → [Sample size and power](/articles/sample-size-and-power).
 - **Linear regression** does the same for a numeric outcome.
-- **ANCOVA** combines ANOVA and regression, and adjusting for a covariate can also add power. → Change scores vs ANCOVA
+- **ANCOVA** combines ANOVA and regression, and adjusting for a covariate can also add power → [Change scores vs ANCOVA](/articles/change-scores-vs-ancova).
+
+When predictors in a regression model covary tightly—**multicollinearity** (often mislabeled "healthy user bias" in nutrition debates)—the model's standard errors inflate and confidence intervals widen. Tight confidence intervals around an adjusted estimate indicate that severe multicollinearity is not preventing the model from separating the covariates → [Nutritional epidemiology](/articles/nutritional-epidemiology#healthy-user-bias-vs-multicollinearity).
 
 ## Residual confounding
 
@@ -106,7 +108,7 @@ Variables also shouldn't be picked on statistics alone. Choosing them takes fiel
 
 Sex has no within-group problem, but age does. If "under 65" is one stratum, smokers might be in their 50s and non-smokers in their 40s, so age still confounds. Narrower strata fix this, but they leave fewer people in each one. So you want enough strata to remove the confounding, and not so many that you run out of data.
 
-Where the risk changes quickly matters most. A wide band over a steep part of the curve leaves far more confounding than the same band over a flat part. → Vegan diets and fractures
+Where the risk changes quickly matters most. A wide band over a steep part of the curve leaves far more confounding than the same band over a flat part → [Vegan diets and fractures](/articles/vegan-diets-and-fractures).
 
 ## When more adjustment overshoots
 

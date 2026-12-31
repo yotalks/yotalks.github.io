@@ -1,22 +1,25 @@
 ---
 title: "Nutritional epidemiology"
 area: "Research Methods"
-bottomLine: "Dismissing \"correlational studies\" doesn't work, because all scientific findings are correlational in the end, trials included. And in nutrition, meta-analyses of cohort studies agree closely with meta-analyses of randomized trials when both look at diet rather than supplements, so anyone who trusts RCTs has reason to trust nutritional epidemiology too. That agreement is on average, though: individual cohort-trial pairs disagree a fair amount of the time, and a pooled ratio near 1 can partly come from many small, null results. So RCTs still outrank cohort studies when both exist, but cohort studies aren't uninformative when there are no trials. Food frequency questionnaires validate poorly against biomarkers for individual nutrients, but diet-group comparisons need far less precision than that, since errors within a category don't reclassify anyone."
+bottomLine: "Dismissing \"correlational studies\" doesn't work, because all scientific findings are correlational in the end, trials included. In nutrition, meta-analyses of cohort studies agree closely with meta-analyses of randomized trials when both measure dietary intake rather than supplements, though individual pairs still disagree and a pooled ratio near 1 can partly reflect many small, null effects. Common blanket dismissals—that relative risks below 2 are noise, that FFQ errors invalidate cohorts, that \"healthy user bias\" explains everything, or that Bradford Hill requires a strict checklist—don't hold up mathematically or empirically. RCTs still outrank cohorts when both exist, but well-controlled cohorts remain informative outcome evidence when trials don't exist."
 tags:
   - "research-methods"
 relatedArticles:
   - "adjusting-for-confounders"
   - "evidence-hierarchy"
+  - "observational-study-designs"
+  - "mendelian-randomization"
 ---
 
 ## All findings are correlational
 
 Those that say we cannot use "correlational studies" are confused, because as per Duhem-Quine's thesis, all scientific findings are correlational. The state of being "correlational" isn't a differential property between any modes of scientific investigation. Like intervention studies are just a form of observational study because you're just observing what happens when you intervene.
 [Wikipedia: Duhem–Quine thesis](https://en.wikipedia.org/wiki/Duhem%E2%80%93Quine_thesis)
+→ [Observational study designs](/articles/observational-study-designs)
 
 ## Cohort studies agree with RCTs
 
-This enormous meta-analysis that compared the results of 950 nutritional RCTs to results from 750 prospective cohort studies. The results in aggregate from nutritional epidemiology are consistent with results from nutritional RCTs around 92% of the time when comparing intakes to intakes (without supplements).
+This enormous meta-analysis compared the results of 950 nutritional RCTs to results from 750 prospective cohort studies. The results in aggregate from nutritional epidemiology are consistent with results from nutritional RCTs around 92% of the time when comparing intakes to intakes (without supplements).
 [Schwingshackl 2021](https://pubmed.ncbi.nlm.nih.gov/34526355/)
 
 The study matched 97 diet-disease pairs, built on more than 950 trials and 750 cohort studies. Across all binary outcomes, trial results were on average a little closer to null than cohort results (ratio of risk ratios 1.09, 1.04–1.14), with wide prediction intervals. Most of the differences came from comparing different exposures, especially supplements in trials against blood nutrient levels in cohorts (1.29, 1.17–1.42). When both looked at dietary intake, the results were nearly identical (0.98, 0.93–1.04) with almost no heterogeneity (I² = 4%). The authors are members of the GRADE working group.
@@ -47,14 +50,46 @@ The original authors replied that they never treated the pooled ratio as proof o
 Most diet cohorts measure intake with a food frequency questionnaire, asking how often someone ate each of a long list of foods over the past year.
 [EPIC FFQ](http://www.srl.cam.ac.uk/epic/epicffq/ffq.pdf)
 
-Validation against blood biomarkers is mixed. In 38 older adults, FFQ estimates were reliable on repeat administration for 88% of nutrients, but of 26 nutrients only the long-chain fatty acids and carotenoids correlated with their plasma markers, at r between 0.39 and 0.49. Nothing else correlated. Those correlations were significantly stronger once participants with mild cognitive impairment were excluded, which is some evidence that the questionnaire works better when recall does.
+Validation against blood biomarkers is mixed. In 38 older adults, FFQ estimates were reliable on repeat administration for 88% of nutrients, and FFQ long-chain fatty acids (EPA, DHA, r = 0.39) and carotenoids (r = 0.41–0.49) correlated with plasma markers—but those significant correlations appeared **only in cognitively intact participants**, disappearing in those with mild cognitive impairment. That shows memory deficits attenuate FFQ validity rather than the instrument being random noise across the board.
 [Bowman 2011](https://pmc.ncbi.nlm.nih.gov/articles/PMC3042482/)
 
-So an FFQ is a poor instrument for pinning down how much of a given nutrient someone ate. Whether that matters depends on the question being asked of it.
+Two points limit how much FFQ noise undermines diet cohorts:
 
-The accuracy a questionnaire needs scales with the granularity of the comparison. Sorting people into vegan, vegetarian and omnivore groups needs only that they report whether they ate animal products, and roughly how often. Someone can misremember every fruit and vegetable on the form and still land in the right group, as long as they don't report meat; an omnivore can confuse steak with chicken throughout and still be classified correctly, as long as something animal is reported at the study's threshold frequency. Errors that don't cross a category boundary don't move anyone between groups.
+- **Random error vs. systematic directional bias:** In large samples, random (non-differential) recall error cancels out or attenuates true effects toward the null rather than creating spurious associations in one direction. Claiming FFQ inaccuracy produced a false positive requires demonstrating a **systematic directional bias** between comparison groups, not just pointing out that self-report is imperfect.
+- **Granularity of the question:** The accuracy a questionnaire needs scales with the granularity of the comparison. Sorting people into vegan, vegetarian, and omnivore groups needs only that they report whether and roughly how often they ate animal products—errors within a category don't reclassify anyone. Pinning down exact microgram intakes of a single nutrient is a far stronger demand on the same instrument, and that's where validation studies find the weakness.
 
-Estimating that the same person consumed 4,200 µg of beta-carotene a day is a much stronger demand on the same instrument, and that's where the validation studies find the weakness. The diet-group comparisons that make up most of the vegetarian and vegan literature sit at the undemanding end → Nutritional epidemiology.
+## Relative risk cutoffs and prevalence ceilings
+
+A common dismissal in nutrition debates is that any observational **relative risk (RR) below 2.0** is too small to be meaningful. That rule ignores basic math:
+
+- **Mathematical ceilings on RR:** The maximum possible RR is bounded by the reference group's baseline risk: `Max RR = 100% ÷ baseline risk`. For a rare disease with 0.1% baseline risk, RRs can easily reach 10–100 (like smoking and lung cancer). For a common outcome like cardiovascular mortality (~25% lifetime risk), the **mathematical ceiling on RR is 4**, so an RR of 1.3–2.2 already spans a large share of the possible range.
+- **Small RRs on common diseases mean large absolute effects:** In Adventist Health Study 2, male vegans vs. non-vegetarians had HR 0.45 for ischemic heart disease mortality (inverted: 2.2) and HR 0.58 for total CVD mortality (inverted: ~1.7) ([Orlich 2013](https://pubmed.ncbi.nlm.nih.gov/23836264/)). Applied to a 25% baseline CVD risk, an RR of 0.58 shifts risk to ~14.5%—roughly a **10.5 percentage point absolute risk reduction**, far larger than a huge RR on a rare disease.
+- **Why cited small-RR false alarms failed:** Critiques arguing against RRs under 2 (e.g., [Shapiro 2004](https://pubmed.ncbi.nlm.nih.gov/15255093/)) rely heavily on low-incidence cancers or small, short-follow-up studies. For example, the often-cited calcium channel blocker and cancer association (HR 1.72) came from only 47 cancer events among 451 users followed for under 4 years ([Pahor 1996](https://pubmed.ncbi.nlm.nih.gov/8757150/)). Relative risk cutoffs cannot be judged without baseline prevalence, sample size, and follow-up duration.
+
+## Healthy user bias vs. multicollinearity
+
+"Healthy user bias" is routinely invoked as a catch-all dismissal of nutritional epidemiology, but it conflates two separate issues and often fails on its own terms:
+
+- **Selection bias vs. multicollinearity:** Strictly speaking, *healthy user bias* is a **selection bias** in who enrolls in a study (for example, recruiting volunteers who already believe a diet helped their medical condition). What critics usually describe in prospective diet cohorts—lifestyle behaviors like exercise, smoking, and vegetable intake covarying with each other—is **confounding / multicollinearity**.
+- **Regression diagnostics:** In multivariable regression, severe multicollinearity among covariates inflates standard errors and **widens confidence intervals**. When adjusted models retain tight confidence intervals and statistically independent associations, severe multicollinearity is not collapsing the estimate → [Adjusting for confounders](/articles/adjusting-for-confounders).
+- **Direction of bias cannot simply be assumed:** Naming "healthy user bias" without demonstrating its direction is hand-waving—bias can just as easily run *against* an observed finding. For example, critics often claim both that seed oils are concentrated in unhealthy ultra-processed foods *and* that their inverse association with heart disease in cohorts is explained away by healthy user bias, which points in opposite directions. Similarly, cigarettes were widely advertised as healthy before the 1950s, yet early smoking cohorts—many of which adjusted only for age and sex—still detected their harms cleanly.
+
+## Bradford Hill viewpoints and causal inference
+
+Critics frequently treat **Austin Bradford Hill's (1965)** nine viewpoints (strength, consistency, specificity, temporality, biological gradient, plausibility, coherence, experiment, analogy) as a mandatory checklist where failing any single item—such as RR < 2 or lacking a confirmed mechanism—rules out causation.
+
+Hill explicitly rejected using them that way: *"None of my nine viewpoints can bring indisputable evidence for or against the cause-and-effect hypothesis and none can be required as a sine qua non"* ([Hill 1965](https://pubmed.ncbi.nlm.nih.gov/14283879/)). Even a known biological mechanism is not strictly required for a causal inference; the viewpoints are heuristics for judging whether any alternative explanation is equally or more plausible than cause and effect.
+
+## Symmetry breakers
+
+Blanket objections to nutritional epidemiology—no long-term hard-outcome RCTs, modest relative risks, self-reported exposure, and potential healthy-user confounding—apply equally to exposures almost everyone accepts as harmful:
+
+- **Secondhand smoke and CVD** (modest RRs, no hard-outcome RCTs, self-reported exposure, lifestyle confounding)
+- **Obesity and CVD** (no long-term hard-outcome RCTs randomizing people to gain weight, modest RRs, lifestyle confounding)
+- **Ultra-processed foods and chronic disease** (relies on the same FFQ cohorts, modest RRs, and covariate adjustment)
+- **Classic smoking cohorts** (often adjusted far less thoroughly—frequently age and sex alone—than modern nutritional cohorts)
+
+Accepting observational evidence on those exposures while rejecting nutritional epidemiology on identical methodological grounds is special pleading rather than a consistent epistemic standard.
 
 ## Outside nutrition
 
@@ -77,6 +112,6 @@ Disagreement is not the thing that would make a tier useless. A tier that pointe
 
 How far above chance nutrition cohorts get is the open question. Nutrition trials tend to have small effects, wide confidence intervals and many null results, which makes agreement by chance more likely and the true signal harder to see than in drug research. Since risk of bias explained more of the disagreement than how closely studies were matched, cohorts with better control of confounding may agree more closely.
 
-The same exercise has been run outside nutrition, testing observational estimates of what a college does to earnings against causal estimates from admission cut-offs. There the finding was that the crudest comparison overstated the effect by about a factor of two and the most heavily controlled one understated it. → College value-added
+The same exercise has been run outside nutrition, testing observational estimates of what a college does to earnings against causal estimates from admission cut-offs. There the finding was that the crudest comparison overstated the effect by about a factor of two and the most heavily controlled one understated it.
 
 *See also: [Evidence hierarchy](/articles/evidence-hierarchy)*
