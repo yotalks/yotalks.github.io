@@ -8,6 +8,7 @@ tags:
   - "programming"
 relatedArticles:
   - "age-and-adaptations"
+  - "atrophy-is-non-linear"
   - "cross-education"
   - "detraining-sarcomerogenesis"
   - "hardgainers"
